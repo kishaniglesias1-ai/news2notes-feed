@@ -1,0 +1,47 @@
+name: Daily Current Affairs Pipeline
+
+on:
+  schedule:
+    # Runs every day at 06:00 AM IST (00:30 UTC)
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+    inputs:
+      max_cards:
+        description: 'Max new cards to generate'
+        required: false
+        default: '10'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  generate-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch RSS & Generate Bilingual Exam Cards
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+        run: |
+          python3 fetch_and_generate.py --max-cards "${{ github.event.inputs.max_cards || '10' }}"
+
+      - name: Create Pull Request for Morning Review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(feed): add daily current affairs cards"
+          branch: daily-feed-update
+          delete-branch: true
+          title: "Daily News2Notes Feed Update"
+          body: |
+            Automated 6:00 AM IST current affairs batch generated from PIB, RBI, NewsOnAir, The Hindu, and Indian Express.
+            - Review `public/latest.json` for dates, figures, and MCQ answer keys.
+            - Merge this PR to publish live to GitHub Pages and sync to all Android users.
