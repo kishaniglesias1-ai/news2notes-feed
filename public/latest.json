@@ -1,22 +1,644 @@
 {
   "schema_version": "1.0",
   "month": "2026-12",
-  "coverage_window": "2026-12-01 to 2026-12-09",
-  "languages": [
-    "en",
-    "hi"
-  ],
-  "total_cards": 100,
-  "exam_tags": [
-    "UPSC",
-    "STATE_PCS",
-    "SSC",
-    "BANKING",
-    "RAILWAYS",
-    "DEFENCE",
-    "CUET"
-  ],
+  "total_cards": 110,
   "cards": [
+    {
+      "serial_no": 101,
+      "id": "n2n-2026-12-09-0101",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Governor Chairs Second Meeting of Payments Regulatory Board in Mumbai",
+          "bullets": [
+            "RBI Governor Sanjay Malhotra chaired the second meeting of the Payments Regulatory Board (PRB) held in Mumbai.",
+            "The Board reviewed major policy changes, alongside developments in domestic and cross-border digital payment systems.",
+            "Attendees including MeitY Secretary S. Krishnan discussed strategic measures to safeguard digital transactions and curb financial frauds."
+          ],
+          "static_gk": "The Payments Regulatory Board (PRB) functions under the Reserve Bank of India pursuant to provisions of the Payment and Settlement Systems Act, 2007."
+        },
+        "hi": {
+          "headline": "आरबीआई गवर्नर ने मुंबई में भुगतान नियामक बोर्ड की दूसरी बैठक की अध्यक्षता की",
+          "bullets": [
+            "आरबीआई गवर्नर संजय मल्होत्रा ​​ने मुंबई में आयोजित भुगतान नियामक बोर्ड (PRB) की दूसरी बैठक की अध्यक्षता की।",
+            "बोर्ड ने प्रमुख नीतिगत बदलावों के साथ-साथ घरेलू और सीमा पार डिजिटल भुगतान प्रणालियों में हुए विकास की समीक्षा की।",
+            "मेइटी (MeitY) सचिव एस. कृष्णन सहित उपस्थित सदस्यों ने डिजिटल लेनदेन को सुरक्षित करने और वित्तीय धोखाधड़ी रोकने के उपायों पर चर्चा की।"
+          ],
+          "static_gk": "भुगतान नियामक बोर्ड (PRB) भारतीय रिजर्व बैंक के तहत भुगतान और निपटान प्रणाली अधिनियम, 2007 के प्रावधानों के अनुसार कार्य करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "Who chaired the second meeting of the Payments Regulatory Board (PRB) held in Mumbai?",
+          "options": [
+            "RBI Governor",
+            "Union Finance Minister",
+            "Secretary, Ministry of Electronics and IT",
+            "Deputy Governor in charge of Payment Systems"
+          ],
+          "correct_index": 0,
+          "explanation": "The second meeting of the Payments Regulatory Board (PRB) was chaired by the RBI Governor, Shri Sanjay Malhotra."
+        },
+        "hi": {
+          "question": "मुंबई में आयोजित भुगतान नियामक बोर्ड (PRB) की दूसरी बैठक की अध्यक्षता किसने की?",
+          "options": [
+            "आरबीआई गवर्नर",
+            "केंद्रीय वित्त मंत्री",
+            "सचिव, इलेक्ट्रॉनिक्स एवं आईटी मंत्रालय",
+            "भुगतान प्रणाली प्रभारी डिप्टी गवर्नर"
+          ],
+          "correct_index": 0,
+          "explanation": "भुगतान नियामक बोर्ड (PRB) की दूसरी बैठक की अध्यक्षता आरबीआई गवर्नर श्री संजय मल्होत्रा ​​ने की।"
+        }
+      }
+    },
+    {
+      "serial_no": 102,
+      "id": "n2n-2026-12-09-0102",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING",
+        "STATE_PCS"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Releases Q-SAFE Committee Report on Quantum Technology Readiness",
+          "bullets": [
+            "The Reserve Bank of India released the report of the Q-SAFE Committee, constituted in May 2026, to assess quantum technology's impact on finance.",
+            "The committee proposed the 'SETU' framework to serve as a bridge guiding the financial sector towards quantum readiness.",
+            "The SETU framework rests on four guiding principles, eight pillars, and encompasses twenty-one strategic recommendations."
+          ],
+          "static_gk": "Established on April 1, 1935, under the Reserve Bank of India Act, 1934, the RBI regulates India's banking and financial system."
+        },
+        "hi": {
+          "headline": "RBI ने क्वांटम प्रौद्योगिकी पर Q-SAFE समिति की रिपोर्ट जारी की",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) ने मई 2026 में गठित Q-SAFE समिति की रिपोर्ट जारी की, जो वित्तीय क्षेत्र पर क्वांटम प्रौद्योगिकी के प्रभावों का आकलन करती है।",
+            "समिति ने वित्तीय क्षेत्र को क्वांटम युग में स्थानांतरित करने के लिए एक पुल के रूप में 'SETU' ढांचे का प्रस्ताव रखा है।",
+            "यह SETU ढांचा चार मार्गदर्शक सिद्धांतों, आठ स्तंभों और इक्कीस रणनीतिक सिफारिशों पर आधारित है।"
+          ],
+          "static_gk": "भारतीय रिज़र्व बैंक अधिनियम, 1934 के तहत 1 अप्रैल 1935 को स्थापित RBI भारत का केंद्रीय बैंक है, जो देश की बैंकिंग प्रणाली का नियमन करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "Which framework has been recommended by the Q-SAFE Committee constituted by the RBI to guide the financial sector into the quantum era?",
+          "options": [
+            "SETU framework",
+            "KAVACH framework",
+            "PRAGATI framework",
+            "SAMARTH framework"
+          ],
+          "correct_index": 0,
+          "explanation": "The Q-SAFE Committee recommended the SETU framework, founded on 4 principles, 8 pillars, and 21 recommendations, to guide the quantum transition of India's financial sector."
+        },
+        "hi": {
+          "question": "भारतीय वित्तीय क्षेत्र को क्वांटम युग में ले जाने के लिए RBI की Q-SAFE समिति ने किस ढांचे (Framework) की सिफारिश की है?",
+          "options": [
+            "SETU ढांचा",
+            "KAVACH ढांचा",
+            "PRAGATI ढांचा",
+            "SAMARTH ढांचा"
+          ],
+          "correct_index": 0,
+          "explanation": "Q-SAFE समिति ने वित्तीय क्षेत्र के सुचारू क्वांटम परिवर्तन के लिए 4 सिद्धांतों, 8 स्तंभों और 21 सिफारिशों पर आधारित 'SETU' ढांचे की सिफारिश की है।"
+        }
+      }
+    },
+    {
+      "serial_no": 103,
+      "id": "n2n-2026-12-09-0103",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Raises Repo Rate by 50 Basis Points to 6%",
+          "bullets": [
+            "The Reserve Bank of India’s Monetary Policy Committee raised the repo rate by 50 basis points to 6.00% to control persistent inflation.",
+            "This key lending rate hike is the second increase by the central bank within a span of three months, making EMIs costlier.",
+            "Despite tightening monetary policy, the RBI Governor revised India’s real GDP growth projection upward to a brighter 7.5%."
+          ],
+          "static_gk": "The Monetary Policy Committee (MPC) was framed under Section 45ZB of the Reserve Bank of India Act, 1934 via the 2016 amendment. The RBI was established on April 1, 1935, following the recommendations of the Hilton Young Commission."
+        },
+        "hi": {
+          "headline": "RBI ने रेपो रेट 50 आधार अंक बढ़ाकर 6% किया",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) की मौद्रिक नीति समिति ने मुद्रास्फीति को नियंत्रित करने के लिए रेपो दर को 50 बेसिस पॉइंट बढ़ाकर 6.00% कर दिया है।",
+            "तीन महीनों के भीतर केंद्रीय बैंक द्वारा की गई यह दूसरी वृद्धि है, जिससे विभिन्न प्रकार के ऋण और मासिक किस्तें (EMIs) महंगी हो जाएंगी।",
+            "मौद्रिक नीति को कड़ा करने के बावजूद, RBI गवर्नर ने भारत की वास्तविक GDP वृद्धि दर के अनुमान को बढ़ाकर 7.5% कर दिया है।"
+          ],
+          "static_gk": "मौद्रिक नीति समिति (MPC) का गठन भारतीय रिज़र्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत 2016 के संशोधन द्वारा किया गया था। RBI की स्थापना हिल्टन यंग आयोग की सिफारिशों के आधार पर 1 अप्रैल 1935 को हुई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "Which statutory framework mandated the establishment of the Monetary Policy Committee (MPC) in India?",
+          "options": [
+            "Section 45ZB of the Reserve Bank of India Act, 1934",
+            "Section 22 of the Banking Regulation Act, 1949",
+            "Article 280 of the Constitution of India",
+            "Section 3 of the Foreign Exchange Management Act, 1999"
+          ],
+          "correct_index": 0,
+          "explanation": "The Monetary Policy Committee (MPC) was established under Section 45ZB of the RBI Act, 1934 (amended in 2016) to determine the policy interest rate required to achieve the inflation target."
+        },
+        "hi": {
+          "question": "भारत में मौद्रिक नीति समिति (MPC) की स्थापना किस वैधानिक प्रावधान के तहत की गई थी?",
+          "options": [
+            "भारतीय रिज़र्व बैंक अधिनियम, 1934 की धारा 45ZB",
+            "बैंकिंग विनियमन अधिनियम, 1949 की धारा 22",
+            "भारतीय संविधान का अनुच्छेद 280",
+            "विदेशी मुद्रा प्रबंधन अधिनियम, 1999 की धारा 3"
+          ],
+          "correct_index": 0,
+          "explanation": "मौद्रिक नीति समिति (MPC) की स्थापना मुद्रास्फीति लक्ष्य को प्राप्त करने के उद्देश्य से RBI अधिनियम, 1934 (2016 संशोधन) की धारा 45ZB के तहत की गई थी।"
+        }
+      }
+    },
+    {
+      "serial_no": 104,
+      "id": "n2n-2026-12-09-0104",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI MPC Highlights Economic Resilience; GDP Growth Reaches 7.9%",
+          "bullets": [
+            "The RBI's Monetary Policy Committee (MPC) concluded its three-day review meeting, highlighting the resilience of the Indian economy.",
+            "India's GDP growth stood at 7.9%, demonstrating strong economic momentum despite ongoing global macroeconomic uncertainties.",
+            "Retail inflation was noted to be above the Reserve Bank of India's upper tolerance limit of 6%."
+          ],
+          "static_gk": "The Monetary Policy Committee (MPC) was constituted under Section 45ZB of the Reserve Bank of India Act, 1934, to determine the policy interest rate. It comprises six members."
+        },
+        "hi": {
+          "headline": "RBI MPC की बैठक: भारतीय अर्थव्यवस्था रही मजबूत, GDP वृद्धि 7.9% दर्ज",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) की मौद्रिक नीति समिति (MPC) की तीन दिवसीय समीक्षा बैठक संपन्न हुई।",
+            "वैश्विक अनिश्चितताओं के बावजूद भारत की जीडीपी (GDP) वृद्धि 7.9% दर्ज की गई, जो मजबूत आर्थिक स्थिति को दर्शाती है।",
+            "खुदरा मुद्रास्फीति भारतीय रिज़र्व बैंक की 6% की ऊपरी सहनशीलता सीमा से अधिक दर्ज की गई।"
+          ],
+          "static_gk": "मौद्रिक नीति समिति (MPC) का गठन भारतीय रिज़र्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत नीतिगत ब्याज दरों को निर्धारित करने के लिए किया गया है। इसमें 6 सदस्य होते हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "Under which section of the Reserve Bank of India Act, 1934, is the Monetary Policy Committee (MPC) constituted?",
+          "options": [
+            "Section 45ZB",
+            "Section 35",
+            "Section 17",
+            "Section 22"
+          ],
+          "correct_index": 0,
+          "explanation": "The Monetary Policy Committee (MPC) is a statutory body constituted under Section 45ZB of the RBI Act, 1934, responsible for fixing the benchmark policy rate."
+        },
+        "hi": {
+          "question": "भारतीय रिज़र्व बैंक अधिनियम, 1934 की किस धारा के तहत मौद्रिक नीति समिति (MPC) का गठन किया गया है?",
+          "options": [
+            "धारा 45ZB",
+            "धारा 35",
+            "धारा 17",
+            "धारा 22"
+          ],
+          "correct_index": 0,
+          "explanation": "मौद्रिक नीति समिति (MPC) एक वैधानिक निकाय है जिसका गठन आरबीआई अधिनियम, 1934 की धारा 45ZB के तहत किया गया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 105,
+      "id": "n2n-2026-12-09-0105",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "SSC",
+        "STATE_PCS"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "MEDIUM",
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Fixes Redemption Price for Sovereign Gold Bond 2019-20 Series VII",
+          "bullets": [
+            "The Reserve Bank of India set the premature redemption price for SGB 2019-20 Series VII at ₹12,887 per unit for December 10, 2026.",
+            "Premature redemption is permitted after five years from the issue date (December 10, 2019) on interest payment dates.",
+            "The price equals the simple average closing price of 999 purity gold published by IBJA for the previous three business days."
+          ],
+          "static_gk": "The Sovereign Gold Bond (SGB) Scheme was launched by the Government of India in November 2015 to reduce physical gold demand and shift domestic savings into financial instruments."
+        },
+        "hi": {
+          "headline": "आरबीआई ने संप्रभु स्वर्ण बॉन्ड 2019-20 श्रृंखला VII का मोचन मूल्य तय किया",
+          "bullets": [
+            "भारतीय रिजर्व बैंक ने 10 दिसंबर 2026 के लिए SGB 2019-20 श्रृंखला VII का समयपूर्व मोचन मूल्य ₹12,887 प्रति यूनिट तय किया है।",
+            "SGB योजना के तहत समयपूर्व मोचन की अनुमति जारी करने की तिथि (10 दिसंबर 2019) से 5 वर्ष पूरे होने के बाद ब्याज भुगतान तिथि पर मिलती है।",
+            "यह मूल्य इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन लिमिटेड (IBJA) द्वारा प्रकाशित पिछले 3 कार्य दिवसों के 999 शुद्धता वाले सोने के औसत बंद मूल्य पर आधारित है।"
+          ],
+          "static_gk": "संप्रभु स्वर्ण बॉन्ड (SGB) योजना नवंबर 2015 में भारत सरकार द्वारा भौतिक सोने की मांग घटाने और घरेलू बचत को वित्तीय परिसंपत्तियों में बदलने के उद्देश्य से शुरू की गई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "How is the premature redemption price for Sovereign Gold Bonds (SGB) calculated by the RBI?",
+          "options": [
+            "Simple average closing price of 999 purity gold of the previous 3 business days published by IBJA",
+            "Closing spot price of 24-karat gold on the Multi Commodity Exchange (MCX) on the redemption date",
+            "Average gold import tariff value set by the Central Board of Indirect Taxes and Customs (CBIC)",
+            "30-day moving average price of pure gold reported by the World Gold Council"
+          ],
+          "correct_index": 0,
+          "explanation": "The SGB redemption price is derived from the simple average of the closing price of gold of 999 purity for the previous three business days, as published by the India Bullion and Jewellers Association Ltd (IBJA)."
+        },
+        "hi": {
+          "question": "भारतीय रिजर्व बैंक द्वारा संप्रभु स्वर्ण बॉन्ड (SGB) के समयपूर्व मोचन मूल्य की गणना किस आधार पर की जाती है?",
+          "options": [
+            "IBJA द्वारा प्रकाशित पिछले 3 कार्य दिवसों के 999 शुद्धता वाले सोने के औसत बंद मूल्य के आधार पर",
+            "मोचन तिथि पर मल्टी कमोडिटी एक्सचेंज (MCX) के 24-कैरेट सोने के हाजिर बंद मूल्य के आधार पर",
+            "केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड (CBIC) द्वारा निर्धारित औसत सोने के आयात शुल्क के आधार पर",
+            "वर्ल्ड गोल्ड काउंसिल द्वारा जारी शुद्ध सोने के 30-दिवसीय मूविंग एवरेज मूल्य के आधार पर"
+          ],
+          "correct_index": 0,
+          "explanation": "SGB का मोचन मूल्य इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन लिमिटेड (IBJA) द्वारा जारी पिछले तीन कार्य दिवसों के 999 शुद्धता वाले सोने के औसत बंद मूल्य के आधार पर निर्धारित किया जाता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 106,
+      "id": "n2n-2026-12-09-0106",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "MEDIUM",
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64160"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Extends Regulatory Directions on U.P. Civil Secretariat Co-operative Bank",
+          "bullets": [
+            "The Reserve Bank of India extended regulatory directions issued to The U.P. Civil Secretariat Primary Co-operative Bank Ltd., Lucknow, beyond December 11, 2026.",
+            "The restrictions were invoked under Section 35A read with Section 56 of the Banking Regulation Act, 1949, in public interest.",
+            "Initially imposed on March 11, 2026, the directions have been periodically extended to protect the interests of bank depositors."
+          ],
+          "static_gk": "Section 35A of the Banking Regulation Act, 1949 empowers the RBI to issue directions to banking companies in public interest, while Section 56 extends these provisions to co-operative banks."
+        },
+        "hi": {
+          "headline": "RBI ने यू.पी. सिविल सेक्रेटेरिएट को-ऑपरेटिव बैंक पर नियामक प्रतिबंध बढ़ाए",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक ने लखनऊ स्थित 'द यू.पी. सिविल सेक्रेटेरिएट प्राइमरी को-ऑपरेटिव बैंक लिमिटेड' पर लागू निर्देशों को 11 दिसंबर 2026 से आगे बढ़ा दिया है।",
+            "यह कार्रवाई बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 35A के तहत जनहित में की गई है।",
+            "यह प्रतिबंध पहली बार 11 मार्च 2026 को लगाए गए थे, जिन्हें जमाकर्ताओं के हितों की रक्षा के लिए समय-समय पर विस्तारित किया गया है।"
+          ],
+          "static_gk": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 35A RBI को जनहित में बैंकों को निर्देश जारी करने की शक्ति देती है, जबकि धारा 56 इन प्रावधानों को सहकारी बैंकों पर लागू करती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "Under which section of the Banking Regulation Act, 1949 (read with Section 56), does the Reserve Bank of India issue binding regulatory directions to co-operative banks?",
+          "options": [
+            "Section 35A",
+            "Section 21",
+            "Section 45",
+            "Section 11"
+          ],
+          "correct_index": 0,
+          "explanation": "Section 35A read with Section 56 of the Banking Regulation Act, 1949 empowers the RBI to issue directions to co-operative banks to prevent affairs detrimental to depositors' interests."
+        },
+        "hi": {
+          "question": "बैंकिंग विनियमन अधिनियम, 1949 की किस धारा (धारा 56 के साथ पठित) के तहत भारतीय रिज़र्व बैंक सहकारी बैंकों को नियामक निर्देश जारी करता है?",
+          "options": [
+            "धारा 35A",
+            "धारा 21",
+            "धारा 45",
+            "धारा 11"
+          ],
+          "correct_index": 0,
+          "explanation": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 35A RBI को जमाकर्ताओं के हितों की रक्षा और जनहित में सहकारी बैंकों को निर्देश देने की शक्ति प्रदान करती है।"
+        }
+      }
+    },
+    {
+      "serial_no": 107,
+      "id": "n2n-2026-12-09-0107",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "STATE_PCS",
+        "SSC",
+        "UPSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "MEDIUM",
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64159"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Extends Regulatory Restrictions on Amanath Co-operative Bank Till March 2027",
+          "bullets": [
+            "The Reserve Bank of India extended regulatory directions placed on Amanath Co-operative Bank Ltd., Bangalore.",
+            "The period of operation was extended by three months, from December 12, 2026, to March 12, 2027.",
+            "The powers were exercised under Section 35A read with Section 56 of the Banking Regulation Act, 1949."
+          ],
+          "static_gk": "Section 35A of the Banking Regulation Act, 1949 empowers the RBI to issue directions to prevent affairs detrimental to depositors. Section 56 extends these provisions to co-operative banks."
+        },
+        "hi": {
+          "headline": "आरबीआई ने अमानत कोऑपरेटिव बैंक पर प्रतिबंध मार्च 2027 तक बढ़ाया",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) ने अमानत कोऑपरेटिव बैंक लिमिटेड, बंगलुरु पर लागू विनियामक दिशा-निर्देशों की अवधि बढ़ा दी है।",
+            "यह विस्तार 12 दिसंबर 2026 से 12 मार्च 2027 तक तीन महीने की अवधि के लिए लागू रहेगा।",
+            "आरबीआई ने यह कार्रवाई बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 35A के तहत की है।"
+          ],
+          "static_gk": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 35A आरबीआई को जमाकर्ताओं के हित में बैंकों को निर्देश जारी करने का अधिकार देती है, जिसे धारा 56 के तहत सहकारी बैंकों पर लागू किया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "Under which provision of the Banking Regulation Act, 1949 does the RBI issue binding operational directions to co-operative banks in public interest?",
+          "options": [
+            "Section 35A read with Section 56",
+            "Section 21 read with Section 45",
+            "Section 11 read with Section 22",
+            "Section 42 read with Section 36"
+          ],
+          "correct_index": 0,
+          "explanation": "Section 35A empowers the RBI to issue directions to banks in public interest or depositor interest, while Section 56 applies these banking provisions specifically to co-operative societies."
+        },
+        "hi": {
+          "question": "बैंकिंग विनियमन अधिनियम, 1949 के किस प्रावधान के तहत आरबीआई जनहित में सहकारी बैंकों को बाध्यकारी परिचालन निर्देश जारी करता है?",
+          "options": [
+            "धारा 56 के साथ पठित धारा 35A",
+            "धारा 45 के साथ पठित धारा 21",
+            "धारा 22 के साथ पठित धारा 11",
+            "धारा 36 के साथ पठित धारा 42"
+          ],
+          "correct_index": 0,
+          "explanation": "धारा 35A आरबीआई को जनहित या जमाकर्ताओं के हित में बैंकों को निर्देश जारी करने की शक्ति देती है, जबकि धारा 56 के तहत ये प्रावधान सहकारी बैंकों पर लागू होते हैं।"
+        }
+      }
+    },
+    {
+      "serial_no": 108,
+      "id": "n2n-2026-12-09-0108",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "MEDIUM",
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Extends Restrictions on Kanaka Pattana Sahakara Bank Until March 2027",
+          "bullets": [
+            "The Reserve Bank of India extended regulatory directions imposed on Davangere-based Kanaka Pattana Sahakara Bank Niyamita.",
+            "The restriction period has been extended by three months, moving the deadline from December 12, 2026, to March 12, 2027.",
+            "The order was issued exercising powers under Section 35A read with Section 56 of the Banking Regulation Act, 1949."
+          ],
+          "static_gk": "Section 35A of the Banking Regulation Act, 1949 empowers the RBI to issue directions to banks in the public interest or to protect depositors. Section 56 extends these provisions to co-operative societies."
+        },
+        "hi": {
+          "headline": "RBI ने कनक पट्टण सहकार बैंक पर प्रतिबंध मार्च 2027 तक बढ़ाया",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) ने दावणगेरे स्थित कनक पट्टण सहकार बैंक नियमिता पर लागू नियामक निर्देशों की अवधि बढ़ा दी है।",
+            "प्रतिबंधों की अवधि को 12 दिसंबर 2026 से आगे 3 महीने बढ़ाकर 12 मार्च 2027 तक के लिए विस्तारित किया गया है।",
+            "यह आदेश बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 35A के तहत मिली शक्तियों का प्रयोग करते हुए जारी किया गया।"
+          ],
+          "static_gk": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 35A RBI को जनहित में या जमाकर्ताओं के हितों की रक्षा के लिए बैंकों को निर्देश जारी करने का अधिकार देती है। धारा 56 इन प्रावधानों को सहकारी बैंकों पर लागू करती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "Which section of the Banking Regulation Act, 1949 empowers the Reserve Bank of India to issue binding directions to co-operative banks in the public interest?",
+          "options": [
+            "Section 35A read with Section 56",
+            "Section 45ZB read with Section 45ZC",
+            "Section 21 read with Section 42",
+            "Section 11 read with Section 24"
+          ],
+          "correct_index": 0,
+          "explanation": "Section 35A of the Banking Regulation Act, 1949 gives RBI the power to issue directions to banking companies, while Section 56 makes these provisions applicable to co-operative banks."
+        },
+        "hi": {
+          "question": "बैंकिंग विनियमन अधिनियम, 1949 की कौन सी धारा भारतीय रिज़र्व बैंक को जनहित में सहकारी बैंकों को बाध्यकारी निर्देश जारी करने का अधिकार देती है?",
+          "options": [
+            "धारा 56 के साथ पठित धारा 35A",
+            "धारा 45ZC के साथ पठित धारा 45ZB",
+            "धारा 42 के साथ पठित धारा 21",
+            "धारा 24 के साथ पठित धारा 11"
+          ],
+          "correct_index": 0,
+          "explanation": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 35A RBI को बैंकों को आवश्यक निर्देश जारी करने की शक्ति प्रदान करती है, जबकि धारा 56 इन प्रावधानों को सहकारी बैंकों पर लागू करती है।"
+        }
+      }
+    },
+    {
+      "serial_no": 109,
+      "id": "n2n-2026-12-09-0109",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64155"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Conducts Auction for 91-Day, 182-Day, and 364-Day T-Bills",
+          "bullets": [
+            "The Reserve Bank of India announced cut-off yields for T-Bills across three maturities: 91-day, 182-day, and 364-day.",
+            "The 91-day T-Bill saw a cut-off yield of 6.1449%, while 182-day and 364-day T-Bills yielded 6.6486% and 6.7478% respectively.",
+            "Total face value accepted was ₹8,000 crore each for 91-day and 182-day, and ₹7,000 crore for 364-day T-Bills."
+          ],
+          "static_gk": "Treasury Bills (T-Bills) are short-term money market debt instruments issued by the Government of India in three tenors: 91-day, 182-day, and 364-day. They are zero-coupon securities issued at a discount and redeemed at face value."
+        },
+        "hi": {
+          "headline": "आरबीआई ने तीन ट्रेजरी बिलों की नीलामी के परिणाम घोषित किए",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) ने 91-दिवसीय, 182-दिवसीय और 364-दिवसीय ट्रेजरी बिलों (T-Bills) के लिए कट-ऑफ यील्ड जारी की।",
+            "91-दिवसीय ट्रेजरी बिल का कट-ऑफ यील्ड 6.1449%, 182-दिवसीय का 6.6486% और 364-दिवसीय का 6.7478% दर्ज किया गया।",
+            "आरबीआई ने 91-दिवसीय और 182-दिवसीय टी-बिल्स के लिए ₹8,000-₹8,000 करोड़ तथा 364-दिवसीय के लिए ₹7,000 करोड़ की अधिसूचित राशि स्वीकार की।"
+          ],
+          "static_gk": "ट्रेजरी बिल (T-Bills) भारत सरकार द्वारा जारी किए जाने वाले अल्पकालिक मनी मार्केट उपकरण हैं, जो शून्य-कूपन प्रतिभूतियों (Zero-Coupon Securities) के रूप में छूट पर जारी किए जाते हैं और अंकित मूल्य पर भुनाए जाते हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "Which of the following tenors is NOT currently issued for Treasury Bills (T-Bills) by the Government of India?",
+          "options": [
+            "91-day",
+            "182-day",
+            "273-day",
+            "364-day"
+          ],
+          "correct_index": 2,
+          "explanation": "The Government of India currently issues Treasury Bills in only three tenors: 91-day, 182-day, and 364-day. 273-day T-Bills do not exist."
+        },
+        "hi": {
+          "question": "भारत सरकार द्वारा वर्तमान में निम्नलिखित में से कौन-सी अवधि के ट्रेजरी बिल (T-Bills) जारी नहीं किए जाते हैं?",
+          "options": [
+            "91-दिवसीय",
+            "182-दिवसीय",
+            "273-दिवसीय",
+            "364-दिवसीय"
+          ],
+          "correct_index": 2,
+          "explanation": "भारत सरकार वर्तमान में केवल तीन अवधियों (91-दिवसीय, 182-दिवसीय और 364-दिवसीय) में ही ट्रेजरी बिल जारी करती है। 273-दिवसीय टी-बिल जारी नहीं किया जाता।"
+        }
+      }
+    },
+    {
+      "serial_no": 110,
+      "id": "n2n-2026-12-09-0110",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "MEDIUM",
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Extends Directions on Gujarat Rajya Karmachari Co-op Bank",
+          "bullets": [
+            "The Reserve Bank of India extended regulatory directions on The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad, beyond December 11, 2026.",
+            "The restrictions were initially imposed on March 11, 2026, under Section 35A read with Section 56 of the Banking Regulation Act, 1949.",
+            "RBI exercised its statutory powers in the public interest to extend the operational period of the directive past the previous deadline."
+          ],
+          "static_gk": "Section 35A of the Banking Regulation Act, 1949 empowers the RBI to issue directions to prevent affairs detrimental to depositors. Section 56 extends the application of this Act to co-operative societies."
+        },
+        "hi": {
+          "headline": "RBI ने गुजरात राज्य कर्मचारी सहकारी बैंक पर पाबंदियां बढ़ाईं",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक ने 'द गुजरात राज्य कर्मचारी को-ऑपरेटिव बैंक लिमिटेड, अहमदाबाद' पर लागू नियामक निर्देशों की अवधि 11 दिसंबर 2026 से आगे बढ़ा दी है।",
+            "यह प्रतिबंध पहली बार 11 मार्च 2026 को बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 35A के तहत लगाए गए थे।",
+            "रिज़र्व बैंक ने जमाकर्ताओं और जनहित की सुरक्षा को ध्यान में रखते हुए निर्देशों की परिचालन अवधि का विस्तार करने का निर्णय लिया।"
+          ],
+          "static_gk": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 35A RBI को जनहित में बैंकों को निर्देश जारी करने की शक्ति देती है, जबकि धारा 56 इन प्रावधानों को सहकारी बैंकों पर लागू करती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING",
+        "en": {
+          "question": "Under which section(s) of the Banking Regulation Act, 1949 does the RBI issue binding directions to co-operative banks in the public interest?",
+          "options": [
+            "Section 35A read with Section 56",
+            "Section 45ZB read with Section 45ZC",
+            "Section 21 read with Section 42",
+            "Section 11 read with Section 22"
+          ],
+          "correct_index": 0,
+          "explanation": "The RBI issues regulatory directions to co-operative banks under Section 35A read with Section 56 of the Banking Regulation Act, 1949."
+        },
+        "hi": {
+          "question": "भारतीय रिज़र्व बैंक जनहित में सहकारी बैंकों को निर्देश जारी करने के लिए बैंकिंग विनियमन अधिनियम, 1949 की किस धारा का उपयोग करता है?",
+          "options": [
+            "धारा 56 के साथ पठित धारा 35A",
+            "धारा 45ZC के साथ पठित धारा 45ZB",
+            "धारा 42 के साथ पठित धारा 21",
+            "धारा 22 के साथ पठित धारा 11"
+          ],
+          "correct_index": 0,
+          "explanation": "RBI बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 35A के तहत जनहित में सहकारी बैंकों पर प्रतिबंध या निर्देश लागू करता है।"
+        }
+      }
+    },
     {
       "serial_no": 1,
       "id": "2026-12-09-sudarsan-pattnaik-swiss-award",
