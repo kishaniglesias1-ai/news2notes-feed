@@ -64,6 +64,8 @@ MAX_PER_SUBJECT = 3
 MAX_AGE_DAYS = 3
 MAX_CANDIDATES_FOR_EDITOR = 150
 EDITOR_BATCH = 30
+MIN_SECONDS_BETWEEN_CALLS = 7  # stay under the free-tier requests-per-minute limit
+SAME_STORY_SIMILARITY = 0.45
 LATEST_CAP = 150
 
 FALLBACK_MODELS = ["gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]
@@ -243,6 +245,7 @@ class Gemini:
         self.api_key = api_key
         self.models = [model] + [m for m in FALLBACK_MODELS if m != model]
         self.calls = 0
+        self._last_call = 0.0
 
     def _post(self, model: str, prompt: str) -> dict[str, Any]:
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -265,6 +268,10 @@ class Gemini:
             model = self.models[0]
             for attempt in range(4):
                 try:
+                    gap = time.time() - self._last_call
+                    if gap < MIN_SECONDS_BETWEEN_CALLS:
+                        time.sleep(MIN_SECONDS_BETWEEN_CALLS - gap)
+                    self._last_call = time.time()
                     self.calls += 1
                     data = self._post(model, prompt)
                     parts = data["candidates"][0]["content"]["parts"]
@@ -301,6 +308,21 @@ class Gemini:
             log(f"[GEMINI] giving up on '{model}', switching to backup model")
             self.models.pop(0)
         raise RuntimeError(f"No working Gemini model: {last_err}")
+
+
+STOPWORDS = {"the", "a", "an", "of", "to", "in", "on", "for", "and", "with", "by", "at", "as", "is", "its",
+             "from", "after", "over", "into", "be", "will", "has", "have", "are", "was", "were", "crore", "lakh"}
+
+
+def headline_words(title: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", title.lower().replace("\u20b9", " "))
+    return {w for w in words if w not in STOPWORDS and len(w) > 1}
+
+
+def same_story(a: set[str], b: set[str]) -> bool:
+    if not a or not b:
+        return False
+    return len(a & b) / len(a | b) >= SAME_STORY_SIMILARITY
 
 
 def validate_card(body: dict[str, Any]) -> bool:
@@ -422,6 +444,7 @@ def main() -> int:
     scored.sort(key=lambda x: (x["score"], x["priority"]), reverse=True)
     picks: list[dict[str, Any]] = []
     used_topics: set[str] = set()
+    used_words: list[set[str]] = []
     per_source: dict[str, int] = {}
     per_subject: dict[str, int] = {}
     for c in scored:
@@ -429,11 +452,16 @@ def main() -> int:
             break
         if c["topic_key"] in used_topics:
             continue
+        words = headline_words(c["title"])
+        if any(same_story(words, w) for w in used_words):
+            log(f"[DUP] same story as an earlier pick: {c['title'][:70]}")
+            continue
         if per_source.get(c["source_name"], 0) >= MAX_PER_SOURCE:
             continue
         if per_subject.get(c["subject"], 0) >= MAX_PER_SUBJECT:
             continue
         picks.append(c)
+        used_words.append(words)
         used_topics.add(c["topic_key"])
         per_source[c["source_name"]] = per_source.get(c["source_name"], 0) + 1
         per_subject[c["subject"]] = per_subject.get(c["subject"], 0) + 1
