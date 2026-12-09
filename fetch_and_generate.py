@@ -63,6 +63,7 @@ MAX_PER_SOURCE = 3
 MAX_PER_SUBJECT = 3
 MAX_AGE_DAYS = 3
 MAX_CANDIDATES_FOR_EDITOR = 150
+EDITOR_BATCH = 30
 LATEST_CAP = 150
 
 FALLBACK_MODELS = ["gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]
@@ -255,7 +256,7 @@ class Gemini:
             headers={"Content-Type": "application/json", "x-goog-api-key": self.api_key},
             method="POST",
         )
-        with urllib.request.urlopen(req, timeout=120) as resp:
+        with urllib.request.urlopen(req, timeout=180) as resp:
             return json.loads(resp.read().decode("utf-8"))
 
     def json(self, prompt: str) -> Any:
@@ -281,18 +282,23 @@ class Gemini:
                         log(f"[GEMINI] model '{model}' not available, trying next")
                         break
                     if e.code in (429, 500, 502, 503, 504):
-                        wait = 15 * (attempt + 1)
-                        log(f"[GEMINI] HTTP {e.code}, retrying in {wait}s")
+                        wait = 20 * (attempt + 1)
+                        log(f"[GEMINI] {model}: HTTP {e.code}, retrying in {wait}s")
                         time.sleep(wait)
                         continue
                     raise
+                except (TimeoutError, urllib.error.URLError, ConnectionError, OSError) as e:
+                    last_err = e
+                    wait = 20 * (attempt + 1)
+                    log(f"[GEMINI] {model}: network/timeout ({type(e).__name__}), retrying in {wait}s")
+                    time.sleep(wait)
+                    continue
                 except (json.JSONDecodeError, KeyError, IndexError) as e:
                     last_err = e
-                    log(f"[GEMINI] unreadable reply ({type(e).__name__}), retrying")
+                    log(f"[GEMINI] {model}: unreadable reply ({type(e).__name__}), retrying")
                     time.sleep(3)
                     continue
-            else:
-                raise RuntimeError(f"Gemini failed after retries: {last_err}")
+            log(f"[GEMINI] giving up on '{model}', switching to backup model")
             self.models.pop(0)
         raise RuntimeError(f"No working Gemini model: {last_err}")
 
@@ -378,10 +384,21 @@ def main() -> int:
     gemini = Gemini(api_key, args.model)
 
     # 3. AI editor
-    listing = [{"i": i, "source": c["source_name"], "title": c["title"], "summary": c["summary"][:300]}
+    listing = [{"i": i, "source": c["source_name"], "title": c["title"], "summary": c["summary"][:250]}
                for i, c in enumerate(candidates)]
-    verdicts = gemini.json(EDITOR_PROMPT % (json.dumps(SUBJECTS), json.dumps(listing, ensure_ascii=False)))
-    verdicts = verdicts.get("items", verdicts) if isinstance(verdicts, dict) else verdicts
+    verdicts: list[dict[str, Any]] = []
+    for start in range(0, len(listing), EDITOR_BATCH):
+        batch = listing[start:start + EDITOR_BATCH]
+        try:
+            reply = gemini.json(EDITOR_PROMPT % (json.dumps(SUBJECTS), json.dumps(batch, ensure_ascii=False)))
+            reply = reply.get("items", []) if isinstance(reply, dict) else reply
+            verdicts.extend(v for v in reply if isinstance(v, dict))
+            log(f"[EDITOR] batch {start // EDITOR_BATCH + 1}: scored {len(reply)} items")
+        except Exception as e:
+            log(f"[EDITOR WARN] batch starting at {start} failed: {e}")
+    if not verdicts:
+        log("ERROR: the AI editor could not score any items (Gemini unavailable). Nothing published.")
+        return 1
     scored: list[dict[str, Any]] = []
     for v in verdicts:
         try:
