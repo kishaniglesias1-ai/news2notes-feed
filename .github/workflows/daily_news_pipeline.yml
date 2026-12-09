@@ -30,7 +30,7 @@ jobs:
       - name: Fetch RSS & Generate Bilingual Exam Cards
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.6-flash
         run: |
           python3 fetch_and_generate.py --max-cards "${{ github.event.inputs.max_cards || '10' }}"
 
