@@ -1,0 +1,220 @@
+{
+  "run_at": "2026-12-09T19:47:19+05:30",
+  "candidates": 92,
+  "picked": 9,
+  "published": 2,
+  "gemini_calls": 34,
+  "top_scored": [
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Union Cabinet Approves Sagarmala 2.0 with ₹8,872.85 Crore Outlay to Boost Port-led Development & Maritime Infrastructure",
+      "why": "Major Union Cabinet approval for Sagarmala 2.0 with ₹8,872.85 crore outlay."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Meghalaya Assembly passes resolution to ratify 132nd Constitutional Amendment",
+      "why": "Crucial state ratification of constitutional amendment on seat expansion and reservation."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
+      "why": "Key findings from official Agriculture Census on land ownership and irrigation."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
+      "why": "Major Union Cabinet approval for Sagarmala 2.0 with ₹8,872.85 crore outlay."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "National Policy for Heritage Public-Private Partnerships",
+      "why": "New national policy leveraging PPP for heritage conservation and tourism development."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "MoSJE Strengthens Safety, Healthcare Protection and Social Security of Sanitation Workers under NAMASTE Scheme",
+      "why": "Key central welfare scheme interventions for sanitation workers' safety and social security."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Cabinet approves India-Myanmar Coastal Shipping Agreement to Strengthen Maritime Connectivity & Trade",
+      "why": "Cabinet approval of bilateral coastal shipping pact strengthening regional maritime connectivity."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Minimum Support Price for Copra 2027",
+      "why": "Official revision of Minimum Support Price (MSP) for copra."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Conference on a decade of IBC charts the next phase of insolvency reforms in India",
+      "why": "Review and future roadmap marking 10 years of Insolvency and Bankruptcy Code."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "INDIA’S LANDMARK LEGISLATION PROVIDING FOR ONE-THIRD REPRESENTATION FOR WOMEN IN LOK SABHA AND STATE ASSEMBLIES REFLECTS ITS COMMITMENT TO INCLUSIVE DEMOCRACY: LOK SABHA SPEAKER",
+      "why": "Significance of landmark one-third women's reservation constitutional amendment in legislatures."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Arunachal Assembly ratifies Delimitation Bill",
+      "why": "State assembly ratification of crucial legislation concerning legislative delimitation."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Child born out of rape is also victim, entitled to independent compensation: Supreme Court",
+      "why": "Crucial Supreme Court ruling on victim compensation rights for children."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu Business/Economy",
+      "title": "What are general-purpose bonds, the RBI’s proposed funding route for banks? | Explained",
+      "why": "RBI proposed draft regulations for bank general-purpose funding bonds."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week",
+      "why": "Major bilateral trade deal (CEPA) negotiations between India and Canada."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Technology Advisory Group deliberates on strengthening India’s Neurotechnology ecosystem",
+      "why": "Deliberations by advisory group to build India's neurotechnology and frontier R&D ecosystem."
+    },
+    {
+      "score": 7.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "Nation to Take Pledge for a Drug-Free India on First ‘Nasha Mukti Sankalp Diwas’ December 10 Tomorrow",
+      "why": "First observance of dedicated national day against drug abuse."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "National Rainfed Area Authority (NRAA) and Department of Agriculture & Farmers’ Empowerment, Government of Odisha, Hold Joint Meeting for Finalisation of National Technical Guidelines (NTG) for Science-Led Watershed Planning and Management and Collaboration on Watershed Works in Odisha",
+      "why": "National Technical Guidelines finalised for science-led watershed planning by NRAA."
+    },
+    {
+      "score": 7.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "Odisha to host 11th World Ayurveda Congress and National Arogya Expo from December 10 to 13",
+      "why": "Host state and dates for the 11th World Ayurveda Congress."
+    },
+    {
+      "score": 7.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "Three Indian Antiquities Repatriated from Australia, Handed Over to ASI",
+      "why": "Repatriation of stolen cultural antiquities from Australia to ASI."
+    },
+    {
+      "score": 7.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "Govt to Open Two New CBFC Offices at Chandigarh and Ahmedabad; First Expansion of its Network after 30 years",
+      "why": "First regional office expansion of CBFC in over 30 years."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Strengthening Urban Water Security through Ecological Approaches: India Shares Key Initiatives at UN Water Conference 2026",
+      "why": "India's ecological water initiatives presented at UN Water Conference."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Keralam in the final stage of formulating rules for Labour Code, says Minister",
+      "why": "State-level implementation and rulemaking under the Central Labour Codes."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "From ruins to restoration: Kalyana Chalukya-era Suryanarayana temple at Kalaburagi’s Kalagi to get a new lease of life",
+      "why": "Conservation of 11th-century Kalyana Chalukya architecture of historical significance."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Coast Guards of India, Oman discuss ways to bolster maritime cooperation",
+      "why": "Bilateral Coast Guard talks bolstering Arabian Sea security and interoperability."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu Business/Economy",
+      "title": "PM-Ujjwala empowered women by facilitating transition to cleaner fuels: Petroleum Minister",
+      "why": "Key coverage data and impact of flagship welfare scheme PM-Ujjwala Yojana."
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Union Cabinet Approves Sagarmala 2.0 with ₹8,872.85 Crore Outlay to Boost Port-led Development & Maritime Infrastructure",
+      "reason": "fact check",
+      "problems": [
+        "Bullet 3 mentions the 'Ministry of Ports, Shipping and Waterways', which is an organization not mentioned or supported in the provided source."
+      ]
+    },
+    {
+      "title": "National Policy for Heritage Public-Private Partnerships",
+      "reason": "fact check",
+      "problems": [
+        "The headline and bullets contain specific details about the National Policy for Heritage Public-Private Partnerships, including its aims and framework, which are completely absent from the source text (the source summary only repeats the title)."
+      ]
+    },
+    {
+      "title": "MoSJE Strengthens Safety, Healthcare Protection and Social Security of Sanitation Workers under NAMASTE Scheme",
+      "reason": "error: No working Gemini model: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "title": "Arunachal Assembly ratifies Delimitation Bill",
+      "reason": "error: No working Gemini model: None"
+    },
+    {
+      "title": "What are general-purpose bonds, the RBI’s proposed funding route for banks? | Explained",
+      "reason": "error: No working Gemini model: None"
+    },
+    {
+      "title": "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week",
+      "reason": "error: No working Gemini model: None"
+    },
+    {
+      "title": "PM-Ujjwala empowered women by facilitating transition to cleaner fuels: Petroleum Minister",
+      "reason": "error: No working Gemini model: None"
+    }
+  ]
+}

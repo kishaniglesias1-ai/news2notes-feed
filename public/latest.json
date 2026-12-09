@@ -1,8 +1,139 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 110,
+  "total_cards": 112,
   "cards": [
+    {
+      "serial_no": 111,
+      "id": "n2n-2026-12-09-0111",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "CUET"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Meghalaya Assembly Ratifies 132nd Constitutional Amendment Bill",
+          "bullets": [
+            "The Meghalaya Legislative Assembly passed a resolution ratifying the 132nd Constitutional Amendment.",
+            "The proposed amendment mandates a 50 percent increase in seats across the Lok Sabha and State Legislative Assemblies.",
+            "It also provides for one-third reservation of seats for women in both Parliament and state legislatures."
+          ],
+          "static_gk": "Under Article 368(2) of the Indian Constitution, amendments altering the representation of states in Parliament require ratification by the legislatures of at least half of the states before presidential assent."
+        },
+        "hi": {
+          "headline": "मेघालय विधानसभा ने 132वें संविधान संशोधन के अनुसमर्थन हेतु प्रस्ताव पारित किया",
+          "bullets": [
+            "मेघालय विधानसभा ने 132वें संविधान संशोधन को मंजूरी देने के लिए एक आधिकारिक संकल्प पारित किया।",
+            "इस संशोधन के तहत लोकसभा और राज्य विधानसभाओं में सीटों की संख्या में 50 प्रतिशत वृद्धि का प्रावधान है।",
+            "इसके अतिरिक्त, संसद और राज्य विधानसभाओं में महिलाओं के लिए एक-तिहाई सीटें आरक्षित करने का भी प्रस्ताव है।"
+          ],
+          "static_gk": "भारतीय संविधान के अनुच्छेद 368(2) के तहत, संसद में राज्यों के प्रतिनिधित्व को प्रभावित करने वाले संशोधनों को राष्ट्रपति की सहमति मिलने से पहले कम से कम आधे राज्यों के विधानमंडलों द्वारा अनुसमर्थित होना अनिवार्य है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "HARD",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Under Article 368 of the Indian Constitution, an amendment altering the representation of States in Parliament requires which of the following procedures?",
+          "options": [
+            "A simple majority in Parliament along with ratification by two-thirds of the States",
+            "A special majority in Parliament followed by ratification by at least half of the State Legislatures",
+            "A special majority in Parliament without any requirement of ratification by State Legislatures",
+            "An absolute majority in both Houses of Parliament followed by a national referendum"
+          ],
+          "correct_index": 1,
+          "explanation": "Matters affecting federal provisions, including the representation of States in Parliament under Article 368(2), require a special majority in Parliament and ratification by resolution passed by not less than one-half of the State Legislatures."
+        },
+        "hi": {
+          "question": "भारतीय संविधान के अनुच्छेद 368 के तहत, संसद में राज्यों के प्रतिनिधित्व में बदलाव करने वाले संशोधन के लिए निम्नलिखित में से किस प्रक्रिया की आवश्यकता होती है?",
+          "options": [
+            "संसद में साधारण बहुमत के साथ दो-तिहाई राज्यों द्वारा अनुसमर्थन",
+            "संसद में विशेष बहुमत और उसके बाद कम से कम आधे राज्य विधानमंडलों द्वारा अनुसमर्थन",
+            "संसद में विशेष बहुमत, जिसमें राज्य विधानमंडलों के अनुसमर्थन की कोई आवश्यकता नहीं है",
+            "संसद के दोनों सदनों में पूर्ण बहुमत और उसके बाद एक राष्ट्रीय जनमत संग्रह"
+          ],
+          "correct_index": 1,
+          "explanation": "अनुच्छेद 368(2) के अनुसार, संसद में राज्यों के प्रतिनिधित्व जैसे संघीय ढांचे से जुड़े प्रावधानों में संशोधन के लिए संसद में विशेष बहुमत और कम से कम आधे राज्यों के विधानमंडलों का अनुसमर्थन अनिवार्य है।"
+        }
+      }
+    },
+    {
+      "serial_no": 112,
+      "id": "n2n-2026-12-09-0112",
+      "published_date": "2026-12-09",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Latest Agriculture Census Shows Rise in Cropped Area, Irrigation, Women Ownership",
+          "bullets": [
+            "The Government released the latest Agriculture Census data indicating significant growth in India's total cropped area.",
+            "Irrigation coverage and operational land ownership among women farmers witnessed a notable rise nationwide.",
+            "Agriculture Minister Shivraj Singh Chouhan highlighted that strategic policy interventions made the agricultural sector more resilient against adverse weather conditions."
+          ],
+          "static_gk": "The Agriculture Census in India has been conducted quinquennially (every 5 years) since 1970-71 by the Ministry of Agriculture and Farmers' Welfare, based on guidelines from the Food and Agriculture Organization (FAO)."
+        },
+        "hi": {
+          "headline": "नवीनतम कृषि संगणना: फसल क्षेत्र, सिंचाई और महिला भूमि स्वामित्व में वृद्धि",
+          "bullets": [
+            "सरकार द्वारा जारी नवीनतम कृषि संगणना आंकड़ों के अनुसार देश के कुल फसली क्षेत्र में उल्लेखनीय वृद्धि दर्ज की गई है।",
+            "देश भर में सिंचाई के दायरे और महिला किसानों के परिचालन भूमि स्वामित्व में भी महत्वपूर्ण बढ़ोतरी देखी गई है।",
+            "कृषि मंत्री शिवराज सिंह चौहान ने कहा कि नीतिगत पहलों के चलते प्रतिकूल मौसम के बावजूद कृषि क्षेत्र अधिक सुदृढ़ बना है।"
+          ],
+          "static_gk": "भारत में कृषि संगणना वर्ष 1970-71 से प्रत्येक पाँच वर्ष में कृषि एवं किसान कल्याण मंत्रालय द्वारा खाद्य एवं कृषि संगठन (FAO) के दिशा-निर्देशों के अनुरूप आयोजित की जाती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Agriculture Census in India, consider the following statements:\n1. It is conducted every five years by the Ministry of Agriculture and Farmers Welfare.\n2. The basic unit of data collection is the 'operational holding' rather than the 'ownership holding'.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "The Agriculture Census in India is conducted quinquennially (every five years) and its primary statistical unit of enumeration is the operational holding, not the ownership holding."
+        },
+        "hi": {
+          "question": "भारत में कृषि संगणना (Agriculture Census) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. यह कृषि एवं किसान कल्याण मंत्रालय द्वारा प्रत्येक पाँच वर्ष में आयोजित की जाती है।\n2. इसमें डेटा संग्रह की मूल इकाई 'स्वामित्व जोत' के बजाय 'परिचालन जोत' (operational holding) होती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "भारत में कृषि संगणना प्रत्येक 5 वर्ष में आयोजित की जाती है और इसमें आंकड़ों के संकलन की मूल इकाई स्वामित्व जोत के स्थान पर परिचालन जोत (operational holding) होती है।"
+        }
+      }
+    },
     {
       "serial_no": 101,
       "id": "n2n-2026-12-09-0101",
