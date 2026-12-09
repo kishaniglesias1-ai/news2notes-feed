@@ -1,0 +1,95 @@
+{
+  "feeds": [
+    {
+      "name": "PIB India",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Reg=3",
+      "priority": 3
+    },
+    {
+      "name": "RBI Press Releases",
+      "url": "https://www.rbi.org.in/pressreleases_rss.xml",
+      "priority": 3
+    },
+    {
+      "name": "NewsOnAir National",
+      "url": "https://www.newsonair.gov.in/feed/",
+      "priority": 2
+    },
+    {
+      "name": "The Hindu National",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "priority": 2
+    },
+    {
+      "name": "The Hindu Business/Economy",
+      "url": "https://www.thehindu.com/business/Economy/feeder/default.rss",
+      "priority": 2
+    },
+    {
+      "name": "Indian Express India",
+      "url": "https://indianexpress.com/section/india/feed/",
+      "priority": 1
+    }
+  ],
+  "include_keywords": [
+    "cabinet",
+    "bill",
+    "parliament",
+    "supreme court",
+    "rbi",
+    "repo",
+    "gdp",
+    "inflation",
+    "sebi",
+    "isro",
+    "drdo",
+    "missile",
+    "exercise",
+    "treaty",
+    "summit",
+    "index",
+    "ranking",
+    "award",
+    "padma",
+    "nobel",
+    "scheme",
+    "yojana",
+    "ministry",
+    "appointed",
+    "governor",
+    "commission",
+    "unesco",
+    "climate",
+    "cop",
+    "solar",
+    "nuclear",
+    "railway",
+    "budget",
+    "gst",
+    "export",
+    "mou",
+    "bilateral",
+    "constitution",
+    "amendment",
+    "tribunal"
+  ],
+  "exclude_keywords": [
+    "horoscope",
+    "astrology",
+    "bigg boss",
+    "bollywood",
+    "box office",
+    "celebrity",
+    "gossip",
+    "fashion week",
+    "recipe",
+    "ipl auction rumor",
+    "viral video",
+    "serial",
+    "actress",
+    "actor",
+    "money market operations",
+    "treasury bills",
+    "state development loans"
+  ]
+}
