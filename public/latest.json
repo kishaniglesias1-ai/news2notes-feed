@@ -1,8 +1,203 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 112,
+  "total_cards": 115,
   "cards": [
+    {
+      "serial_no": 113,
+      "id": "n2n-2026-12-10-0113",
+      "published_date": "2026-12-10",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Science & Tech",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/how-secure-is-the-open-source-code-powering-indias-digital-systems-explained/article71796735.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "CERT-In Issues Software Inventory Guidelines to Secure India's Digital Infrastructure",
+          "bullets": [
+            "CERT-In released new software inventory guidelines to enhance visibility into open-source components used across India's public digital systems.",
+            "The guidelines focus on tracking software components to better identify vulnerabilities and strengthen application security against cyber threats.",
+            "Domain experts highlight ongoing challenges in continuous monitoring, code vulnerability identification, and application security throughout development cycles."
+          ],
+          "static_gk": "CERT-In (Indian Computer Emergency Response Team) is the national nodal agency for cybersecurity incidents, established in 2004 under Section 70B of the Information Technology Act, 2000. It operates under the Ministry of Electronics and Information Technology (MeitY)."
+        },
+        "hi": {
+          "headline": "सर्ट-इन (CERT-In) ने भारत के डिजिटल तंत्र की सुरक्षा हेतु सॉफ्टवेयर इन्वेंट्री दिशानिर्देश जारी किए",
+          "bullets": [
+            "CERT-In ने भारत की डिजिटल प्रणालियों में प्रयुक्त ओपन-सोर्स घटकों की दृश्यता और जवाबदेही बढ़ाने के लिए सॉफ्टवेयर इन्वेंट्री दिशानिर्देश जारी किए हैं।",
+            "इन दिशानिर्देशों का प्राथमिक उद्देश्य सॉफ्टवेयर घटकों को ट्रैक करना है ताकि साइबर खतरों के प्रति कमजोरियों की पहचान कर सुरक्षा सुदृढ़ की जा सके।",
+            "विशेषज्ञों के अनुसार, सॉफ्टवेयर विकास चक्र के दौरान निरंतर निगरानी और ओपन-सोर्स कोड की कमजोरियों को दूर करना एक प्रमुख चुनौती बनी हुई है।"
+          ],
+          "static_gk": "भारतीय कंप्यूटर आपातकालीन प्रतिक्रिया टीम (CERT-In) साइबर सुरक्षा घटनाओं से निपटने के लिए राष्ट्रीय नोडल एजेंसी है, जिसे सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 70B के तहत 2004 में स्थापित किया गया था। यह इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के अधीन कार्य करती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Indian Computer Emergency Response Team (CERT-In), consider the following statements:\n1. It is a statutory body designated under Section 70B of the Information Technology Act, 2000.\n2. It functions as the national nodal agency for responding to computer security incidents under the Ministry of Home Affairs.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Statement 1 is correct as CERT-In is statutory under Section 70B of the IT Act, 2000. Statement 2 is incorrect because it operates under the Ministry of Electronics and Information Technology (MeitY), not the Ministry of Home Affairs."
+        },
+        "hi": {
+          "question": "भारतीय कंप्यूटर आपातकालीन प्रतिक्रिया टीम (CERT-In) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. यह सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 70B के तहत नामित एक वैधानिक निकाय है।\n2. यह गृह मंत्रालय के अधीन कंप्यूटर सुरक्षा घटनाओं पर प्रतिक्रिया देने वाली राष्ट्रीय नोडल एजेंसी के रूप में कार्य करता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "कथन 1 सही है क्योंकि CERT-In आईटी अधिनियम, 2000 की धारा 70B के तहत एक वैधानिक निकाय है। कथन 2 गलत है क्योंकि यह गृह मंत्रालय के नहीं, बल्कि इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के अधीन कार्य करता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 114,
+      "id": "n2n-2026-12-10-0114",
+      "published_date": "2026-12-10",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/cities/bangalore/after-29-years-bengaluru-civic-body-returns-to-bond-market-bncc-bonds-subscribed-in-less-than-5-mins/article71796520.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Bengaluru Civic Body Re-enters Municipal Bond Market After 29 Years",
+          "bullets": [
+            "Bengaluru's civic body has returned to the municipal bond market after a hiatus of nearly 29 years.",
+            "The newly floated civic bonds witnessed rapid investor demand, getting fully subscribed within less than five minutes.",
+            "This successful issuance marks the first time in nearly three decades that the city's civic authorities raised capital via bonds."
+          ],
+          "static_gk": "Municipal bonds in India are regulated by SEBI and empower Urban Local Bodies governed under the 74th Constitutional Amendment Act, 1992. Bangalore Mahanagara Palike was the first civic body in India to issue municipal bonds in 1997."
+        },
+        "hi": {
+          "headline": "बेंगलुरु नागरिक निकाय 29 वर्षों बाद नगरपालिका बॉन्ड बाजार में लौटा",
+          "bullets": [
+            "बेंगलुरु के नागरिक निकाय ने लगभग 29 वर्षों के अंतराल के बाद नगरपालिका बॉन्ड बाजार में सफल वापसी की है।",
+            "नागरिक निकाय द्वारा जारी किए गए इन बॉन्ड्स को निवेशकों द्वारा पाँच मिनट से भी कम समय में पूरी तरह सब्सक्राइब कर लिया गया।",
+            "यह पिछले लगभग तीन दशकों में पहला अवसर है जब शहर के नागरिक प्राधिकरण ने बॉन्ड के माध्यम से धन जुटाया है।"
+          ],
+          "static_gk": "भारत में नगरपालिका बॉन्ड सेबी (SEBI) द्वारा विनियमित होते हैं और 74वें संविधान संशोधन अधिनियम, 1992 द्वारा संचालित शहरी स्थानीय निकायों को सशक्त बनाते हैं। 1997 में बैंगलोर महानगर पालिका भारत में नगरपालिका बॉन्ड जारी करने वाला पहला नागरिक निकाय था।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to municipal bonds in India, which of the following statements is correct?",
+          "options": [
+            "Bangalore Municipal Corporation was the first civic body in India to issue municipal bonds in 1997.",
+            "Municipal bond issuances in India are primarily regulated by the Reserve Bank of India rather than SEBI.",
+            "Only metropolitan cities with populations exceeding 10 million are legally eligible to issue municipal bonds.",
+            "Funds mobilized through municipal bonds cannot be deployed for urban infrastructure projects."
+          ],
+          "correct_index": 0,
+          "explanation": "Bangalore Mahanagara Palike issued India's first municipal bond in 1997 to raise capital. In India, municipal debt securities are regulated under SEBI guidelines to finance urban infrastructure."
+        },
+        "hi": {
+          "question": "भारत में नगरपालिका बॉन्ड (Municipal Bonds) के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+          "options": [
+            "बैंगलोर नगर निगम 1997 में नगरपालिका बॉन्ड जारी करने वाला भारत का पहला नागरिक निकाय था।",
+            "भारत में नगरपालिका बॉन्ड जारी करने की प्रक्रिया मुख्य रूप से सेबी के बजाय भारतीय रिज़र्व बैंक द्वारा विनियमित होती है।",
+            "केवल 1 करोड़ से अधिक आबादी वाले महानगर ही नगरपालिका बॉन्ड जारी करने के लिए कानूनी रूप से पात्र हैं।",
+            "नगरपालिका बॉन्ड के माध्यम से जुटाई गई राशि का उपयोग शहरी बुनियादी ढांचा परियोजनाओं के लिए नहीं किया जा सकता है।"
+          ],
+          "correct_index": 0,
+          "explanation": "बैंगलोर महानगर पालिका ने 1997 में भारत का पहला नगरपालिका बॉन्ड जारी किया था। भारत में शहरी बुनियादी ढांचे के वित्तपोषण के लिए नगरपालिका बॉन्ड सेबी (SEBI) के नियमों द्वारा विनियमित होते हैं।"
+        }
+      }
+    },
+    {
+      "serial_no": 115,
+      "id": "n2n-2026-12-10-0115",
+      "published_date": "2026-12-10",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING",
+        "STATE_PCS"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/rbi-eyes-durable-liquidity-tools-as-core-surplus-seen-narrowing-to-2-trillion/article71795758.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Explores Durable Liquidity Tools as Core Surplus Declines to ₹2 Trillion",
+          "bullets": [
+            "The Reserve Bank of India is reviewing durable liquidity management tools as the banking system's core surplus narrows toward ₹2 trillion.",
+            "Potential relief is anticipated from increased government expenditure in the period preceding the Union Budget.",
+            "Crucial variables influencing systemic liquidity include currency in circulation and fluctuating government cash balances."
+          ],
+          "static_gk": "Systemic liquidity is managed by the RBI under the Reserve Bank of India Act, 1934, primarily using Liquidity Adjustment Facility (LAF) operations and Open Market Operations (OMOs)."
+        },
+        "hi": {
+          "headline": "कोर सरप्लस ₹2 ट्रिलियन तक घटने पर आरबीआई टिकाऊ तरलता उपकरणों पर केंद्रित",
+          "bullets": [
+            "बैंकिंग प्रणाली में कोर अधिशेष घटकर ₹2 ट्रिलियन तक पहुंचने के अनुमान के बीच भारतीय रिज़र्व बैंक टिकाऊ तरलता प्रबंधन उपकरणों पर विचार कर रहा है।",
+            "केंद्रीय बजट से पहले आगामी सरकारी व्यय से तरलता की स्थिति में कुछ राहत मिलने की संभावना जताई गई है।",
+            "प्रणालीगत तरलता की स्थिति निर्धारित करने में संचलन में मौजूद मुद्रा और सरकार की नकद शेष राशि प्रमुख कारक बनी रहेंगी।"
+          ],
+          "static_gk": "भारतीय रिज़र्व बैंक अधिनियम, 1934 के तहत आरबीआई लिक्विडिटी एडजस्टमेंट फैसिलिटी (एलएएफ) और ओपन मार्केट ऑपरेशंस (ओएमओ) जैसे मौद्रिक उपकरणों के माध्यम से बैंकिंग प्रणाली की तरलता का नियमन करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Reserve Bank of India's liquidity management framework, which of the following is considered a durable liquidity management tool?",
+          "options": [
+            "Overnight Variable Rate Repo (VRR)",
+            "Standing Deposit Facility (SDF) overnight window",
+            "Outright Open Market Operations (OMOs)",
+            "Marginal Standing Facility (MSF)"
+          ],
+          "correct_index": 2,
+          "explanation": "Outright Open Market Operations (OMOs) inject or absorb liquidity permanently, making them durable tools, unlike overnight LAF operations (Repo, SDF, MSF) which manage transient liquidity."
+        },
+        "hi": {
+          "question": "भारतीय रिज़र्व बैंक के तरलता प्रबंधन ढांचे के संदर्भ में, निम्नलिखित में से किसे 'टिकाऊ तरलता' (Durable Liquidity) प्रबंधन उपकरण माना जाता है?",
+          "options": [
+            "ओवरनाइट वेरिएबल रेट रेपो (VRR)",
+            "स्टैंडिंग डिपॉजिट फैसिलिटी (SDF) ओवरनाइट विंडो",
+            "ओपन मार्केट ऑपरेशंस (OMOs) के तहत एकमुश्त खरीद/बिक्री",
+            "सीमांत स्थायी सुविधा (MSF)"
+          ],
+          "correct_index": 2,
+          "explanation": "ओएमओ (OMOs) के तहत प्रतिभूतियों की एकमुश्त खरीद या बिक्री स्थायी रूप से तरलता को प्रभावित करती है, जबकि रेपो, SDF और MSF जैसी सुविधाएं अस्थायी/अल्पकालिक तरलता का प्रबंधन करती हैं।"
+        }
+      }
+    },
     {
       "serial_no": 111,
       "id": "n2n-2026-12-09-0111",
