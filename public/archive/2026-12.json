@@ -1,8 +1,401 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 115,
+  "total_cards": 121,
   "cards": [
+    {
+      "serial_no": 116,
+      "id": "n2n-2026-12-11-0116",
+      "published_date": "2026-12-11",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING",
+        "STATE_PCS"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Issues RAAI Guidance 2026 for Artificial Intelligence in Financial Sector",
+          "bullets": [
+            "The Reserve Bank of India issued the 'Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026'.",
+            "The framework builds upon the FREE-AI Committee report submitted in August 2025, which was established in December 2024.",
+            "This principle-based framework provides best-practice guidelines covering AI strategy, customer protection, security, and independent oversight for regulated entities."
+          ],
+          "static_gk": "The Reserve Bank of India was established on April 1, 1935, under the Reserve Bank of India Act, 1934. It regulates and supervises India's financial sector primarily under the RBI Act and the Banking Regulation Act, 1949."
+        },
+        "hi": {
+          "headline": "आरबीआई ने वित्तीय क्षेत्र के लिए RAAI दिशा-निर्देश 2026 जारी किए",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक ने 'वित्तीय क्षेत्र में आर्टिफिशियल इंटेलिजेंस के उत्तरदायी अपनाव (RAAI) दिशा-निर्देश, 2026' जारी किए हैं।",
+            "यह ढांचा अगस्त 2025 में सौंपी गई FREE-AI समिति की रिपोर्ट पर आधारित है, जिसे दिसंबर 2024 में गठित किया गया था।",
+            "यह सिद्धांत-आधारित ढांचा एआई रणनीति, ग्राहक सुरक्षा, सुरक्षा और स्वतंत्र पर्यवेक्षण पर विनियमित संस्थाओं के लिए सर्वोत्तम मार्गदर्शन प्रदान करता है।"
+          ],
+          "static_gk": "भारतीय रिज़र्व बैंक की स्थापना 1 अप्रैल 1935 को भारतीय रिज़र्व बैंक अधिनियम, 1934 के तहत हुई थी। यह बैंककारी विनियमन अधिनियम, 1949 के अंतर्गत वित्तीय क्षेत्र का नियमन और पर्यवेक्षण करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the 'Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026', consider the following statements:\n1. It was developed based on the recommendations of the FREE-AI Committee constituted by the RBI.\n2. It serves as a principle-based framework providing best practices for regulated financial entities.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. The RBI formulated the RAAI Guidance 2026 following the report of the FREE-AI Committee as a principle-based framework for entities adopting AI."
+        },
+        "hi": {
+          "question": "'वित्तीय क्षेत्र में आर्टिफिशियल इंटेलिजेंस के उत्तरदायी अपनाव (RAAI) दिशा-निर्देश, 2026' के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. यह आरबीआई द्वारा गठित FREE-AI समिति की सिफारिशों के आधार पर तैयार किया गया है।\n2. यह विनियमित वित्तीय संस्थाओं के लिए सर्वोत्तम प्रथाओं को प्रदान करने वाला एक सिद्धांत-आधारित ढांचा है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। आरबीआई ने एआई अपनाने वाली विनियामित संस्थाओं के लिए FREE-AI समिति की रिपोर्ट के आधार पर एक सिद्धांत-आधारित ढांचे के रूप में RAAI दिशा-निर्देश 2026 जारी किया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 117,
+      "id": "n2n-2026-12-11-0117",
+      "published_date": "2026-12-11",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India and Czech Republic Elevate Ties to Strategic Partnership",
+          "bullets": [
+            "India and the Czech Republic elevated their bilateral relationship to a strategic partnership.",
+            "Both nations established a five-year goal to triple bilateral trade volume.",
+            "Seven agreements were signed spanning nuclear energy, health, sports, defence, and mobility, alongside new joint working groups on mining and education."
+          ],
+          "static_gk": "Article 51 of the Constitution of India (DPSP) directs the State to promote international peace and security and foster honorable relations between nations."
+        },
+        "hi": {
+          "headline": "भारत और चेक गणराज्य ने द्विपक्षीय संबंधों को रणनीतिक साझेदारी में बदला",
+          "bullets": [
+            "भारत और चेक गणराज्य ने अपने द्विपक्षीय संबंधों को उन्नत कर 'रणनीतिक साझेदारी' का दर्जा दिया है।",
+            "दोनों देशों ने आगामी पांच वर्षों में अपने द्विपक्षीय व्यापार को तीन गुना करने का लक्ष्य निर्धारित किया है।",
+            "परमाणु ऊर्जा, स्वास्थ्य, खेल, रक्षा और आवाजाही सहित क्षेत्रों में सात समझौतों के साथ खनन और शिक्षा पर कार्य समूहों की घोषणा की गई।"
+          ],
+          "static_gk": "भारतीय संविधान का अनुच्छेद 51 (राज्य के नीति निर्देशक तत्व) राज्य को अंतरराष्ट्रीय शांति, सुरक्षा और राष्ट्रों के बीच सम्मानपूर्ण संबंधों को बढ़ावा देने का निर्देश देता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Consider the following statements regarding the recently elevated bilateral relations between India and the Czech Republic:\n1. Both nations set a five-year target to triple their bilateral trade volume.\n2. Strategic agreements were signed covering sectors including nuclear energy, defence, and health.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. India and the Czech Republic elevated ties to a strategic partnership, aiming to triple trade in five years and signing seven pacts spanning nuclear energy, health, defence, and mobility."
+        },
+        "hi": {
+          "question": "भारत और चेक गणराज्य के हाल ही में उन्नत द्विपक्षीय संबंधों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. दोनों देशों ने अपने द्विपक्षीय व्यापार को पांच वर्षों में तीन गुना करने का लक्ष्य रखा है।\n2. परमाणु ऊर्जा, रक्षा और स्वास्थ्य सहित क्षेत्रों को शामिल करते हुए रणनीतिक समझौतों पर हस्ताक्षर किए गए।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। भारत और चेक गणराज्य ने अपने संबंधों को रणनीतिक साझेदारी में बदला है, जिसके तहत 5 वर्षों में व्यापार तीन गुना करने का लक्ष्य रखा गया है और सात समझौतों पर हस्ताक्षर किए गए हैं।"
+        }
+      }
+    },
+    {
+      "serial_no": 118,
+      "id": "n2n-2026-12-11-0118",
+      "published_date": "2026-12-11",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/india-us-launch-energy-security-pact-to-deepen-trade-investment/article71801130.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India and U.S. Launch Energy Security Pact for Deeper Cooperation",
+          "bullets": [
+            "India and the U.S. have launched a comprehensive energy security pact to boost bilateral trade and investment.",
+            "The partnership focuses on deeper technical and institutional cooperation along with joint technology innovation between both nations.",
+            "It aims to diversify critical supply chains to enhance overall energy security for both countries."
+          ],
+          "static_gk": "India-U.S. energy cooperation is broadly anchored under the Strategic Clean Energy Partnership (SCEP). In the Indian Constitution, environmental protection and resource conservation are reflected under Directive Principles of State Policy (Article 48A)."
+        },
+        "hi": {
+          "headline": "भारत और अमेरिका ने ऊर्जा सुरक्षा समझौते की शुरुआत की",
+          "bullets": [
+            "भारत और संयुक्त राज्य अमेरिका ने द्विपक्षीय व्यापार और निवेश को बढ़ावा देने के लिए एक ऊर्जा सुरक्षा समझौते का शुभारंभ किया।",
+            "यह साझेदारी दोनों देशों के बीच तकनीकी और संस्थागत सहयोग के साथ-साथ प्रौद्योगिकी नवाचार को गहरा करने पर केंद्रित है।",
+            "इसका मुख्य उद्देश्य दोनों राष्ट्रों की ऊर्जा सुरक्षा को मजबूत करने के लिए आपूर्ति श्रृंखलाओं का विविधीकरण करना है।"
+          ],
+          "static_gk": "भारत-अमेरिका ऊर्जा सहयोग 'रणनीतिक स्वच्छ ऊर्जा साझेदारी' (SCEP) के अंतर्गत संचालित होता है। भारतीय संविधान का अनुच्छेद 48A (राज्य के नीति निदेशक तत्व) पर्यावरण संरक्षण और प्राकृतिक संसाधनों के संवर्धन पर बल देता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to energy security cooperation between India and the United States, consider the following statements:\n1. The bilateral partnership aims at technology innovation and supply chain diversification.\n2. The Strategic Clean Energy Partnership (SCEP) serves as an established framework for bilateral energy dialogue.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. Bilateral energy security agreements between India and the US emphasize technical cooperation, innovation, supply chain diversification, and operate under institutional mechanisms like the SCEP."
+        },
+        "hi": {
+          "question": "भारत और संयुक्त राज्य अमेरिका के बीच ऊर्जा सुरक्षा सहयोग के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. द्विपक्षीय साझेदारी का उद्देश्य प्रौद्योगिकी नवाचार और आपूर्ति श्रृंखला विविधीकरण है।\n2. रणनीतिक स्वच्छ ऊर्जा साझेदारी (SCEP) द्विपक्षीय ऊर्जा वार्ता के लिए एक स्थापित ढांचा है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। भारत और अमेरिका के बीच ऊर्जा सुरक्षा समझौते तकनीकी सहयोग, नवाचार, आपूर्ति श्रृंखला विविधीकरण और SCEP जैसे संस्थागत ढांचों पर आधारित हैं।"
+        }
+      }
+    },
+    {
+      "serial_no": 119,
+      "id": "n2n-2026-12-11-0119",
+      "published_date": "2026-12-11",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "CUET"
+      ],
+      "subject": "National Affairs",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347897"
+      },
+      "content": {
+        "en": {
+          "headline": "India Observes First Nasha Mukti Sankalp Diwas Across Nation",
+          "bullets": [
+            "India took a collective pledge for a drug-free nation on the inaugural Nasha Mukti Sankalp Diwas.",
+            "Going forward, the 10th of every month will be observed nationwide as Nasha Mukti Sankalp Diwas.",
+            "The initiative aims to generate widespread public awareness and strengthen community participation against drug abuse across all states."
+          ],
+          "static_gk": "Article 47 of the Indian Constitution directs the State to endeavor to bring about prohibition of intoxicating drinks and drugs. The Nasha Mukt Bharat Abhiyaan was launched in 2020 by the Ministry of Social Justice and Empowerment."
+        },
+        "hi": {
+          "headline": "भारत ने मनाया पहला 'नशा मुक्ति संकल्प दिवस'",
+          "bullets": [
+            "भारत ने पहले 'नशा मुक्ति संकल्प दिवस' के अवसर पर नशा मुक्त देश के लिए सामूहिक संकल्प लिया।",
+            "अब से प्रत्येक माह की 10 तारीख को देश भर में 'नशा मुक्ति संकल्प दिवस' के रूप में मनाया जाएगा।",
+            "इस पहल का उद्देश्य नशीली दवाओं के दुरुपयोग के खिलाफ व्यापक जन-जागरूकता फैलाना और सामुदायिक भागीदारी को मजबूत करना है।"
+          ],
+          "static_gk": "भारतीय संविधान का अनुच्छेद 47 राज्य को मादक पेय और हानिकारक औषधियों के प्रतिषेध का प्रयास करने का निर्देश देता है। 'नशा मुक्त भारत अभियान' वर्ष 2020 में सामाजिक न्याय और अधिकारिता मंत्रालय द्वारा शुरू किया गया था।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking",
+        "en": {
+          "question": "Which date of every month has been designated to be observed as 'Nasha Mukti Sankalp Diwas' across India?",
+          "options": [
+            "1st of every month",
+            "5th of every month",
+            "10th of every month",
+            "15th of every month"
+          ],
+          "correct_index": 2,
+          "explanation": "The Government of India has designated the 10th of every month to be observed as 'Nasha Mukti Sankalp Diwas' nationwide to promote a drug-free India."
+        },
+        "hi": {
+          "question": "देश भर में प्रत्येक माह की किस तारीख को 'नशा मुक्ति संकल्प दिवस' के रूप में मनाने की घोषणा की गई है?",
+          "options": [
+            "प्रत्येक माह की 1 तारीख",
+            "प्रत्येक माह की 5 तारीख",
+            "प्रत्येक माह की 10 तारीख",
+            "प्रत्येक माह की 15 तारीख"
+          ],
+          "correct_index": 2,
+          "explanation": "नशा मुक्त भारत के निर्माण को बढ़ावा देने के लिए भारत सरकार ने प्रत्येक माह की 10 तारीख को 'नशा मुक्ति संकल्प दिवस' के रूप में मनाने की घोषणा की है।"
+        }
+      }
+    },
+    {
+      "serial_no": 120,
+      "id": "n2n-2026-12-11-0120",
+      "published_date": "2026-12-11",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Issues Concentration Risk Norms for Rural Co-operative Banks",
+          "bullets": [
+            "Reserve Bank of India issued final directions on concentration risk management and credit facilities for Rural Co-operative Banks (RCBs).",
+            "The guidelines propose prudential exposure limits for single and group counterparties, unsecured advance ceilings, and withdrawal of sectoral limits except for real estate.",
+            "Larger RCBs with deposits exceeding ₹1,000 crore are granted operational flexibility regarding loan tenor and moratorium requirements."
+          ],
+          "static_gk": "Rural Co-operative Banks are regulated by the Reserve Bank of India under the Banking Regulation Act, 1949 (As Applicable to Co-operative Societies). National Bank for Agriculture and Rural Development (NABARD) conducts periodic supervisory inspections of RCBs."
+        },
+        "hi": {
+          "headline": "RBI ने ग्रामीण सहकारी बैंकों के लिए एकाग्रता जोखिम मानदंड जारी किए",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक ने ग्रामीण सहकारी बैंकों (RCBs) के लिए एकाग्रता जोखिम प्रबंधन और ऋण सुविधाओं पर दिशानिर्देश जारी किए।",
+            "दिशा-निर्देशों में एकल और समूह जोखिम सीमाएं, असुरक्षित अग्रिम सीमाएं और रियल एस्टेट को छोड़कर अन्य क्षेत्रों की क्षेत्र-वार सीमाओं को हटाना शामिल है।",
+            "₹1,000 करोड़ से अधिक जमा राशि वाले बड़े RCBs को ऋण अवधि और स्थगन (मोरेटोरियम) आवश्यकताओं को तय करने की लचीलापन दी गई है।"
+          ],
+          "static_gk": "ग्रामीण सहकारी बैंक बैंकिंग विनियमन अधिनियम, 1949 (सहकारी समितियों पर लागू) के तहत भारतीय रिज़र्व बैंक द्वारा विनियमित होते हैं। राष्ट्रीय कृषि और ग्रामीण विकास बैंक (NABARD) इन बैंकों का पर्यवेक्षी निरीक्षण करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking",
+        "en": {
+          "question": "According to the RBI directions on Concentration Risk Management for Rural Co-operative Banks (RCBs), what deposit threshold allows banks flexibility in determining loan tenor and moratorium requirements?",
+          "options": [
+            "Above ₹500 crore",
+            "Above ₹1,000 crore",
+            "Above ₹2,500 crore",
+            "Above ₹5,000 crore"
+          ],
+          "correct_index": 1,
+          "explanation": "The Reserve Bank of India allowed operational flexibility in deciding the tenor and moratorium requirements specifically to larger Rural Co-operative Banks holding deposits above ₹1,000 crore."
+        },
+        "hi": {
+          "question": "ग्रामीण सहकारी बैंकों (RCBs) के लिए RBI के एकाग्रता जोखिम प्रबंधन दिशानिर्देशों के अनुसार, किस जमा सीमा से अधिक वाले बैंकों को ऋण अवधि और स्थगन अवधि तय करने में लचीलापन दिया गया है?",
+          "options": [
+            "₹500 करोड़ से अधिक",
+            "₹1,000 करोड़ से अधिक",
+            "₹2,500 करोड़ से अधिक",
+            "₹5,000 करोड़ से अधिक"
+          ],
+          "correct_index": 1,
+          "explanation": "भारतीय रिज़र्व बैंक ने ₹1,000 करोड़ से अधिक जमा राशि वाले बड़े ग्रामीण सहकारी बैंकों को ऋण अवधि और स्थगन (मोरेटोरियम) आवश्यकताओं को निर्धारित करने में लचीलापन प्रदान किया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 121,
+      "id": "n2n-2026-12-11-0121",
+      "published_date": "2026-12-11",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-passes-bill-against-organised-exam-paper-leaks/article71801321.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Maharashtra Assembly Passes Bill to Prevent Organised Exam Paper Leaks",
+          "bullets": [
+            "The Maharashtra Assembly passed the Maharashtra Competitive Examination (Prevention of Unfair Means) Amendment Bill, 2026.",
+            "The legislation targets organised syndicates involved in question paper leaks during competitive exams across the state.",
+            "Stringent penalties include a minimum fine of ₹10 crore and imprisonment extending up to 10 years for offenders."
+          ],
+          "static_gk": "Under the Constitution of India, 'Education' is included in the Concurrent List (List III) of the Seventh Schedule, enabling both Parliament and State Assemblies to legislate on exam regulations."
+        },
+        "hi": {
+          "headline": "महाराष्ट्र विधानसभा ने संगठित परीक्षा पेपर लीक के खिलाफ विधेयक पारित किया",
+          "bullets": [
+            "महाराष्ट्र विधानसभा ने महाराष्ट्र प्रतियोगी परीक्षा (अनुचित साधनों की रोकथाम) संशोधन विधेयक, 2026 पारित किया है।",
+            "इस विधेयक का मुख्य उद्देश्य राज्य में प्रतियोगी परीक्षाओं के दौरान संगठित गिरोहों द्वारा किए जाने वाले पेपर लीक को रोकना है।",
+            "इसके तहत दोषियों के लिए न्यूनतम ₹10 करोड़ का जुर्माना और 10 साल तक की कारावास की कड़ी सजा का प्रावधान किया गया है।"
+          ],
+          "static_gk": "भारतीय संविधान की सातवीं अनुसूची के तहत 'शिक्षा' समवर्ती सूची (सूची III) में शामिल है, जो संसद और राज्य विधानमंडलों दोनों को परीक्षा नियमों पर कानून बनाने का अधिकार देती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Regarding legislative measures against paper leaks in competitive examinations in India, which of the following statements is correct?",
+          "options": [
+            "'Education' is exclusively a State List subject under the Seventh Schedule of the Constitution of India.",
+            "The Maharashtra Competitive Examination (Prevention of Unfair Means) Amendment Bill, 2026 prescribes a minimum fine of ₹10 crore for organised paper leaks.",
+            "State Legislatures do not possess constitutional powers to enact laws concerning unfair means in state examinations.",
+            "Public examination regulations fall exclusively under the Residuary Powers of the Union Government."
+          ],
+          "correct_index": 1,
+          "explanation": "The Maharashtra Competitive Examination (Prevention of Unfair Means) Amendment Bill, 2026 specifies a minimum fine of ₹10 crore and up to 10 years of imprisonment. Education is under the Concurrent List, allowing states to legislate."
+        },
+        "hi": {
+          "question": "भारत में प्रतियोगी परीक्षाओं में पेपर लीक के खिलाफ विधायी उपायों के संदर्भ में, निम्नलिखित में से कौन सा कथन सही है?",
+          "options": [
+            "'शिक्षा' भारतीय संविधान की सातवीं अनुसूची के तहत केवल राज्य सूची का विषय है।",
+            "महाराष्ट्र प्रतियोगी परीक्षा (अनुचित साधनों की रोकथाम) संशोधन विधेयक, 2026 संगठित पेपर लीक के लिए न्यूनतम ₹10 करोड़ के जुर्माने का प्रावधान करता है।",
+            "राज्य विधानमंडलों के पास राज्य परीक्षाओं में अनुचित साधनों से संबंधित कानून बनाने की संवैधानिक शक्ति नहीं है।",
+            "सार्वजनिक परीक्षा नियम केवल केंद्र सरकार की अवशिष्ट शक्तियों के अंतर्गत आते हैं।"
+          ],
+          "correct_index": 1,
+          "explanation": "महाराष्ट्र प्रतियोगी परीक्षा (अनुचित साधनों की रोकथाम) संशोधन विधेयक, 2026 में न्यूनतम ₹10 करोड़ का जुर्माना और 10 वर्ष तक के कारावास का प्रावधान है। शिक्षा समवर्ती सूची का विषय है, जिससे राज्यों को कानून बनाने का अधिकार मिलता है।"
+        }
+      }
+    },
     {
       "serial_no": 113,
       "id": "n2n-2026-12-10-0113",

@@ -1,192 +1,213 @@
 {
-  "run_at": "2026-12-10T08:05:29+05:30",
-  "candidates": 70,
-  "picked": 4,
-  "published": 3,
-  "gemini_calls": 17,
+  "run_at": "2026-12-11T07:52:56+05:30",
+  "candidates": 92,
+  "picked": 10,
+  "published": 6,
+  "gemini_calls": 27,
   "top_scored": [
     {
       "score": 9.0,
-      "level": "BASIC",
-      "source": "The Hindu National",
-      "title": "Pavan Kapoor, Deputy NSA and former Ambassador to Russia, appointed Foreign Secretary",
-      "why": "Major constitutional/diplomatic appointment of India's Foreign Secretary."
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Launch of the India-U.S Energy Security Partnership",
+      "why": "Strategic bilateral energy security initiative launched between India and US."
     },
     {
-      "score": 8.0,
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "RBI Press Releases",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "why": "RBI framework for responsible and ethical AI adoption in finance."
+    },
+    {
+      "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "How secure is the open-source code powering India’s digital systems? | Explained",
-      "why": "CERT-In cyber security guidelines for digital public infrastructure code safety."
+      "title": "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
+      "why": "India and Czech Republic elevate relations to strategic partnership."
     },
     {
-      "score": 8.0,
+      "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "After 29 years, Bengaluru civic body returns to bond market; BNCC bonds subscribed in less than 5 mins",
-      "why": "Significant municipal bond market entry for urban infrastructure financing."
+      "title": "Odisha, West Bengal and Uttarakhand Assemblies ratify 132nd Constitutional Amendment",
+      "why": "Ratification of 132nd Constitutional Amendment by state assemblies."
     },
     {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Karnataka Assembly adopts Bill proposing to make it mandatory to seek permission for new borewells in notified areas",
-      "why": "Key state legislative bill regulating groundwater extraction and borewell permissions."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Nipah not airborne like Covid, but highly fatal; hygiene is key, says scientist",
-      "why": "Infectious disease transmission details relevant for science and public health."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "SC judge says custodial violence, encounter killings are anti-national",
-      "why": "Judicial commentary on rule of law, custodial violence, and human rights."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
-      "why": "Important update on ongoing bilateral trade negotiations between India and US."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Maharashtra makes free pads, menstrual hygiene facilities mandatory in all schools",
-      "why": "Important state government welfare initiative for education and health."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "HIV elimination by 2030 needs collective effort, says Minister",
-      "why": "Important public health targets including UNAIDS 95-95-95 benchmarks."
-    },
-    {
-      "score": 7.0,
+      "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu Business/Economy",
-      "title": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion",
-      "why": "RBI liquidity management tools and core system surplus dynamics."
+      "title": "India, U.S. launch energy security pact to deepen trade, investment",
+      "why": "Bilateral agreement between India and US on energy security cooperation."
     },
     {
-      "score": 6.0,
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Prime Minister meets with Prime Minister of the Czech Republic",
+      "why": "Bilateral summit meeting between India and Czech Republic heads of state."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "India-Czech Republic Joint Statement",
+      "why": "Joint statement outcomes from India-Czech Republic bilateral summit meeting."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "List of Outcomes: Visit of the Prime Minister of India to the Czech Republic",
+      "why": "Official bilateral outcomes and agreements signed during PM's visit."
+    },
+    {
+      "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "MY Bharat's ‘Viksit Bharat Yuva Samvad - Nari Shakti Edition’ commences in Uttar Pradesh; programmes held in three districts on first day",
-      "why": "Government youth and women empowerment initiative under MY Bharat platform."
+      "title": "Messaging app providers to ensure graded implementation of SIM binding",
+      "why": "Important telecom cybersecurity measure enforcing SIM binding for messaging apps."
     },
     {
-      "score": 6.0,
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today",
+      "why": "Major bilateral economic and financial summit between India and United Kingdom."
+    },
+    {
+      "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Day 12 of Kashi Tamil Sangamam 5.0: 6th batch of delegates, comprising women from Tamil Nadu, visits historic and cultural sites in Varanasi",
-      "why": "Important national cultural integration initiative by Education Ministry."
+      "title": "Nation Takes Collective Pledge for a Drug-Free India on First ‘Nasha Mukti Sankalp Diwas’; 10th of Every Month to Be Observed as ‘Nasha Mukti Sankalp Diwas’ Across The Country",
+      "why": "Government declares 10th of every month as Nasha Mukti Sankalp Diwas."
     },
     {
-      "score": 6.0,
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "RBI Press Releases",
+      "title": "Final Directions on Concentration Norms of RCBs",
+      "why": "Final regulatory guidelines on concentration risk for rural co-operative banks."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "RBI Press Releases",
+      "title": "Developments in India’s Balance of Payments for the Month of October 2026",
+      "why": "Official macroeconomic data release on India's Balance of Payments."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "RBI Press Releases",
+      "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+      "why": "Regulatory draft on acquisition of control and shareholding in NBFCs."
+    },
+    {
+      "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Chera heritage to take centre stage at five-day Mamankam festival at Tirunavaya",
-      "why": "Focuses on Chera dynasty heritage and historical festival."
+      "title": "Maharashtra Assembly passes Bill against organised exam paper leaks",
+      "why": "State Bill imposing strict penalties for organized exam paper leaks."
     },
     {
-      "score": 6.0,
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+      "why": "Congratulations to newly appointed foreign prime minister strengthening diplomatic ties."
+    },
+    {
+      "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
-      "why": "Key bilateral water treaty debate affecting foreign affairs."
+      "title": "Gut bacteria may hold key to conserving India’s Slender Loris",
+      "why": "Scientific study on conserving threatened Slender Loris species."
     },
     {
-      "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "‘Watershed Samvad’ Organized in Jaipur; Emphasis Laid on Community Participation and Soil & Water Conservation",
-      "why": "Soil and water conservation initiative conference at state level."
-    },
-    {
-      "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Department of Telecommunications to Celebrate Telecommunications’ Contribution to India’s Historic Milestone of Lifting Nearly 50 Crore Citizens Out of Poverty; Union Minister of Communications Shri Jyotiraditya M. Scindia to host a special programme at his residence",
-      "why": "Reports on poverty reduction metrics linked to digital public infrastructure."
-    },
-    {
-      "score": 5.0,
-      "level": "BASIC",
-      "source": "The Hindu National",
-      "title": "Goa's 20-foot woven Christmas Cross celebrates 45 traditional crafts and 60 artisans",
-      "why": "Showcase highlighting traditional Goan handicrafts and artisan heritage."
-    },
-    {
-      "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Kerala High Court criticises Centre’s stance on setting up AIIMS in Keralam",
-      "why": "Judicial commentary on federal health infrastructure allocation issues."
-    },
-    {
-      "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Telangana on high alert as CM reviews Nipah preparedness",
-      "why": "State preparedness for public health threat and viral outbreak."
-    },
-    {
-      "score": 5.0,
+      "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Aimed at RSS?: Bill to make registration mandatory for groups with over 100 members tabled",
-      "why": "State legislative bill with potential freedom of association implications."
+      "title": "Infosys signs agreement with Sri Lankan government for Unique Digital Identity project",
+      "why": "Major tech agreement for Sri Lanka's Unique Digital Identity project."
     },
     {
-      "score": 5.0,
+      "score": 7.0,
       "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Karnataka issues GO allowing portability of AB-ArK benefits for patients seeking treatment outside State",
-      "why": "State GO on portability of Ayushman Bharat Arogya Karnataka scheme."
-    },
-    {
-      "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu Business/Economy",
-      "title": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
-      "why": "US Federal Reserve rate decision impacting global financial markets."
-    },
-    {
-      "score": 4.0,
-      "level": "BASIC",
       "source": "PIB India",
-      "title": "Union Minister of Textiles Shri Giriraj Singh graces Navkalpana – National Designers’ Conclave 2026",
-      "why": "Textile sector industry conclave event with minor exam significance."
+      "title": "Prime Minister’s press statement during a joint press statement with the Prime Minister of the Czech Republic",
+      "why": "Diplomatic press statement during Czech Prime Minister's official visit."
     },
     {
-      "score": 4.0,
-      "level": "BASIC",
-      "source": "The Hindu National",
-      "title": "IRCTC allows passengers to opt out of meals on 39 Vande Bharat trains after criticism over compulsory charges",
-      "why": "Minor consumer choice policy update for IRCTC train meals."
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "NHRC, India organises a National Conference on ‘Inheriting the Climate: Child Rights, Intergenerational Equity and Climate Justice in India’",
+      "why": "Human rights conference addressing climate change and child rights."
     },
     {
-      "score": 4.0,
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly”",
+      "why": "Quarterly trade report published by NITI Aayog analyzing trade dynamics."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Ministry of Panchayati Raj Holds Second Regional Workshop in Kolkata to Facilitate Effective Implementation of 16th Finance Commission Recommendations for Rural Local Bodies",
+      "why": "Regional workshop on implementing 16th Finance Commission recommendations for rural bodies."
+    },
+    {
+      "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Maharashtra FDA suspends licences of 18 food establishments including Zepto, BigBasket",
-      "why": "State FDA regulatory action against quick-commerce food distributors."
+      "title": "A bold new orbit for Telangana’s growth ambition",
+      "why": "Telangana Global Summit secures major investment commitments across key sectors."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Women in Cloud, Veeam Software launch initiative to train one lakh women in AI, cybersecurity",
+      "why": "PPP initiative to train one lakh women in AI and cybersecurity."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Malappuram, Kozhikode step up Nipah surveillance after cases reported in Telangana",
+      "why": "Heightened public health surveillance for Nipah virus."
     }
   ],
   "rejected": [
     {
-      "title": "Pavan Kapoor, Deputy NSA and former Ambassador to Russia, appointed Foreign Secretary",
+      "title": "Launch of the India-U.S Energy Security Partnership",
       "reason": "fact check",
       "problems": [
-        "The first name 'Vikram' in 'Vikram Misri' is not supported by the source text, which only mentions 'Misri'."
+        "The bullets contain specific facts and details (e.g., focus on clean energy technologies, energy access, resilient supply chains, and low-carbon trade) that are not supported by the brief source text."
+      ]
+    },
+    {
+      "title": "Odisha, West Bengal and Uttarakhand Assemblies ratify 132nd Constitutional Amendment",
+      "reason": "fact check",
+      "problems": [
+        "Bullet 1 mentions that the amendment bill is 'linked to delimitation', which is not supported by the SOURCE."
+      ]
+    },
+    {
+      "title": "Messaging app providers to ensure graded implementation of SIM binding",
+      "reason": "fact check",
+      "problems": [
+        "The bullets contain claims regarding the specific aims (curbing cyber fraud, online scams, unauthorized account access) and details of SIM binding that are absent from the provided source text."
+      ]
+    },
+    {
+      "title": "Developments in India’s Balance of Payments for the Month of October 2026",
+      "reason": "fact check",
+      "problems": [
+        "Organisation 'RBI' in the headline is not supported by the source text."
       ]
     }
   ]
