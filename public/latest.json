@@ -1,8 +1,139 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 121,
+  "total_cards": 123,
   "cards": [
+    {
+      "serial_no": 122,
+      "id": "n2n-2026-12-12-0122",
+      "published_date": "2026-12-12",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING",
+        "STATE_PCS",
+        "CUET"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Releases Guidance on Responsible AI Adoption in Financial Sector",
+          "bullets": [
+            "The Reserve Bank of India issued the principle-based 'RAAI Guidance 2026' to promote safe artificial intelligence adoption across financial sector entities.",
+            "The framework builds upon the August 2025 report of the FREE-AI Committee, which was originally constituted on December 26, 2024.",
+            "It outlines key pillars including AI lifecycle management, third-party dependencies, customer protection, governance strategy, and independent oversight mechanisms."
+          ],
+          "static_gk": "The Reserve Bank of India was established on April 1, 1935, under the RBI Act, 1934, following the Hilton Young Commission recommendations. RBI regulates financial entities under statutory powers provided in the Banking Regulation Act, 1949."
+        },
+        "hi": {
+          "headline": "आरबीआई ने वित्तीय क्षेत्र में उत्तरदायी एआई अपनाने हेतु दिशा-निर्देश जारी किए",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक ने वित्तीय क्षेत्र की संस्थाओं में कृत्रिम बुद्धिमत्ता के सुरक्षित उपयोग के लिए सिद्धांत-आधारित 'आरएएआई गाइडेंस 2026' जारी किया।",
+            "यह ढांचा 26 दिसंबर 2024 को गठित 'फ्री-एआई' (FREE-AI) समिति द्वारा 13 अगस्त 2025 को सौंपी गई रिपोर्ट पर आधारित है।",
+            "इसमें एआई जीवनचक्र प्रबंधन, तृतीय-पक्ष निर्भरता, ग्राहक सुरक्षा, रणनीतिक ढांचा और स्वतंत्र पर्यवेक्षण जैसे प्रमुख पहलुओं को शामिल किया गया है।"
+          ],
+          "static_gk": "भारतीय रिज़र्व बैंक की स्थापना हिल्टन यंग आयोग की सिफारिशों के आधार पर आरबीआई अधिनियम, 1934 के तहत 1 अप्रैल 1935 को हुई थी। रिज़र्व बैंक बैंकिंग विनियमन अधिनियम, 1949 के माध्यम से वित्तीय संस्थानों का नियमन और पर्यवेक्षण करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "ADVANCED",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the 'Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) 2026' issued by the RBI, consider the following statements:\n1. It is based on the recommendations of the FREE-AI Committee constituted in December 2024.\n2. It provides a principle-based framework covering aspects like AI lifecycle management and customer protection in the financial sector.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. RBI prepared the RAAI Guidance 2026 following recommendations of the FREE-AI Committee set up in December 2024. It serves as a principle-based framework covering institutional AI strategy, lifecycle management, third-party risk, and customer protection."
+        },
+        "hi": {
+          "question": "भारतीय रिज़र्व बैंक द्वारा जारी 'वित्तीय क्षेत्र में कृत्रिम बुद्धिमत्ता के जिम्मेदार अंगीकरण पर मार्गदर्शन (RAAI मार्गदर्शन) 2026' के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह दिसंबर 2024 में गठित 'फ्री-एआई' (FREE-AI) समिति की सिफारिशों पर आधारित है।\n2. यह वित्तीय क्षेत्र में एआई जीवनचक्र प्रबंधन और ग्राहक सुरक्षा जैसे पहलुओं को कवर करने वाला एक सिद्धांत-आधारित ढांचा प्रदान करता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। आरबीआई ने दिसंबर 2024 में गठित फ्री-एआई समिति की रिपोर्ट के आधार पर RAAI गाइडेंस 2026 तैयार किया है। यह एआई रणनीति, जीवनचक्र प्रबंधन और ग्राहक सुरक्षा को कवर करने वाला एक सिद्धांत-आधारित ढांचा है।"
+        }
+      }
+    },
+    {
+      "serial_no": 123,
+      "id": "n2n-2026-12-12-0123",
+      "published_date": "2026-12-12",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 7.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Issues Final Directions on Concentration Norms for Rural Co-operative Banks",
+          "bullets": [
+            "The Reserve Bank of India finalized directions on concentration risk management and credit facilities for Rural Co-operative Banks.",
+            "Key measures include prudential exposure limits for single and group counterparties, revised unsecured advance ceilings, and housing loan enhancements.",
+            "Sectoral exposure limits were withdrawn except for real estate, while larger banks with deposits over ₹1,000 crore gained operational flexibility."
+          ],
+          "static_gk": "Rural Co-operative Banks are regulated by the RBI under the Banking Regulation Act, 1949 (as applicable to Co-operative Societies). Additionally, Article 43B of the Constitution directs the State to promote voluntary formation and autonomous functioning of co-operative societies."
+        },
+        "hi": {
+          "headline": "RBI ने ग्रामीण सहकारी बैंकों के संकेंद्रण मानदंडों पर अंतिम दिशानिर्देश जारी किए",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक ने ग्रामीण सहकारी बैंकों (RCBs) के लिए संकेंद्रण जोखिम प्रबंधन और ऋण सुविधाओं पर दिशानिर्देशों को अंतिम रूप दिया।",
+            "इनमें एकल तथा समूह प्रतिपक्षों के लिए विवेकपूर्ण जोखिम सीमाएं, असुरक्षित अग्रिमों पर सीमा और आवास ऋण सीमाओं में वृद्धि शामिल है।",
+            "रियल एस्टेट क्षेत्र को छोड़कर अन्य क्षेत्रीय जोखिम सीमाओं को समाप्त कर दिया गया तथा ₹1,000 करोड़ से अधिक जमा वाले बैंकों को लचीलापन दिया गया।"
+          ],
+          "static_gk": "ग्रामीण सहकारी बैंक, बैंकिंग विनियमन अधिनियम, 1949 (सहकारी समितियों पर लागू) के तहत RBI द्वारा विनियमित होते हैं। इसके अलावा, संविधान का अनुच्छेद 43B राज्यों को सहकारी समितियों के स्वैच्छिक गठन और स्वायत्त कामकाज को बढ़ावा देने का निर्देश देता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the RBI's updated directions on Concentration Risk Management for Rural Co-operative Banks (RCBs), consider the following statements:\n1. Sectoral exposure limits have been withdrawn for all sectors, including the real estate sector.\n2. Larger RCBs with deposits exceeding ₹1,000 crore are allowed flexibility in deciding tenor and moratorium requirements.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 1,
+          "explanation": "Statement 1 is incorrect because sectoral exposure limits were withdrawn for all sectors except the real estate sector. Statement 2 is correct as RCBs with deposits above ₹1,000 crore were granted flexibility regarding tenor and moratorium requirements."
+        },
+        "hi": {
+          "question": "ग्रामीण सहकारी बैंकों (RCBs) के लिए RBI के संकेंद्रण जोखिम प्रबंधन दिशानिर्देशों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. रियल एस्टेट क्षेत्र सहित सभी क्षेत्रों के लिए क्षेत्रीय जोखिम सीमाएं (sectoral exposure limits) पूरी तरह समाप्त कर दी गई हैं।\n2. ₹1,000 करोड़ से अधिक की जमा राशि वाले बड़े RCBs को ऋण अवधि और अधिस्थगन (moratorium) तय करने में लचीलापन दिया गया है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 1,
+          "explanation": "कथन 1 गलत है क्योंकि रियल एस्टेट क्षेत्र को छोड़कर अन्य सभी क्षेत्रों के लिए सीमाएं हटाई गई हैं। कथन 2 सही है क्योंकि ₹1,000 करोड़ से अधिक जमा वाले बैंकों को अवधि और अधिस्थगन आवश्यकताओं में छूट दी गई है।"
+        }
+      }
+    },
     {
       "serial_no": 116,
       "id": "n2n-2026-12-11-0116",

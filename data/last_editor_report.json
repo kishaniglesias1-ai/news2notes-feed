@@ -1,213 +1,241 @@
 {
-  "run_at": "2026-12-11T07:52:56+05:30",
-  "candidates": 92,
+  "run_at": "2026-12-12T07:52:26+05:30",
+  "candidates": 89,
   "picked": 10,
-  "published": 6,
-  "gemini_calls": 27,
+  "published": 2,
+  "gemini_calls": 28,
   "top_scored": [
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Launch of the India-U.S Energy Security Partnership",
-      "why": "Strategic bilateral energy security initiative launched between India and US."
+      "title": "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) Scheme",
+      "why": "Central welfare scheme supporting marginalized individuals and livelihood enterprises."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA)",
+      "why": "Central residential education scheme for SC students in targeted areas."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme",
+      "why": "Central scheme for mechanised sanitation ecosystem and worker safety."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "RBI Press Releases",
       "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
-      "why": "RBI framework for responsible and ethical AI adoption in finance."
+      "why": "RBI regulatory guidance for responsible adoption of AI in financial sector."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
-      "why": "India and Czech Republic elevate relations to strategic partnership."
+      "title": "What next after lapse of Ganga Water Treaty? | Explained",
+      "why": "Implications of the lapse of 30-year India-Bangladesh Ganga Water Treaty"
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Odisha, West Bengal and Uttarakhand Assemblies ratify 132nd Constitutional Amendment",
-      "why": "Ratification of 132nd Constitutional Amendment by state assemblies."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "India, U.S. launch energy security pact to deepen trade, investment",
-      "why": "Bilateral agreement between India and US on energy security cooperation."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Prime Minister meets with Prime Minister of the Czech Republic",
-      "why": "Bilateral summit meeting between India and Czech Republic heads of state."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "India-Czech Republic Joint Statement",
-      "why": "Joint statement outcomes from India-Czech Republic bilateral summit meeting."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "List of Outcomes: Visit of the Prime Minister of India to the Czech Republic",
-      "why": "Official bilateral outcomes and agreements signed during PM's visit."
+      "title": "Delhi, Sikkim, Tripura, Haryana and Rajasthan Assemblies ratify Constitution Amendment Bill",
+      "why": "Ratification of major Constitutional Amendment Bill by multiple state assemblies."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Messaging app providers to ensure graded implementation of SIM binding",
-      "why": "Important telecom cybersecurity measure enforcing SIM binding for messaging apps."
+      "title": "PM Modi Urges Young Athletes to Compete with Courage and Sportsmanship as Khelo India Youth Games 2026 Begin in Hyderabad",
+      "why": "Inauguration of Khelo India Youth Games 2026 in Hyderabad."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today",
-      "why": "Major bilateral economic and financial summit between India and United Kingdom."
+      "title": "Nasha Mukt Bharat Abhiyaan (NMBA)",
+      "why": "Flagship government campaign addressing substance abuse across India."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Nation Takes Collective Pledge for a Drug-Free India on First ‘Nasha Mukti Sankalp Diwas’; 10th of Every Month to Be Observed as ‘Nasha Mukti Sankalp Diwas’ Across The Country",
-      "why": "Government declares 10th of every month as Nasha Mukti Sankalp Diwas."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "RBI Press Releases",
-      "title": "Final Directions on Concentration Norms of RCBs",
-      "why": "Final regulatory guidelines on concentration risk for rural co-operative banks."
+      "title": "INDIAN ARMY SHOWCASES SOLDIER-DRIVEN INNOVATIONS AT ‘INNO-YODDHA 2026-27’",
+      "why": "Indian Army exhibition highlighting soldier-led technological innovations."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "RBI Press Releases",
       "title": "Developments in India’s Balance of Payments for the Month of October 2026",
-      "why": "Official macroeconomic data release on India's Balance of Payments."
+      "why": "Official monthly economic data release on Balance of Payments."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "PM Modi four-nation tour LIVE: At Toronto rally, Modi credits Carney for 'new momentum' in India-Canada ties",
+      "why": "PM Modi's bilateral visit to Canada to strengthen strategic ties"
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
+      "why": "PM Modi arrives in Canada to advance bilateral strategic partnership"
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Karnataka Legislature passes Cow Protection Bill to replace the BJP govt’s Anti-Cow Slaughter law amid protests by BJP",
+      "why": "Karnataka Assembly passes new Cow Protection Bill modifying older law"
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "University of Western Australia opens campus in Chennai",
+      "why": "University of Western Australia opens its offshore campus in Chennai"
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "What fuels fears of curtailed powers for newly created Ladakh hill councils? | Explained",
+      "why": "Governance and constitutional devolution issues surrounding Ladakh Hill Development Councils."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "India, Kenya review defence cooperation, explore industrial partnerships",
+      "why": "5th India-Kenya Joint Defence Cooperation Committee meeting on industrial partnerships."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "India-Australia trade surges, but investment ties offer bigger opportunity: Philip Green",
+      "why": "Bilateral trade analysis and supply chain partnerships between India and Australia."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "CSIR-NIScPR Hosts IISF-2026 Curtain Raiser and Outreach Event",
+      "why": "Curtain raiser event for India International Science Festival 2026."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "National Commissions, Finance and Development",
+      "why": "Institutional updates regarding social welfare finance and development corporations."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "RBI Press Releases",
+      "title": "Final Directions on Concentration Norms of RCBs",
+      "why": "Final RBI regulatory guidelines on risk concentration for rural co-operatives."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
       "source": "RBI Press Releases",
       "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
-      "why": "Regulatory draft on acquisition of control and shareholding in NBFCs."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Maharashtra Assembly passes Bill against organised exam paper leaks",
-      "why": "State Bill imposing strict penalties for organized exam paper leaks."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
-      "why": "Congratulations to newly appointed foreign prime minister strengthening diplomatic ties."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Gut bacteria may hold key to conserving India’s Slender Loris",
-      "why": "Scientific study on conserving threatened Slender Loris species."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Infosys signs agreement with Sri Lankan government for Unique Digital Identity project",
-      "why": "Major tech agreement for Sri Lanka's Unique Digital Identity project."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Prime Minister’s press statement during a joint press statement with the Prime Minister of the Czech Republic",
-      "why": "Diplomatic press statement during Czech Prime Minister's official visit."
+      "why": "Draft RBI regulations on acquisition of ownership and control in NBFCs."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "NHRC, India organises a National Conference on ‘Inheriting the Climate: Child Rights, Intergenerational Equity and Climate Justice in India’",
-      "why": "Human rights conference addressing climate change and child rights."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly”",
-      "why": "Quarterly trade report published by NITI Aayog analyzing trade dynamics."
+      "source": "The Hindu National",
+      "title": "Unchecked infrastructure expansion, tourism threaten mountain ecosystems, say experts",
+      "why": "Ecological concern over rapid infrastructure expansion in fragile mountain regions."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Ministry of Panchayati Raj Holds Second Regional Workshop in Kolkata to Facilitate Effective Implementation of 16th Finance Commission Recommendations for Rural Local Bodies",
-      "why": "Regional workshop on implementing 16th Finance Commission recommendations for rural bodies."
+      "source": "The Hindu National",
+      "title": "Controversial Nagaland Bill referred to Select Committee",
+      "why": "State legislation on indigenous resident status referred to select committee."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "A bold new orbit for Telangana’s growth ambition",
-      "why": "Telangana Global Summit secures major investment commitments across key sectors."
+      "title": "7.5 lakh passengers travel along Bairabi-Sairang railway line in Mizoram in one year since opening",
+      "why": "Strategic railway infrastructure connecting Mizoram to national network."
     },
     {
       "score": 7.0,
-      "level": "INTERMEDIATE",
+      "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Women in Cloud, Veeam Software launch initiative to train one lakh women in AI, cybersecurity",
-      "why": "PPP initiative to train one lakh women in AI and cybersecurity."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Malappuram, Kozhikode step up Nipah surveillance after cases reported in Telangana",
-      "why": "Heightened public health surveillance for Nipah virus."
+      "title": "RIL to pay Centre ₹16,371 crore, settle KG Basin gas dispute",
+      "why": "Major financial settlement between Reliance Industries and Centre over energy dispute."
     }
   ],
   "rejected": [
     {
-      "title": "Launch of the India-U.S Energy Security Partnership",
+      "title": "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) Scheme",
       "reason": "fact check",
       "problems": [
-        "The bullets contain specific facts and details (e.g., focus on clean energy technologies, energy access, resilient supply chains, and low-carbon trade) that are not supported by the brief source text."
+        "Bullet points contain details regarding sub-schemes for transgender persons, begging, skill development, medical facilities, and economic linkages that are absent from the source text."
       ]
     },
     {
-      "title": "Odisha, West Bengal and Uttarakhand Assemblies ratify 132nd Constitutional Amendment",
+      "title": "Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA)",
       "reason": "fact check",
       "problems": [
-        "Bullet 1 mentions that the amendment bill is 'linked to delimitation', which is not supported by the SOURCE."
+        "The Ministry of Social Justice and Empowerment and details regarding Scheduled Caste (SC) students are not mentioned in the provided SOURCE."
       ]
     },
     {
-      "title": "Messaging app providers to ensure graded implementation of SIM binding",
+      "title": "National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme",
       "reason": "fact check",
       "problems": [
-        "The bullets contain claims regarding the specific aims (curbing cyber fraud, online scams, unauthorized account access) and details of SIM binding that are absent from the provided source text."
+        "The organisations (Ministry of Social Justice and Empowerment, Ministry of Housing and Urban Affairs) and specific details in the bullets are not supported by the provided SOURCE text."
+      ]
+    },
+    {
+      "title": "What next after lapse of Ganga Water Treaty? | Explained",
+      "reason": "fact check",
+      "problems": [
+        "The year '1996' in the headline and first bullet is not present in or supported by the source text."
       ]
     },
     {
       "title": "Developments in India’s Balance of Payments for the Month of October 2026",
       "reason": "fact check",
       "problems": [
-        "Organisation 'RBI' in the headline is not supported by the source text."
+        "Headline mentions the organization 'RBI', which is not supported by or mentioned in the source text."
+      ]
+    },
+    {
+      "title": "PM Modi four-nation tour LIVE: At Toronto rally, Modi credits Carney for 'new momentum' in India-Canada ties",
+      "reason": "fact check",
+      "problems": [
+        "The first name 'Mark' in 'Mark Carney' is not mentioned in the source (only 'Carney' is stated)."
+      ]
+    },
+    {
+      "title": "University of Western Australia opens campus in Chennai",
+      "reason": "fact check",
+      "problems": [
+        "The location 'Tamil Nadu' in the first bullet is not mentioned in the source text."
+      ]
+    },
+    {
+      "title": "India-Australia trade surges, but investment ties offer bigger opportunity: Philip Green",
+      "reason": "fact check",
+      "problems": [
+        "The designation 'Australian High Commissioner' for Philip Green is not present in the provided source."
       ]
     }
   ]
