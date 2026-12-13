@@ -1,241 +1,206 @@
 {
-  "run_at": "2026-12-12T07:52:26+05:30",
-  "candidates": 89,
-  "picked": 10,
-  "published": 2,
+  "run_at": "2026-12-13T08:10:52+05:30",
+  "candidates": 150,
+  "picked": 9,
+  "published": 6,
   "gemini_calls": 28,
   "top_scored": [
     {
-      "score": 9.0,
+      "score": 10.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) Scheme",
-      "why": "Central welfare scheme supporting marginalized individuals and livelihood enterprises."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA)",
-      "why": "Central residential education scheme for SC students in targeted areas."
+      "title": "On ratification by State Legislatures and after assent of Hon’ble President, the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026 becomes the Constitution(One Hundred and Seventh Amendment) Act, 2026",
+      "why": "Enactment of the 107th Constitutional Amendment Act 2026"
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme",
-      "why": "Central scheme for mechanised sanitation ecosystem and worker safety."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "RBI Press Releases",
-      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
-      "why": "RBI regulatory guidance for responsible adoption of AI in financial sector."
+      "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
+      "why": "Negotiations concluded for India-Canada Comprehensive Economic Partnership Agreement"
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "What next after lapse of Ganga Water Treaty? | Explained",
-      "why": "Implications of the lapse of 30-year India-Bangladesh Ganga Water Treaty"
+      "title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
+      "why": "Announcement of India-Canada trade pact conclusion"
+    },
+    {
+      "score": 9.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "It is a done deal: Goyal on conclusion of India-Canada trade pact",
+      "why": "Commerce Minister statement on finalized India-Canada CEPA"
+    },
+    {
+      "score": 9.0,
+      "level": "BASIC",
+      "source": "The Hindu National",
+      "title": "Pavan Kapoor | Playing it cool",
+      "why": "Pavan Kapoor appointed as India's new Foreign Secretary."
+    },
+    {
+      "score": 9.0,
+      "level": "INTERMEDIATE",
+      "source": "Indian Express India",
+      "title": "India, Canada sign $48-billion landmark trade pact, PM Modi calls it ‘historic milestone’",
+      "why": "Landmark $48-billion trade pact signed between India and Canada."
+    },
+    {
+      "score": 9.0,
+      "level": "BASIC",
+      "source": "Indian Express India",
+      "title": "Women make up 21% of IAF’s latest 252 cadets, 3 commissioned as fighter pilots",
+      "why": "Women comprise 21% of latest IAF cadets with three commissioned as fighter pilots."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Delhi, Sikkim, Tripura, Haryana and Rajasthan Assemblies ratify Constitution Amendment Bill",
-      "why": "Ratification of major Constitutional Amendment Bill by multiple state assemblies."
+      "source": "Indian Express India",
+      "title": "India, Czech Republic elevate ties to strategic partnership, aim to step up bilateral trade",
+      "why": "Bilateral ties elevated to Strategic Partnership; crucial for international relations."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "India ratifies UN High Seas Treaty month before first New York COP1 meet",
+      "why": "Major international environmental agreement ratified by India under UN BBNJ framework."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Congress, Left close ranks as Kerala becomes first state to reject Delimitation Bill",
+      "why": "First state assembly resolution opposing Delimitation Bill; landmark federalism issue."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "PM Modi Urges Young Athletes to Compete with Courage and Sportsmanship as Khelo India Youth Games 2026 Begin in Hyderabad",
-      "why": "Inauguration of Khelo India Youth Games 2026 in Hyderabad."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Nasha Mukt Bharat Abhiyaan (NMBA)",
-      "why": "Flagship government campaign addressing substance abuse across India."
+      "title": "Prime Minister meets with the Governor General of Canada",
+      "why": "PM Narendra Modi bilateral meeting with Governor General of Canada"
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "INDIAN ARMY SHOWCASES SOLDIER-DRIVEN INNOVATIONS AT ‘INNO-YODDHA 2026-27’",
-      "why": "Indian Army exhibition highlighting soldier-led technological innovations."
+      "title": "Prime Minister’s Visit to Canada",
+      "why": "Official visit of Prime Minister Narendra Modi to Canada"
     },
     {
       "score": 8.0,
-      "level": "ADVANCED",
-      "source": "RBI Press Releases",
-      "title": "Developments in India’s Balance of Payments for the Month of October 2026",
-      "why": "Official monthly economic data release on Balance of Payments."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "PM Modi four-nation tour LIVE: At Toronto rally, Modi credits Carney for 'new momentum' in India-Canada ties",
-      "why": "PM Modi's bilateral visit to Canada to strengthen strategic ties"
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
-      "why": "PM Modi arrives in Canada to advance bilateral strategic partnership"
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Karnataka Legislature passes Cow Protection Bill to replace the BJP govt’s Anti-Cow Slaughter law amid protests by BJP",
-      "why": "Karnataka Assembly passes new Cow Protection Bill modifying older law"
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "University of Western Australia opens campus in Chennai",
-      "why": "University of Western Australia opens its offshore campus in Chennai"
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "What fuels fears of curtailed powers for newly created Ladakh hill councils? | Explained",
-      "why": "Governance and constitutional devolution issues surrounding Ladakh Hill Development Councils."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "India, Kenya review defence cooperation, explore industrial partnerships",
-      "why": "5th India-Kenya Joint Defence Cooperation Committee meeting on industrial partnerships."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "India-Australia trade surges, but investment ties offer bigger opportunity: Philip Green",
-      "why": "Bilateral trade analysis and supply chain partnerships between India and Australia."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "CSIR-NIScPR Hosts IISF-2026 Curtain Raiser and Outreach Event",
-      "why": "Curtain raiser event for India International Science Festival 2026."
-    },
-    {
-      "score": 7.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "National Commissions, Finance and Development",
-      "why": "Institutional updates regarding social welfare finance and development corporations."
+      "title": "List of Outcomes: Prime Minister’s visit to Canada",
+      "why": "Outcomes and bilateral agreements during PM Modi's Canada visit"
     },
     {
-      "score": 7.0,
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Prime Minister’s press statement during a joint press statement with the Prime Minister of Canada",
+      "why": "Joint press statement highlights during PM Modi's visit to Canada"
+    },
+    {
+      "score": 8.0,
       "level": "ADVANCED",
-      "source": "RBI Press Releases",
-      "title": "Final Directions on Concentration Norms of RCBs",
-      "why": "Final RBI regulatory guidelines on risk concentration for rural co-operatives."
+      "source": "PIB India",
+      "title": "Delimitation and Women Reservation",
+      "why": "Polity significance of Delimitation and Women Reservation integration"
     },
     {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "RBI Press Releases",
-      "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
-      "why": "Draft RBI regulations on acquisition of ownership and control in NBFCs."
+      "score": 8.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah presents the President’s Colour to Bihar Police in Patna",
+      "why": "President's Colour presented to Bihar Police in Patna"
     },
     {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Unchecked infrastructure expansion, tourism threaten mountain ecosystems, say experts",
-      "why": "Ecological concern over rapid infrastructure expansion in fragile mountain regions."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Controversial Nagaland Bill referred to Select Committee",
-      "why": "State legislation on indigenous resident status referred to select committee."
-    },
-    {
-      "score": 7.0,
+      "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "7.5 lakh passengers travel along Bairabi-Sairang railway line in Mizoram in one year since opening",
-      "why": "Strategic railway infrastructure connecting Mizoram to national network."
+      "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 Leaders’ meeting in U.S.",
+      "why": "PM Modi four-nation tour including US G20 summit"
     },
     {
-      "score": 7.0,
+      "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "RIL to pay Centre ₹16,371 crore, settle KG Basin gas dispute",
-      "why": "Major financial settlement between Reliance Industries and Centre over energy dispute."
+      "title": "Modi says India, Canada to work together against terrorism; backs Ottawa's Indo-Pacific role",
+      "why": "India-Canada counter-terrorism cooperation and Indo-Pacific vision"
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Modi says India, Canada to deepen energy partnership; eyes greater nuclear cooperation",
+      "why": "India-Canada partnership expansion in energy and nuclear sector"
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Delimitation vote triggers political slugfest in Haryana",
+      "why": "Haryana Assembly ratifies 132nd Constitutional Amendment Bill on delimitation."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Government allows duty-free raw sugar imports without volume cap until July 2027",
+      "why": "Government removes quota cap on duty-free raw sugar imports until 2027."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Norway envoy sees stronger maritime, energy investment under $100 billion TEPA pact",
+      "why": "Norway highlights maritime and energy investments under $100-billion TEPA pact."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "Indian Express India",
+      "title": "AK-203 ‘SHER’ not merely a rifle, but roar of Aatmanirbhar Bharat: Rajnath Singh",
+      "why": "Rajnath Singh highlights indigenous production milestone of AK-203 'SHER' rifle."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "PM Modi signals reset in India-Canada ties: ‘Dream together, deliver together’",
+      "why": "Major diplomatic reset signal between India and Canada for foreign policy."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "PM Modi looks to build strategic ties with Israel’s leader Gadi Eisenkot",
+      "why": "High-level bilateral strategic engagement between India and Israel."
     }
   ],
   "rejected": [
     {
-      "title": "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) Scheme",
+      "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
       "reason": "fact check",
       "problems": [
-        "Bullet points contain details regarding sub-schemes for transgender persons, begging, skill development, medical facilities, and economic linkages that are absent from the source text."
+        "Bullets 2 and 3 contain details and facts (such as boosting trade in goods and services, enhancing market access, and strategic commercial engagement) that are not present in the provided source."
       ]
     },
     {
-      "title": "Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA)",
+      "title": "India, Canada sign $48-billion landmark trade pact, PM Modi calls it ‘historic milestone’",
       "reason": "fact check",
       "problems": [
-        "The Ministry of Social Justice and Empowerment and details regarding Scheduled Caste (SC) students are not mentioned in the provided SOURCE."
+        "Bullet 3 contains specific facts (reducing tariff barriers, facilitating strategic investments, and strengthening market access) that are not supported by or mentioned in the source."
       ]
     },
     {
-      "title": "National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme",
+      "title": "Delimitation and Women Reservation",
       "reason": "fact check",
       "problems": [
-        "The organisations (Ministry of Social Justice and Empowerment, Ministry of Housing and Urban Affairs) and specific details in the bullets are not supported by the provided SOURCE text."
-      ]
-    },
-    {
-      "title": "What next after lapse of Ganga Water Treaty? | Explained",
-      "reason": "fact check",
-      "problems": [
-        "The year '1996' in the headline and first bullet is not present in or supported by the source text."
-      ]
-    },
-    {
-      "title": "Developments in India’s Balance of Payments for the Month of October 2026",
-      "reason": "fact check",
-      "problems": [
-        "Headline mentions the organization 'RBI', which is not supported by or mentioned in the source text."
-      ]
-    },
-    {
-      "title": "PM Modi four-nation tour LIVE: At Toronto rally, Modi credits Carney for 'new momentum' in India-Canada ties",
-      "reason": "fact check",
-      "problems": [
-        "The first name 'Mark' in 'Mark Carney' is not mentioned in the source (only 'Carney' is stated)."
-      ]
-    },
-    {
-      "title": "University of Western Australia opens campus in Chennai",
-      "reason": "fact check",
-      "problems": [
-        "The location 'Tamil Nadu' in the first bullet is not mentioned in the source text."
-      ]
-    },
-    {
-      "title": "India-Australia trade surges, but investment ties offer bigger opportunity: Philip Green",
-      "reason": "fact check",
-      "problems": [
-        "The designation 'Australian High Commissioner' for Philip Green is not present in the provided source."
+        "Headline and bullets contain specific facts, numbers, names, and organisations (e.g., '106th Constitutional Amendment Act', 'one-third', 'Lok Sabha', 'Delhi Assembly', 'Article 82', 'Delimitation Commission') that are not supported by the provided SOURCE."
       ]
     }
   ]

@@ -1,8 +1,409 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 123,
+  "total_cards": 129,
   "cards": [
+    {
+      "serial_no": 124,
+      "id": "n2n-2026-12-13-0124",
+      "published_date": "2026-12-13",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "CUET"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 10.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348852"
+      },
+      "content": {
+        "en": {
+          "headline": "Constitution 132nd Amendment Bill Becomes 107th Constitutional Amendment Act",
+          "bullets": [
+            "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026 has officially become the Constitution (One Hundred and Seventh Amendment) Act, 2026.",
+            "The enactment followed formal ratification by the required number of State Legislatures across the country.",
+            "The amendment process concluded after receiving the official assent of the President of India."
+          ],
+          "static_gk": "Article 368 of the Indian Constitution details the procedure for constitutional amendments. Provisions affecting federal structure require ratification by at least half of the State Legislatures prior to Presidential assent."
+        },
+        "hi": {
+          "headline": "132वां संविधान संशोधन विधेयक 107वां संविधान संशोधन अधिनियम, 2026 बना",
+          "bullets": [
+            "132वां संविधान संशोधन विधेयक, 2026 अब आधिकारिक तौर पर 107वां संविधान संशोधन अधिनियम, 2026 बन गया है।",
+            "यह अधिनियम राज्य विधानमंडलों द्वारा आवश्यक अनुसमर्थन प्राप्त करने के बाद पारित किया गया है।",
+            "संशोधन की प्रक्रिया भारत के माननीय राष्ट्रपति की स्वीकृति प्राप्त होने के बाद संपन्न हुई।"
+          ],
+          "static_gk": "भारतीय संविधान का अनुच्छेद 368 संविधान संशोधन की प्रक्रिया का विवरण देता है। संघीय ढांचे को प्रभावित करने वाले प्रावधानों के लिए राष्ट्रपति की स्वीकृति से पहले कम से कम आधे राज्य विधानमंडलों के अनुसमर्थन की आवश्यकता होती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Under Article 368 of the Indian Constitution, which condition is mandatory for a Constitutional Amendment Bill affecting federal provisions before Presidential assent?",
+          "options": [
+            "Ratification by the Legislatures of not less than one-half of the States",
+            "Approval by a simple majority in the Inter-State Council",
+            "Ratification by two-thirds of all Union Territory Legislative Assemblies",
+            "Prior advisory approval from the Supreme Court of India"
+          ],
+          "correct_index": 0,
+          "explanation": "Under Article 368(2) of the Indian Constitution, amendments modifying specified federal features require ratification by resolutions passed by the legislatures of at least one-half of the States before being presented to the President for assent."
+        },
+        "hi": {
+          "question": "भारतीय संविधान के अनुच्छेद 368 के तहत, संघीय प्रावधानों को प्रभावित करने वाले संविधान संशोधन विधेयक के लिए राष्ट्रपति की स्वीकृति से पहले कौन सी शर्त अनिवार्य है?",
+          "options": [
+            "कम से कम आधे राज्यों के विधानमंडलों द्वारा अनुसमर्थन",
+            "अंतर-राज्य परिषद में साधारण बहुमत से मंजूरी",
+            "सभी केंद्र शासित प्रदेशों की विधानसभाओं के दो-तिहाई द्वारा अनुसमर्थन",
+            "भारत के सर्वोच्च न्यायालय से पूर्व परामर्शदात्री स्वीकृति"
+          ],
+          "correct_index": 0,
+          "explanation": "संविधान के अनुच्छेद 368(2) के तहत, संघीय विशेषताओं में संशोधन करने वाले विधेयकों को राष्ट्रपति के समक्ष स्वीकृति के लिए प्रस्तुत करने से पहले कम से कम आधे राज्यों के विधानमंडलों द्वारा अनुसमर्थन आवश्यक है।"
+        }
+      }
+    },
+    {
+      "serial_no": 125,
+      "id": "n2n-2026-12-13-0125",
+      "published_date": "2026-12-13",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING",
+        "RAILWAYS",
+        "DEFENCE",
+        "CUET"
+      ],
+      "subject": "National Affairs",
+      "importance": "HIGH",
+      "level": "BASIC",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/pavan-kapoor-playing-it-cool/article71808730.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Pavan Kapoor Appointed as India's New Foreign Secretary",
+          "bullets": [
+            "Pavan Kapoor has been appointed as India's next Foreign Secretary and will take charge on December 30.",
+            "He currently serves as the deputy National Security Adviser of India.",
+            "In his previous diplomatic assignments, he served as India's Ambassador to Russia as well as Ambassador to Israel."
+          ],
+          "static_gk": "The Foreign Secretary is the administrative head of the Ministry of External Affairs in India. The Ministry of External Affairs was established in 1946 and is headquartered in New Delhi."
+        },
+        "hi": {
+          "headline": "पवन कपूर होंगे भारत के नए विदेश सचिव",
+          "bullets": [
+            "पवन कपूर 30 दिसंबर को भारत के नए विदेश सचिव के रूप में पदभार ग्रहण करेंगे।",
+            "वह वर्तमान में भारत के उप राष्ट्रीय सुरक्षा सलाहकार के रूप में कार्यरत हैं।",
+            "इससे पहले वे रूस और इजरायल में भारत के राजदूत के रूप में अपनी सेवाएं दे चुके हैं।"
+          ],
+          "static_gk": "विदेश सचिव भारत के विदेश मंत्रालय का प्रशासनिक प्रमुख होता है। विदेश मंत्रालय की स्थापना वर्ष 1946 में हुई थी और इसका मुख्यालय नई दिल्ली में स्थित है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "EASY",
+        "target_exam": "SSC CGL",
+        "en": {
+          "question": "Who will take over as India's new Foreign Secretary on December 30?",
+          "options": [
+            "Pavan Kapoor",
+            "Ajit Doval",
+            "Vinay Mohan Kwatra",
+            "Vikram Misri"
+          ],
+          "correct_index": 0,
+          "explanation": "Pavan Kapoor, currently serving as Deputy National Security Adviser, will assume charge as Foreign Secretary on December 30."
+        },
+        "hi": {
+          "question": "30 दिसंबर को भारत के नए विदेश सचिव के रूप में कौन पदभार ग्रहण करेगा?",
+          "options": [
+            "पवन कपूर",
+            "अजीत डोभाल",
+            "विनय मोहन क्वात्रा",
+            "विक्रम मिसरी"
+          ],
+          "correct_index": 0,
+          "explanation": "वर्तमान में उप राष्ट्रीय सुरक्षा सलाहकार के रूप में कार्यरत पवन कपूर 30 दिसंबर को विदेश सचिव का पदभार संभालेंगे।"
+        }
+      }
+    },
+    {
+      "serial_no": 126,
+      "id": "n2n-2026-12-13-0126",
+      "published_date": "2026-12-13",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING",
+        "RAILWAYS",
+        "DEFENCE",
+        "CUET"
+      ],
+      "subject": "Defence & Security",
+      "importance": "HIGH",
+      "level": "BASIC",
+      "ai_score": 9.0,
+      "source": {
+        "name": "Indian Express India",
+        "url": "https://indianexpress.com/article/india/women-make-up-21-of-iafs-latest-252-cadets-3-commissioned-as-fighter-pilots-11003099/"
+      },
+      "content": {
+        "en": {
+          "headline": "Women Account for 21% of Latest Indian Air Force Cadets",
+          "bullets": [
+            "The Indian Air Force successfully commissioned a total batch of 252 new cadets into service.",
+            "Women accounted for 21 percent of the total newly commissioned cadets in the latest IAF course.",
+            "Out of the total female cadets, three women officers were successfully commissioned as fighter pilots."
+          ],
+          "static_gk": "The Indian Air Force (IAF) was officially established on October 8, 1932, and has its headquarters in New Delhi. Air Force Day is celebrated every year on October 8."
+        },
+        "hi": {
+          "headline": "भारतीय वायुसेना के नए 252 कैडेटों में 21% महिलाएं शामिल",
+          "bullets": [
+            "भारतीय वायुसेना के नए बैच में कुल 252 कैडेटों को अधिकारी के रूप में शामिल किया गया।",
+            "नव-नियुक्त अधिकारियों में महिलाओं की हिस्सेदारी कुल कैडेट शक्ति का 21 प्रतिशत रही।",
+            "कुल महिला अधिकारियों में से तीन महिला अधिकारियों को फाइटर पायलट के रूप में कमीशन मिला।"
+          ],
+          "static_gk": "भारतीय वायुसेना (IAF) की स्थापना आधिकारिक तौर पर 8 अक्टूबर 1932 को हुई थी और इसका मुख्यालय नई दिल्ली में स्थित है। प्रतिवर्ष 8 अक्टूबर को वायुसेना दिवस मनाया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "EASY",
+        "target_exam": "SSC / Defence",
+        "en": {
+          "question": "How many female officers were commissioned as fighter pilots in the latest Indian Air Force batch of 252 cadets?",
+          "options": [
+            "3",
+            "5",
+            "7",
+            "10"
+          ],
+          "correct_index": 0,
+          "explanation": "Out of the 252 newly commissioned Indian Air Force cadets, women made up 21% of the strength, with 3 female officers commissioned as fighter pilots."
+        },
+        "hi": {
+          "question": "भारतीय वायुसेना के 252 कैडेटों के नवीनतम बैच में कितनी महिला अधिकारियों को फाइटर पायलट के रूप में कमीशन दिया गया?",
+          "options": [
+            "3",
+            "5",
+            "7",
+            "10"
+          ],
+          "correct_index": 0,
+          "explanation": "भारतीय वायुसेना के कुल 252 नए कैडेटों में महिलाओं की हिस्सेदारी 21% रही, जिनमें से 3 महिला अधिकारियों को फाइटर पायलट के रूप में कमीशन मिला।"
+        }
+      }
+    },
+    {
+      "serial_no": 127,
+      "id": "n2n-2026-12-13-0127",
+      "published_date": "2026-12-13",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "Indian Express India",
+        "url": "https://indianexpress.com/article/india/india-czech-republic-strategic-partnership-trade-narendra-modi-visit-11002138/"
+      },
+      "content": {
+        "en": {
+          "headline": "India and Czech Republic Elevate Bilateral Relations to Strategic Partnership",
+          "bullets": [
+            "India and the Czech Republic have officially elevated their diplomatic ties to a strategic partnership.",
+            "Both nations agreed to enhance collaboration across key economic sectors to significantly boost bilateral trade.",
+            "The strategic elevation reflects a mutual commitment to deepen economic engagement and diplomatic cooperation between the two countries."
+          ],
+          "static_gk": "The Czech Republic is a landlocked nation located in Central Europe, with its capital at Prague. Diplomatic relations between India and the former Czechoslovakia were officially established in 1948."
+        },
+        "hi": {
+          "headline": "भारत और चेक गणराज्य ने संबंधों को रणनीतिक साझेदारी में बदला",
+          "bullets": [
+            "भारत और चेक गणराज्य ने अपने राजनयिक संबंधों को आधिकारिक तौर पर रणनीतिक साझेदारी के स्तर पर उन्नत किया है।",
+            "दोनों देशों ने प्रमुख आर्थिक क्षेत्रों में सहयोग बढ़ाने और द्विपक्षीय व्यापार को गति देने पर सहमति व्यक्त की।",
+            "यह निर्णय दोनों राष्ट्रों के बीच समग्र राजनयिक और आर्थिक जुड़ाव को मजबूत करने के उद्देश्य से लिया गया है।"
+          ],
+          "static_gk": "चेक गणराज्य मध्य यूरोप में स्थित एक भू-आबद्ध (लैंडलॉक) देश है, जिसकी राजधानी प्राग है। भारत और तत्कालीन चेकोस्लोवाकिया के बीच राजनयिक संबंध वर्ष 1948 में स्थापित हुए थे।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to India's foreign relations, consider the following statements regarding the Czech Republic:\n1. It is a landlocked country located in Central Europe.\n2. India established diplomatic relations with the former Czechoslovakia in 1948.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "The Czech Republic is a landlocked nation in Central Europe. Diplomatic relations between India and Czechoslovakia were established in 1948, which continued with the Czech Republic post-1993."
+        },
+        "hi": {
+          "question": "भारत के विदेश संबंधों के संदर्भ में, चेक गणराज्य के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह मध्य यूरोप में स्थित एक भू-आबद्ध (लैंडलॉक) देश है।\n2. भारत ने वर्ष 1948 में तत्कालीन चेकोस्लोवाकिया के साथ राजनयिक संबंध स्थापित किए थे।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "चेक गणराज्य मध्य यूरोप में स्थित एक भू-आबद्ध देश है। भारत ने 1948 में चेकोस्लोवाकिया के साथ राजनयिक संबंध स्थापित किए थे, जो 1993 में विभाजन के बाद चेक गणराज्य के साथ बने रहे।"
+        }
+      }
+    },
+    {
+      "serial_no": 128,
+      "id": "n2n-2026-12-13-0128",
+      "published_date": "2026-12-13",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/haryana/delimitation-vote-triggers-political-slugfest-in-haryana/article71808159.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Haryana Assembly Ratifies Constitution 132nd Amendment Bill on Delimitation",
+          "bullets": [
+            "The Haryana Legislative Assembly ratified the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, on December 11.",
+            "The amendment bill pertains to delimitation and triggered intense political debate within the state assembly.",
+            "The ratification motion passed with 49 votes cast in favour of the bill and 38 votes cast against it."
+          ],
+          "static_gk": "Under Article 368 of the Indian Constitution, constitutional amendment bills affecting federal provisions require ratification by at least half of the State Legislatures. Article 82 provides for the reallocation of parliamentary seats and readjustment of constituencies after each census through a Delimitation Act."
+        },
+        "hi": {
+          "headline": "हरियाणा विधानसभा ने परिसीमन से संबंधित 132वें संविधान संशोधन विधेयक को दी मंजूरी",
+          "bullets": [
+            "हरियाणा विधानसभा ने 11 दिसंबर को संविधान (एक सौ बत्तीसवां संशोधन) विधेयक, 2026 को अनुसमर्थित किया।",
+            "यह संशोधन विधेयक परिसीमन से संबंधित है, जिसने राज्य विधानसभा के भीतर गहन राजनीतिक बहस को जन्म दिया।",
+            "इस अनुसमर्थन प्रस्ताव के समर्थन में 49 मत पड़े, जबकि इसके विरोध में 38 मत दर्ज किए गए।"
+          ],
+          "static_gk": "भारतीय संविधान के अनुच्छेद 368 के तहत, संघीय ढांचे को प्रभावित करने वाले संविधान संशोधन विधेयकों के लिए कम से कम आधे राज्यों के विधानमंडलों के अनुसमर्थन की आवश्यकता होती है। अनुच्छेद 82 प्रत्येक जनगणना के बाद परिसीमन अधिनियम के माध्यम से संसदीय निर्वाचन क्षेत्रों के समायोजन का प्रावधान करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the constitutional amendment procedure under Article 368 of the Indian Constitution, consider the following statements regarding ratification by State Legislatures:",
+          "options": [
+            "Ratification requires approval from not less than half of the State Legislatures by a simple majority.",
+            "State Legislatures must pass the ratification resolution by a special majority of two-thirds of present members.",
+            "The Constitution sets a strict deadline of six months for states to ratify an amendment bill.",
+            "A state legislature can withdraw its ratification once passed if a new government takes office."
+          ],
+          "correct_index": 0,
+          "explanation": "Constitutional amendment bills requiring state ratification under Article 368 must be approved by at least half of the state legislatures by a simple majority of members present and voting. The Constitution prescribes no time limit for states to ratify such bills."
+        },
+        "hi": {
+          "question": "भारतीय संविधान के अनुच्छेद 368 के तहत राज्य विधानमंडलों द्वारा अनुसमर्थन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+          "options": [
+            "अनुसमर्थन के लिए कम से कम आधे राज्यों के विधानमंडलों द्वारा साधारण बहुमत से स्वीकृति आवश्यक है।",
+            "राज्य विधानमंडलों को उपस्थित सदस्यों के दो-तिहाई विशेष बहुमत से अनुसमर्थन प्रस्ताव पारित करना होता है।",
+            "संविधान राज्यों के लिए संशोधन विधेयक का अनुसमर्थन करने हेतु छह महीने की सख्त समय-सीमा तय करता है।",
+            "नई सरकार बनने पर राज्य विधानमंडल एक बार पारित अनुसमर्थन को वापस ले सकता है।"
+          ],
+          "correct_index": 0,
+          "explanation": "अनुच्छेद 368 के तहत राज्य अनुसमर्थन की आवश्यकता वाले संविधान संशोधन विधेयकों को कम से कम आधे राज्यों के विधानमंडलों द्वारा उपस्थित और मतदान करने वाले सदस्यों के साधारण बहुमत से पारित होना अनिवार्य है। इसके लिए संविधान में कोई समय-सीमा निर्धारित नहीं की गई है।"
+        }
+      }
+    },
+    {
+      "serial_no": 129,
+      "id": "n2n-2026-12-13-0129",
+      "published_date": "2026-12-13",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/government-allows-duty-free-raw-sugar-imports-without-volume-cap-until-july-2027/article71808843.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Government Allows Duty-Free Raw Sugar Imports Without Cap Until July 2027",
+          "bullets": [
+            "The Indian government has permitted duty-free imports of raw sugar without any volume restrictions.",
+            "This duty-free import window for raw sugar will remain effective until July 2027.",
+            "Earlier, the government had allowed duty-free raw sugar imports capped at 1 million tonnes under a Tariff Rate Quota."
+          ],
+          "static_gk": "Sugar trade and pricing in India are monitored under the Essential Commodities Act, 1955. The Fair and Remunerative Price (FRP) for sugarcane is recommended by the Commission for Agricultural Costs and Prices (CACP)."
+        },
+        "hi": {
+          "headline": "सरकार ने जुलाई 2027 तक बिना मात्रा सीमा के शुल्क मुक्त कच्ची चीनी आयात की अनुमति दी",
+          "bullets": [
+            "केंद्र सरकार ने बिना किसी मात्रात्मक सीमा के कच्ची चीनी के शुल्क मुक्त आयात की अनुमति दी है।",
+            "कच्ची चीनी के शुल्क मुक्त आयात का यह प्रावधान जुलाई 2027 तक प्रभावी रहेगा।",
+            "इससे पहले, सरकार ने टैरिफ रेट कोटा (TRQ) के तहत 10 लाख टन कच्ची चीनी के शुल्क मुक्त आयात की अनुमति दी थी।"
+          ],
+          "static_gk": "भारत में चीनी का विनियमन आवश्यक वस्तु अधिनियम, 1955 के तहत किया जाता है। गन्ने के उचित और लाभकारी मूल्य (FRP) की सिफारिश कृषि लागत और मूल्य आयोग (CACP) द्वारा की जाती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING_CUET",
+        "en": {
+          "question": "Until which month and year has the Indian government permitted duty-free raw sugar imports without any volume cap?",
+          "options": [
+            "July 2027",
+            "March 2026",
+            "December 2028",
+            "October 2025"
+          ],
+          "correct_index": 0,
+          "explanation": "The government has allowed duty-free raw sugar imports without any volume restrictions until July 2027, replacing the earlier 1-million-tonne Tariff Rate Quota limit."
+        },
+        "hi": {
+          "question": "भारत सरकार ने किस महीने और वर्ष तक बिना किसी मात्रा सीमा के कच्ची चीनी के शुल्क मुक्त आयात की अनुमति दी है?",
+          "options": [
+            "जुलाई 2027",
+            "मार्च 2026",
+            "दिसंबर 2028",
+            "अक्टूबर 2025"
+          ],
+          "correct_index": 0,
+          "explanation": "सरकार ने जुलाई 2027 तक बिना किसी मात्रात्मक सीमा के कच्ची चीनी के शुल्क मुक्त आयात की अनुमति दी है, जिससे पहले की 10 लाख टन की कोटा सीमा समाप्त हो गई है।"
+        }
+      }
+    },
     {
       "serial_no": 122,
       "id": "n2n-2026-12-12-0122",
