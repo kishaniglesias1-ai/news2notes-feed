@@ -1,8 +1,335 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 129,
+  "total_cards": 134,
   "cards": [
+    {
+      "serial_no": 130,
+      "id": "n2n-2026-12-14-0130",
+      "published_date": "2026-12-14",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 10.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349050"
+      },
+      "content": {
+        "en": {
+          "headline": "Presidential Assent Given to 107th Constitutional Amendment Act, 2026",
+          "bullets": [
+            "Union Minister Shri Arjun Ram Meghwal welcomed the presidential assent to the Constitution (One Hundred and Seventh Amendment) Act, 2026.",
+            "The Minister hailed the landmark constitutional amendment as a historic milestone for women's empowerment.",
+            "The legislation significantly aims to enhance political representation and active participation of women in governance."
+          ],
+          "static_gk": "Under Article 368 of the Constitution, Parliament can amend constitutional provisions. The 24th Constitutional Amendment Act, 1971 made it obligatory for the President to give assent to a Constitutional Amendment Bill."
+        },
+        "hi": {
+          "headline": "107वें संविधान संशोधन अधिनियम, 2026 को मिली राष्ट्रपति की मंजूरी",
+          "bullets": [
+            "केंद्रीय मंत्री श्री अर्जुन राम मेघवाल ने 107वें संविधान संशोधन अधिनियम, 2026 को राष्ट्रपति की स्वीकृति मिलने का स्वागत किया।",
+            "उन्होंने इस संशोधन को देश में महिला सशक्तिकरण और राजनीतिक प्रतिनिधित्व की दिशा में एक ऐतिहासिक मील का पत्थर बताया।",
+            "यह विधान शासन और नीति-निर्माण प्रक्रियाओं में महिलाओं की भागीदारी को बढ़ावा देने पर केंद्रित है।"
+          ],
+          "static_gk": "भारतीय संविधान के अनुच्छेद 368 के तहत संसद को संविधान में संशोधन करने की शक्ति प्राप्त है। 24वें संविधान संशोधन अधिनियम, 1971 के माध्यम से राष्ट्रपति के लिए संविधान संशोधन विधेयक पर सहमति देना अनिवार्य कर दिया गया था।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Regarding the constitutional amendment procedure under Article 368 of the Indian Constitution, which of the following statements is correct?",
+          "options": [
+            "A Constitutional Amendment Bill can be introduced in either House of Parliament and requires mandatory assent from the President once passed.",
+            "A Constitutional Amendment Bill requires the prior recommendation of the President before introduction in the Lok Sabha.",
+            "The President can return a Constitutional Amendment Bill for reconsideration of the Parliament once.",
+            "In case of a deadlock between both Houses over a Constitutional Amendment Bill, a joint sitting is summoned."
+          ],
+          "correct_index": 0,
+          "explanation": "Under Article 368, a constitutional amendment bill can originate in either House of Parliament. Following the 24th Constitutional Amendment Act of 1971, the President is bound to give assent to such bills, and there is no provision for a joint sitting."
+        },
+        "hi": {
+          "question": "भारतीय संविधान के अनुच्छेद 368 के तहत संविधान संशोधन प्रक्रिया के संबंध में निम्नलिखित में से कौन सा कथन सही है?",
+          "options": [
+            "संविधान संशोधन विधेयक संसद के किसी भी सदन में पेश किया जा सकता है और पारित होने के बाद राष्ट्रपति की सहमति अनिवार्य है।",
+            "लोकसभा में पेश करने से पहले संविधान संशोधन विधेयक के लिए राष्ट्रपति की पूर्व सिफारिश आवश्यक है।",
+            "राष्ट्रपति पुनर्विचार के लिए संविधान संशोधन विधेयक को एक बार संसद को वापस भेज सकते हैं।",
+            "संविधान संशोधन विधेयक पर दोनों सदनों के बीच गतिरोध की स्थिति में संयुक्त बैठक बुलाई जाती है।"
+          ],
+          "correct_index": 0,
+          "explanation": "अनुच्छेद 368 के तहत संविधान संशोधन विधेयक संसद के किसी भी सदन में शुरू किया जा सकता है। 24वें संविधान संशोधन अधिनियम, 1971 के बाद से राष्ट्रपति ऐसे विधेयकों पर सहमति देने के लिए बाध्य हैं, और इसमें संयुक्त बैठक का कोई प्रावधान नहीं है।"
+        }
+      }
+    },
+    {
+      "serial_no": 131,
+      "id": "n2n-2026-12-14-0131",
+      "published_date": "2026-12-14",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "DEFENCE",
+        "SSC"
+      ],
+      "subject": "Defence & Security",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349045"
+      },
+      "content": {
+        "en": {
+          "headline": "India Launches National Military Drone Technology Hub at IIT Kanpur",
+          "bullets": [
+            "Defence Minister and Uttar Pradesh Chief Minister jointly launched the National Military Drone Technology Hub at IIT Kanpur.",
+            "The hub has been established with an initial funding allocation of Rs 500 crore from the Ministry of Defence.",
+            "The initiative aims to enhance indigenous research, development, and technological self-reliance in military drone systems."
+          ],
+          "static_gk": "Innovations for Defence Excellence (iDEX) was launched in 2018 to foster innovation and technology development in Defence and Aerospace. It is executed by the Defence Innovation Organisation (DIO) under the Department of Defence Production."
+        },
+        "hi": {
+          "headline": "IIT कानपुर में राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब का शुभारंभ",
+          "bullets": [
+            "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने संयुक्त रूप से IIT कानपुर में राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब का शुभारंभ किया।",
+            "इस हब की स्थापना रक्षा मंत्रालय (MoD) द्वारा 500 करोड़ रुपये के शुरुआती वित्तपोषण के साथ की गई है।",
+            "इस पहल का उद्देश्य सैन्य ड्रोन प्रणालियों के क्षेत्र में स्वदेशी अनुसंधान, विकास और तकनीकी आत्मनिर्भरता को बढ़ावा देना है।"
+          ],
+          "static_gk": "रक्षा और एयरोस्पेस क्षेत्र में नवाचार को बढ़ावा देने के लिए वर्ष 2018 में 'रक्षा उत्कृष्टता के लिए नवाचार' (iDEX) पहल शुरू की गई थी। इसका कार्यान्वयन रक्षा उत्पादन विभाग के तहत 'रक्षा नवाचार संगठन' (DIO) द्वारा किया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the National Military Drone Technology Hub, consider the following statements:\n1. It has been set up at IIT Kanpur with initial funding from the Ministry of Defence.\n2. Its objective is to strengthen indigenous technological capabilities and R&D in military drone systems.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "The National Military Drone Technology Hub was launched at IIT Kanpur with an initial funding of Rs 500 crore from the Ministry of Defence to bolster indigenous defense R&D."
+        },
+        "hi": {
+          "question": "राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसकी स्थापना रक्षा मंत्रालय के शुरुआती वित्तपोषण से IIT कानपुर में की गई है।\n2. इसका उद्देश्य सैन्य ड्रोन प्रणालियों में स्वदेशी तकनीकी क्षमताओं और अनुसंधान एवं विकास को मजबूत करना है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब की स्थापना रक्षा मंत्रालय द्वारा 500 करोड़ रुपये की शुरुआती निधि के साथ IIT कानपुर में की गई है, ताकि स्वदेशी रक्षा अनुसंधान एवं विकास को गति दी जा सके।"
+        }
+      }
+    },
+    {
+      "serial_no": 132,
+      "id": "n2n-2026-12-14-0132",
+      "published_date": "2026-12-14",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "CUET"
+      ],
+      "subject": "National Affairs",
+      "importance": "MEDIUM",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/kerala/first-lawyer-from-kattunayakan-tribe-enrols-with-bar-council-of-kerala/article71811025.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "K.K. Radhika Becomes First Lawyer from Kattunayakan Tribe",
+          "bullets": [
+            "K.K. Radhika enrolled with the Bar Council of Kerala, becoming the first lawyer from the Kattunayakan tribe.",
+            "She was identified and trained under the 'Niyama Gothram' campaign, launched in 2019 by the District Legal Services Authority, Wayanad.",
+            "The initiative aims to prepare children from tribal communities to appear for competitive law entrance examinations."
+          ],
+          "static_gk": "The Legal Services Authorities Act, 1987, established Legal Services Authorities across India to provide free legal aid. Article 39A of the Indian Constitution mandates equal justice and free legal assistance to vulnerable sections."
+        },
+        "hi": {
+          "headline": "के.के. राधिका कट्टूनायकन जनजाति की पहली वकील बनीं",
+          "bullets": [
+            "के.के. राधिका केरल बार काउंसिल में पंजीकृत होने वाली कट्टूनायकन जनजाति की पहली वकील बन गई हैं।",
+            "उन्हें ज़िला कानूनी सेवा प्राधिकरण (DLSA), वायनाड द्वारा वर्ष 2019 में शुरू किए गए 'नियम गोत्रम' अभियान के तहत प्रशिक्षित किया गया था।",
+            "इस पहल का उद्देश्य जनजातीय समुदायों के बच्चों को प्रतियोगी कानून प्रवेश परीक्षाओं के लिए तैयार करना और प्रशिक्षण देना है।"
+          ],
+          "static_gk": "1987 के विधिक सेवा प्राधिकरण अधिनियम के तहत कमजोर वर्गों को मुफ्त कानूनी सहायता प्रदान करने के लिए विधिक सेवा प्राधिकरणों की स्थापना की गई थी। भारतीय संविधान का अनुच्छेद 39A समान न्याय और मुफ्त कानूनी सहायता का निर्देश देता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "CUET",
+        "en": {
+          "question": "Which campaign was launched by the District Legal Services Authority (DLSA), Wayanad, in 2019 to train tribal students for law entrance examinations?",
+          "options": [
+            "Niyama Gothram",
+            "Tribal Legal Aid Scheme",
+            "Vidya Jyoti Campaign",
+            "Nyaya Bandhu Scheme"
+          ],
+          "correct_index": 0,
+          "explanation": "The 'Niyama Gothram' campaign was launched in 2019 by the District Legal Services Authority, Wayanad, to train tribal children for competitive law examinations."
+        },
+        "hi": {
+          "question": "जनजातीय छात्रों को कानून प्रवेश परीक्षाओं के लिए प्रशिक्षित करने हेतु वायनाड के ज़िला विधिक सेवा प्राधिकरण (DLSA) द्वारा 2019 में कौन सा अभियान शुरू किया गया था?",
+          "options": [
+            "नियम गोत्रम (Niyama Gothram)",
+            "जनजातीय विधिक सहायता योजना",
+            "विद्या ज्योति अभियान",
+            "न्याय बंधु योजना"
+          ],
+          "correct_index": 0,
+          "explanation": "'नियम गोत्रम' अभियान 2019 में जिला विधिक सेवा प्राधिकरण, वायनाड द्वारा जनजातीय बच्चों को प्रतियोगी कानून परीक्षाओं के लिए तैयार करने हेतु शुरू किया गया था।"
+        }
+      }
+    },
+    {
+      "serial_no": 133,
+      "id": "n2n-2026-12-14-0133",
+      "published_date": "2026-12-14",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Environment & Ecology",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/fragile-aravallis-cannot-be-prey-to-luxury-real-estate-development-says-hpc-report/article71811513.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "HPC Report Urges Demand Management Strategy to Protect Fragile Aravalli Range",
+          "bullets": [
+            "A High-Powered Committee report warned against luxury real estate development in the ecologically fragile Aravallis.",
+            "The panel recommended that the Centre and states implement a demand-management strategy.",
+            "This strategy aims to curb the extraction and use of decorative stones like marble and granite from the region."
+          ],
+          "static_gk": "The Aravalli Range is one of the world's oldest fold mountain systems, spanning Gujarat, Rajasthan, Haryana, and Delhi. Environmental protection is mandated under Article 48A (DPSP) and Article 51A(g) (Fundamental Duties) of the Indian Constitution."
+        },
+        "hi": {
+          "headline": "अरावली संरक्षण: HPC रिपोर्ट ने लग्जरी रियल एस्टेट और खनन पर दी चेतावनी",
+          "bullets": [
+            "उच्च-स्तरीय समिति (HPC) की रिपोर्ट में चेतावनी दी गई है कि नाजुक अरावली क्षेत्र को लग्जरी रियल एस्टेट विकास का शिकार नहीं बनाया जाना चाहिए।",
+            "रिपोर्ट में केंद्र और राज्य सरकारों से अरावली क्षेत्र के प्राकृतिक संसाधनों के अत्यधिक दोहन को नियंत्रित करने की सिफारिश की गई है।",
+            "इसके तहत संगमरमर, ग्रेनाइट और अन्य सजावटी पत्थरों की मांग और उपयोग को कम करने के लिए 'मांग-प्रबंधन रणनीति' लागू करने का सुझाव दिया गया है।"
+          ],
+          "static_gk": "अरावली पर्वत श्रृंखला विश्व की सबसे पुरानी मोड़दार (फोल्ड) पर्वत प्रणालियों में से एक है, जो गुजरात, राजस्थान, हरियाणा और दिल्ली में फैली है। पर्यावरण संरक्षण भारतीय संविधान के अनुच्छेद 48A (DPSP) और 51A(g) (मौलिक कर्तव्य) के तहत निर्देशित है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Which provision of the Constitution of India explicitly directs the State to protect and improve the environment, including ecologically fragile ecosystems?",
+          "options": [
+            "Article 48A",
+            "Article 39(b)",
+            "Article 21A",
+            "Article 51A(h)"
+          ],
+          "correct_index": 0,
+          "explanation": "Article 48A under the Directive Principles of State Policy (added by the 42nd Amendment Act, 1976) mandates that the State shall endeavour to protect and improve the environment and safeguard forests and wildlife."
+        },
+        "hi": {
+          "question": "भारतीय संविधान का कौन सा प्रावधान स्पष्ट रूप से राज्य को पर्यावरण और पारिस्थितिक रूप से संवेदनशील क्षेत्रों के संरक्षण और संवर्धन का निर्देश देता है?",
+          "options": [
+            "अनुच्छेद 48A",
+            "अनुच्छेद 39(b)",
+            "अनुच्छेद 21A",
+            "अनुच्छेद 51A(h)"
+          ],
+          "correct_index": 0,
+          "explanation": "राज्य के नीति निदेशक तत्वों के तहत अनुच्छेद 48A (42वें संविधान संशोधन अधिनियम, 1976 द्वारा जोड़ा गया) राज्य को पर्यावरण के संरक्षण और संवर्धन तथा वनों और वन्यजीवों की रक्षा करने का निर्देश देता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 134,
+      "id": "n2n-2026-12-14-0134",
+      "published_date": "2026-12-14",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 7.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Issues Draft Directions on Internal Grievance Redress Mechanism",
+          "bullets": [
+            "The Reserve Bank of India (RBI) released draft amendment directions to strengthen the internal grievance redress mechanism of Regulated Entities (REs).",
+            "The proposed framework consolidates existing instructions into a comprehensive structure covering the entire complaint lifecycle from lodgement to resolution and closure.",
+            "It focuses on governance, accountability, timely resolution, transparency through disclosures, preventive redress, and special assistance to vulnerable customer segments."
+          ],
+          "static_gk": "The Reserve Bank of India was established on April 1, 1935, under the Reserve Bank of India Act, 1934, based on recommendations of the Hilton Young Commission."
+        },
+        "hi": {
+          "headline": "RBI ने 'आंतरिक शिकायत निवारण तंत्र' पर ड्राफ्ट दिशा-निर्देश जारी किए",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) ने विनियमित संस्थाओं (REs) के आंतरिक शिकायत निवारण तंत्र को मजबूत करने के लिए संशोधित ड्राफ्ट दिशा-निर्देश जारी किए।",
+            "प्रस्तावित ढांचा शिकायत दर्ज करने से लेकर उसके समाधान और समापन तक पूरे जीवनचक्र को कवर करने वाले निर्देशों को समेकित करता है।",
+            "यह ढांचा मुख्य रूप से शासन, जवाबदेही, समयबद्ध समाधान, पारदर्शिता, निवारक उपाय और कमजोर ग्राहक वर्गों की सहायता पर ध्यान केंद्रित करता है।"
+          ],
+          "static_gk": "भारतीय रिज़र्व बैंक की स्थापना 1 अप्रैल 1935 को भारतीय रिज़र्व बैंक अधिनियम, 1934 के तहत हिल्टन यंग कमीशन की सिफारिशों के आधार पर की गई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking",
+        "en": {
+          "question": "What is the primary objective of the draft amendment directions recently issued by the Reserve Bank of India regarding grievance redressal?",
+          "options": [
+            "To consolidate and strengthen internal grievance redress mechanisms across Regulated Entities (REs) covering the complete complaint lifecycle.",
+            "To mandate the merger of NBFCs with commercial banks for improved customer service.",
+            "To replace the Reserve Bank Integrated Ombudsman Scheme with localized internal mechanisms.",
+            "To remove requirement of disclosures regarding complaint resolution timelines."
+          ],
+          "correct_index": 0,
+          "explanation": "The RBI issued draft amendment directions to review, consolidate, and strengthen internal grievance redress mechanisms of Regulated Entities covering the entire complaint lifecycle."
+        },
+        "hi": {
+          "question": "हाल ही में भारतीय रिज़र्व बैंक द्वारा शिकायत निवारण से संबंधित जारी ड्राफ्ट संशोधन दिशा-निर्देशों का प्राथमिक उद्देश्य क्या है?",
+          "options": [
+            "शिकायत के संपूर्ण जीवनचक्र को कवर करते हुए विनियमित संस्थाओं (REs) के आंतरिक शिकायत निवारण तंत्र को समेकित और मजबूत करना।",
+            "बेहतर ग्राहक सेवा के लिए एनबीएफसी का वाणिज्यिक बैंकों में विलय अनिवार्य करना।",
+            "रिजर्व बैंक एकीकृत लोकपाल योजना को स्थानीय आंतरिक तंत्रों से प्रतिस्थापित करना।",
+            "शिकायत निवारण समय-सीमा से संबंधित प्रकटीकरण की आवश्यकता को समाप्त करना।"
+          ],
+          "correct_index": 0,
+          "explanation": "RBI ने विनियमित संस्थाओं में शिकायत दर्ज करने से लेकर उसके समाधान तक के पूरे जीवनचक्र को कवर करने वाले आंतरिक शिकायत निवारण तंत्र को समेकित और मजबूत करने के लिए यह ड्राफ्ट जारी किया है।"
+        }
+      }
+    },
     {
       "serial_no": 124,
       "id": "n2n-2026-12-13-0124",

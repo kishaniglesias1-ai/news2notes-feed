@@ -1,206 +1,199 @@
 {
-  "run_at": "2026-12-13T08:10:52+05:30",
-  "candidates": 150,
-  "picked": 9,
-  "published": 6,
-  "gemini_calls": 28,
+  "run_at": "2026-12-14T07:57:42+05:30",
+  "candidates": 91,
+  "picked": 7,
+  "published": 5,
+  "gemini_calls": 18,
   "top_scored": [
     {
       "score": 10.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "On ratification by State Legislatures and after assent of Hon’ble President, the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026 becomes the Constitution(One Hundred and Seventh Amendment) Act, 2026",
-      "why": "Enactment of the 107th Constitutional Amendment Act 2026"
+      "title": "Union Minister Shri Arjun Ram Meghwal welcomes the presidential assent to the Constitution (One Hundred and Seventh Amendment) Act, 2026, describing it as a historic milestone in women’s empowerment and political representation",
+      "why": "Presidential assent to landmark 107th Constitution Amendment Act."
+    },
+    {
+      "score": 10.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)",
+      "why": "Historic conclusion of negotiations for India-Canada CEPA agreement."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
-      "why": "Negotiations concluded for India-Canada Comprehensive Economic Partnership Agreement"
+      "title": "India-Canada CEPA: Anchoring a Stronger Economic Partnership",
+      "why": "Significant bilateral trade agreement and economic partnership."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
-      "why": "Announcement of India-Canada trade pact conclusion"
-    },
-    {
-      "score": 9.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "It is a done deal: Goyal on conclusion of India-Canada trade pact",
-      "why": "Commerce Minister statement on finalized India-Canada CEPA"
-    },
-    {
-      "score": 9.0,
-      "level": "BASIC",
-      "source": "The Hindu National",
-      "title": "Pavan Kapoor | Playing it cool",
-      "why": "Pavan Kapoor appointed as India's new Foreign Secretary."
-    },
-    {
-      "score": 9.0,
-      "level": "INTERMEDIATE",
-      "source": "Indian Express India",
-      "title": "India, Canada sign $48-billion landmark trade pact, PM Modi calls it ‘historic milestone’",
-      "why": "Landmark $48-billion trade pact signed between India and Canada."
-    },
-    {
-      "score": 9.0,
-      "level": "BASIC",
-      "source": "Indian Express India",
-      "title": "Women make up 21% of IAF’s latest 252 cadets, 3 commissioned as fighter pilots",
-      "why": "Women comprise 21% of latest IAF cadets with three commissioned as fighter pilots."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "India, Czech Republic elevate ties to strategic partnership, aim to step up bilateral trade",
-      "why": "Bilateral ties elevated to Strategic Partnership; crucial for international relations."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "India ratifies UN High Seas Treaty month before first New York COP1 meet",
-      "why": "Major international environmental agreement ratified by India under UN BBNJ framework."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "Congress, Left close ranks as Kerala becomes first state to reject Delimitation Bill",
-      "why": "First state assembly resolution opposing Delimitation Bill; landmark federalism issue."
+      "source": "PIB India",
+      "title": "Raksha Mantri & UP Chief Minister launch National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding",
+      "why": "National Military Drone Technology Hub launched at IIT Kanpur."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Prime Minister meets with the Governor General of Canada",
-      "why": "PM Narendra Modi bilateral meeting with Governor General of Canada"
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Prime Minister’s Visit to Canada",
-      "why": "Official visit of Prime Minister Narendra Modi to Canada"
+      "title": "Overhauled AN-32 transport aircraft handed over to IAF in Raksha Mantri’s presence at Air Force Station, Kanpur",
+      "why": "Overhauled AN-32 transport aircraft officially handed over to IAF."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "List of Outcomes: Prime Minister’s visit to Canada",
-      "why": "Outcomes and bilateral agreements during PM Modi's Canada visit"
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Prime Minister’s press statement during a joint press statement with the Prime Minister of Canada",
-      "why": "Joint press statement highlights during PM Modi's visit to Canada"
+      "title": "India-Canada Joint Statement",
+      "why": "Joint statement regarding India-Canada bilateral relations and trade."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Delimitation and Women Reservation",
-      "why": "Polity significance of Delimitation and Women Reservation integration"
+      "title": "NATIONAL RAMP CONCLAVE TO BE HELD IN NEW DELHI TOMORROW",
+      "why": "National conclave under Raising and Accelerating MSME Performance scheme."
     },
     {
       "score": 8.0,
-      "level": "BASIC",
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "PM Modi arrives in Miami for G20 meeting, Trump tete-a-tete also on cards",
+      "why": "PM Modi's attendance and key meetings at G20 Leaders Summit."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "First lawyer from Kattunayakan tribe enrols with Bar Council of Kerala",
+      "why": "First lawyer from Kattunayakan PVTG tribe enrols via DLSA campaign."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Fragile Aravallis cannot be prey to luxury real estate development, says HPC report",
+      "why": "HPC recommendations on Aravalli conservation and stone mining policy."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "IAF receives AN-32 transport aircraft overhauled by Kanpur-based firm in presence of Rajnath Singh",
+      "why": "IAF receives AN-32 aircraft overhauled by private indigenous firm."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah presents the President’s Colour to Bihar Police in Patna",
-      "why": "President's Colour presented to Bihar Police in Patna"
+      "title": "CCRAS launches SOPs for Panchakarma, Netra Kriyakalpa and Anushastra Karma at 11th World Ayurveda Congress",
+      "why": "Standard operating procedures launched at World Ayurveda Congress."
     },
     {
-      "score": 8.0,
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "RBI Press Releases",
+      "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+      "why": "RBI draft regulations to enhance internal grievance redress mechanisms."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "PM Modi meets his U.K. counterpart Burnham in Miami ahead of G20 meeting",
+      "why": "Bilateral engagements of PM Modi on sidelines of G20 summit."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "PM Modi meets German Chancellor Merz in Miami",
+      "why": "PM Modi bilateral meeting with German Chancellor at G20 summit."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Fields of pain and plenty: Odisha’s Bargarh battles rising cancer burden amid concerns over pesticide use",
+      "why": "Environmental health study linking excessive pesticide use to cancer burden."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "The case for a universal Public Distribution System",
+      "why": "Analytical perspective on Universal PDS vs Targeted PDS for informal workforce."
+    },
+    {
+      "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 Leaders’ meeting in U.S.",
-      "why": "PM Modi four-nation tour including US G20 summit"
+      "title": "Simplified bone marrow transplant protocol reports 96.2% survival in children with thalassaemia",
+      "why": "Affordable bone marrow transplant protocol achieves high survival rate."
     },
     {
-      "score": 8.0,
+      "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Modi says India, Canada to work together against terrorism; backs Ottawa's Indo-Pacific role",
-      "why": "India-Canada counter-terrorism cooperation and Indo-Pacific vision"
+      "title": "West Bengal seeks public opinion on Uniform Civil Code implementation",
+      "why": "Public opinion seeking and state initiatives on Uniform Civil Code."
     },
     {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Modi says India, Canada to deepen energy partnership; eyes greater nuclear cooperation",
-      "why": "India-Canada partnership expansion in energy and nuclear sector"
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Delimitation vote triggers political slugfest in Haryana",
-      "why": "Haryana Assembly ratifies 132nd Constitutional Amendment Bill on delimitation."
-    },
-    {
-      "score": 8.0,
+      "score": 6.0,
       "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Government allows duty-free raw sugar imports without volume cap until July 2027",
-      "why": "Government removes quota cap on duty-free raw sugar imports until 2027."
+      "source": "PIB India",
+      "title": "Tribal Food and Nutrition Security in Focus as National Tribal Food Festival Concludes in Ooty",
+      "why": "Highlights tribal food and nutrition security initiatives."
     },
     {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "Norway envoy sees stronger maritime, energy investment under $100 billion TEPA pact",
-      "why": "Norway highlights maritime and energy investments under $100-billion TEPA pact."
-    },
-    {
-      "score": 8.0,
+      "score": 6.0,
       "level": "INTERMEDIATE",
-      "source": "Indian Express India",
-      "title": "AK-203 ‘SHER’ not merely a rifle, but roar of Aatmanirbhar Bharat: Rajnath Singh",
-      "why": "Rajnath Singh highlights indigenous production milestone of AK-203 'SHER' rifle."
+      "source": "PIB India",
+      "title": "CHRYSANTHEMUM AND COLEUS SHOW-CUM-FLORITECH CONCLAVE 2026 AT CSIR-NBRI SHOWCASES SCIENTIFIC ACHIEVEMENTS IN FLORICULTURE; NITI AAYOG MEMBER DR. JORAM ANIYA RELEASES TWO NEW VARIETIES OF CHRYSANTHEMUM",
+      "why": "CSIR-NBRI releases two new Chrysanthemum varieties."
     },
     {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "PM Modi signals reset in India-Canada ties: ‘Dream together, deliver together’",
-      "why": "Major diplomatic reset signal between India and Canada for foreign policy."
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "CCRAS, in association with NCISM, launches PG-STAR Session 5.0 to strengthen postgraduate research in Ayurveda",
+      "why": "Scheme to strengthen research in postgraduate Ayurveda education."
     },
     {
-      "score": 8.0,
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "CCRAS launches Expression of Interest for AGNI 4.0 at 11th World Ayurveda Congress in Bhubaneswar",
+      "why": "CCRAS launches AGNI 4.0 at World Ayurveda Congress."
+    },
+    {
+      "score": 6.0,
       "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "PM Modi looks to build strategic ties with Israel’s leader Gadi Eisenkot",
-      "why": "High-level bilateral strategic engagement between India and Israel."
+      "source": "The Hindu National",
+      "title": "Telangana will firmly oppose Karnataka’s proposal on Almatti dam height increase: Uttam Kumar Reddy",
+      "why": "Inter-state water dispute between Telangana and Karnataka over Almatti Dam."
+    },
+    {
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "T.N. government modifies procedure for use of agricultural lands for non-agriculture purposes",
+      "why": "Policy change modifying agricultural land conversion procedures in Tamil Nadu."
     }
   ],
   "rejected": [
     {
-      "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
+      "title": "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)",
       "reason": "fact check",
       "problems": [
-        "Bullets 2 and 3 contain details and facts (such as boosting trade in goods and services, enhancing market access, and strategic commercial engagement) that are not present in the provided source."
+        "Bullet 2 mentions the 'Ministry of Commerce and Industry', which is an organization not present or supported by the source text."
       ]
     },
     {
-      "title": "India, Canada sign $48-billion landmark trade pact, PM Modi calls it ‘historic milestone’",
+      "title": "PM Modi arrives in Miami for G20 meeting, Trump tete-a-tete also on cards",
       "reason": "fact check",
       "problems": [
-        "Bullet 3 contains specific facts (reducing tariff barriers, facilitating strategic investments, and strengthening market access) that are not supported by or mentioned in the source."
-      ]
-    },
-    {
-      "title": "Delimitation and Women Reservation",
-      "reason": "fact check",
-      "problems": [
-        "Headline and bullets contain specific facts, numbers, names, and organisations (e.g., '106th Constitutional Amendment Act', 'one-third', 'Lok Sabha', 'Delhi Assembly', 'Article 82', 'Delimitation Commission') that are not supported by the provided SOURCE."
+        "Bullet 2 states that the meeting between PM Modi and Donald Trump 'is also scheduled', but the source only states it is 'likely' / 'on cards'."
       ]
     }
   ]
