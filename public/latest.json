@@ -1,8 +1,267 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 134,
+  "total_cards": 138,
   "cards": [
+    {
+      "serial_no": 135,
+      "id": "n2n-2026-12-15-0135",
+      "published_date": "2026-12-15",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/challenge-to-constitutional-amendment-new-delimitation-law-reaches-supreme-court/article71815359.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Challenge to Constitutional Amendment and Delimitation Law Reaches Supreme Court",
+          "bullets": [
+            "A petition has been filed in the Supreme Court challenging a constitutional amendment regarding legislative delimitation.",
+            "The plea specifically questions linking women’s reservation in Parliament and State Assemblies with fresh delimitation laws.",
+            "It challenges provisions requiring a compulsory 50% increase in the strength of every legislative body before implementation."
+          ],
+          "static_gk": "Under Article 82 of the Indian Constitution, Parliament enacts a Delimitation Act after every census, empowering a Delimitation Commission to readjust parliamentary and assembly constituencies."
+        },
+        "hi": {
+          "headline": "संवैधानिक संशोधन और परिसीमन कानून को सर्वोच्च न्यायालय में चुनौती",
+          "bullets": [
+            "उच्चतम न्यायालय में संवैधानिक संशोधन और नए परिसीमन कानून को चुनौती देने वाली एक याचिका दायर की गई है।",
+            "याचिका में संसद और राज्य विधानसभाओं में महिला आरक्षण को परिसीमन प्रक्रियाओं से जोड़ने पर सवाल उठाया गया है।",
+            "इसमें प्रत्येक विधायी निकाय की कुल क्षमता में अनिवार्य 50% वृद्धि की शर्त को विशेष रूप से चुनौती दी गई है।"
+          ],
+          "static_gk": "भारतीय संविधान के अनुच्छेद 82 के तहत, संसद प्रत्येक जनगणना के बाद एक परिसीमन अधिनियम पारित करती है, जो संसदीय और विधानसभा निर्वाचन क्षेत्रों के पुनर्निर्धारण हेतु परिसीमन आयोग का गठन करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Delimitation Commission in India, consider the following statements:\n1. Orders issued by the Delimitation Commission have the force of law and cannot be questioned in any court.\n2. Article 82 of the Constitution provides for the readjustment of parliamentary constituencies after every census.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "Both 1 and 2",
+            "1 only",
+            "2 only",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Under Article 82, Parliament enacts a Delimitation Act after every census. As per constitutional provisions and statutory framework, the orders of the Delimitation Commission carry the force of law and cannot be challenged in any court."
+        },
+        "hi": {
+          "question": "भारत में परिसीमन आयोग के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. परिसीमन आयोग द्वारा जारी आदेशों को कानून का दर्जा प्राप्त होता है और उन्हें किसी भी अदालत में चुनौती नहीं दी जा सकती।\n2. संविधान का अनुच्छेद 82 प्रत्येक जनगणना के बाद संसदीय निर्वाचन क्षेत्रों के पुनर्समायोजन का प्रावधान करता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "1 और 2 दोनों",
+            "केवल 1",
+            "केवल 2",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "अनुच्छेद 82 के तहत संसद प्रत्येक जनगणना के बाद परिसीमन अधिनियम लागू करती है। संवैधानिक प्रावधानों के तहत परिसीमन आयोग के आदेशों को कानून की शक्ति प्राप्त है तथा उन्हें किसी भी न्यायालय में चुनौती नहीं दी जा सकती।"
+        }
+      }
+    },
+    {
+      "serial_no": 136,
+      "id": "n2n-2026-12-15-0136",
+      "published_date": "2026-12-15",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "DEFENCE"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/india-and-canada-move-from-bickering-to-cooperation-on-security-issues/article71815120.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India and Canada Establish Joint Security Task Force to Boost Ties",
+          "bullets": [
+            "India and Canada have agreed to set up a Joint Security Task Force to address key security concerns.",
+            "The newly established task force operates with a time-bound mandate to tackle four primary security challenges.",
+            "Both nations are also implementing bilateral measures aimed at facilitating structured mobility and migration management."
+          ],
+          "static_gk": "Article 51 of the Indian Constitution, under the Directive Principles of State Policy, obligates the State to promote international peace, security, and maintain honorable relations between nations."
+        },
+        "hi": {
+          "headline": "भारत और कनाडा ने द्विपक्षीय संबंधों को मजबूत करने के लिए संयुक्त सुरक्षा कार्यबल की स्थापना की",
+          "bullets": [
+            "भारत और कनाडा ने प्रमुख सुरक्षा चिंताओं के समाधान के लिए एक संयुक्त सुरक्षा कार्यबल गठित करने पर सहमति व्यक्त की है।",
+            "यह नया स्थापित कार्यबल चार मुख्य सुरक्षा चुनौतियों से निपटने के लिए एक समयबद्ध जनादेश के तहत कार्य करेगा।",
+            "दोनों देश सुव्यवस्थित आवाजाही और प्रवासन प्रबंधन को बढ़ावा देने के लिए द्विपक्षीय उपायों को भी लागू कर रहे हैं।"
+          ],
+          "static_gk": "भारतीय संविधान के नीति निदेशक तत्वों के तहत अनुच्छेद 51 राज्य को अंतरराष्ट्रीय शांति और सुरक्षा को बढ़ावा देने तथा राष्ट्रों के बीच न्यायसंगत और सम्मानजनक संबंधों को बनाए रखने का निर्देश देता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the constitutional provisions governing India's international relations, consider the following statements:\n1. Article 51 directs the State to foster respect for international law and treaty obligations.\n2. 'Foreign affairs' and diplomacy fall under the Concurrent List of the Seventh Schedule of the Indian Constitution.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Article 51 (Part IV, DPSP) directs the State to promote international peace and respect for treaties. However, Foreign Affairs is subject matter under the Union List (List I) of the Seventh Schedule, not the Concurrent List."
+        },
+        "hi": {
+          "question": "भारत के अंतरराष्ट्रीय संबंधों को संचालित करने वाले संवैधानिक प्रावधानों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. अनुच्छेद 51 राज्य को अंतरराष्ट्रीय कानून और संधि दायित्वों के प्रति आदर बढ़ाने का निर्देश देता है।\n2. 'विदेश मामले' और कूटनीति भारतीय संविधान की सातवीं अनुसूची की समवर्ती सूची के अंतर्गत आते हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "अनुच्छेद 51 (भाग IV, DPSP) राज्य को अंतरराष्ट्रीय शांति और संधियों के सम्मान को बढ़ावा देने का निर्देश देता है। हालांकि, 'विदेश मामले' सातवीं अनुसूची की संघ सूची (सूची I) का विषय हैं, समवर्ती सूची का नहीं।"
+        }
+      }
+    },
+    {
+      "serial_no": 137,
+      "id": "n2n-2026-12-15-0137",
+      "published_date": "2026-12-15",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349614"
+      },
+      "content": {
+        "en": {
+          "headline": "6th National MSME Council Meeting and RAMP Conclave Organised",
+          "bullets": [
+            "The National RAMP Conclave-cum-6th Meeting of the National MSME Council highlighted state-led innovations in MSME development.",
+            "The event focused on enhancing digitalisation, environmental sustainability, and entrepreneurship across states and Union Territories.",
+            "The RAMP scheme aims to strengthen state-level institutions and governance to improve MSME performance nationwide."
+          ],
+          "static_gk": "RAMP (Raising and Accelerating MSME Performance) is a World Bank-assisted Central Sector Scheme launched by the Ministry of MSME. The Micro, Small and Medium Enterprises Development (MSMED) Act, 2006 provides the statutory framework for MSME classification and policy execution."
+        },
+        "hi": {
+          "headline": "छठी राष्ट्रीय MSME परिषद बैठक और RAMP कॉन्क्लेव आयोजित",
+          "bullets": [
+            "राष्ट्रीय RAMP कॉन्क्लेव-सह-छठी राष्ट्रीय MSME परिषद बैठक में MSME विकास हेतु राज्य-स्तरीय नवाचारों को प्रदर्शित किया गया।",
+            "इस कार्यक्रम का ध्यान राज्यों और केंद्र शासित प्रदेशों में डिजिटलीकरण, पर्यावरणीय स्थिरता और उद्यमिता को बढ़ावा देने पर केंद्रित था।",
+            "RAMP योजना का मुख्य उद्देश्य देश भर में MSME प्रदर्शन को सुधारने के लिए राज्य-स्तरीय संस्थागत क्षमता और शासन को मजबूत करना है।"
+          ],
+          "static_gk": "RAMP (रेज़िंग एंड एक्सीलरेटिंग एमएसएमई परफॉरमेंस) विश्व बैंक द्वारा सहायता प्राप्त एक केंद्रीय क्षेत्र की योजना है, जिसे MSME मंत्रालय द्वारा संचालित किया जाता है। सूक्ष्म, लघु और मध्यम उद्यम विकास (MSMED) अधिनियम, 2006 इस क्षेत्र के वर्गीकरण और नीतियों के क्रियान्वयन हेतु कानूनी ढांचा प्रदान करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the 'Raising and Accelerating MSME Performance' (RAMP) scheme, consider the following statements:\n1. It is a World Bank-assisted Central Sector Scheme under the Ministry of MSME.\n2. It aims to foster state-level governance and institutional capabilities for MSME development.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "RAMP is a World Bank-supported Central Sector Scheme launched by the Ministry of Micro, Small and Medium Enterprises (MSME). It directly supports states in improving governance, credit access, and capacity building for MSMEs."
+        },
+        "hi": {
+          "question": "'रेज़िंग एंड एक्सीलरेटिंग एमएसएमई परफॉरमेंस' (RAMP) योजना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह MSME मंत्रालय के तहत विश्व बैंक द्वारा सहायता प्राप्त एक केंद्रीय क्षेत्र की योजना है।\n2. इसका उद्देश्य MSME विकास के लिए राज्य स्तरीय शासन और संस्थागत क्षमताओं को बढ़ावा देना है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "RAMP सूक्ष्म, लघु और मध्यम उद्यम (MSME) मंत्रालय द्वारा शुरू की गई एक विश्व बैंक सहायता प्राप्त केंद्रीय क्षेत्र की योजना है। यह MSME क्षेत्र के प्रदर्शन को बेहतर बनाने के लिए संस्थागत क्षमता और राज्य-स्तरीय शासन को मजबूत करने पर केंद्रित है।"
+        }
+      }
+    },
+    {
+      "serial_no": 138,
+      "id": "n2n-2026-12-15-0138",
+      "published_date": "2026-12-15",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India's Trade Deficit Jumps to $33.5 Billion in November 2026",
+          "bullets": [
+            "India’s trade deficit surged by 335% to reach $33.5 billion in November 2026.",
+            "The sharp increase in the deficit was driven by higher imports of crude oil, gold, and metals.",
+            "A government study revealed that most product lines experienced quantitative export growth, indicating volume-driven expansion rather than just price inflation."
+          ],
+          "static_gk": "Merchandise trade deficit is a key component of the Current Account Deficit (CAD) within the Balance of Payments (BoP), compiled as per IMF guidelines."
+        },
+        "hi": {
+          "headline": "नवंबर 2026 में भारत का व्यापार घाटा बढ़कर $33.5 अरब हुआ",
+          "bullets": [
+            "नवंबर 2026 में भारत का व्यापार घाटा 335% बढ़कर 33.5 अरब डॉलर पर पहुंच गया।",
+            "व्यापार घाटे में इस तीव्र वृद्धि का मुख्य कारण कच्चा तेल, सोना और धातुओं का उच्च आयात रहा।",
+            "सरकारी अध्ययन के अनुसार, अधिकांश उत्पाद श्रेणियों में निर्यात मात्रा में वृद्धि दर्ज की गई, जो केवल मूल्य-संचालित वृद्धि को खारिज करती है।"
+          ],
+          "static_gk": "वस्तु व्यापार घाटा भुगतान संतुलन (BoP) के तहत चालू खाता घाटे (CAD) का एक मुख्य घटक है, जिसे IMF दिशानिर्देशों के तहत दर्ज किया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to India's Balance of Payments (BoP), consider the following statements regarding the Merchandise Trade Deficit:\n1. It measures the difference between the total export and import of physical goods only.\n2. It forms a component of the Capital Account in the Balance of Payments.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Merchandise trade deficit accounts only for visible goods trade and is a major component of the Current Account, not the Capital Account."
+        },
+        "hi": {
+          "question": "भारत के भुगतान संतुलन (BoP) के संदर्भ में, वस्तु व्यापार घाटे (Merchandise Trade Deficit) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह केवल भौतिक वस्तुओं के कुल निर्यात और आयात के अंतर को मापता है।\n2. यह भुगतान संतुलन में पूंजी खाते का एक हिस्सा होता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "वस्तु व्यापार घाटा केवल दृश्य (भौतिक) वस्तुओं के व्यापार को शामिल करता है तथा यह चालू खाते (Current Account) का घटक है, न कि पूंजी खाते का।"
+        }
+      }
+    },
     {
       "serial_no": 130,
       "id": "n2n-2026-12-14-0130",
