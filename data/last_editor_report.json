@@ -1,213 +1,213 @@
 {
-  "run_at": "2026-12-15T07:47:51+05:30",
+  "run_at": "2026-12-16T07:23:05+05:30",
   "candidates": 86,
-  "picked": 8,
-  "published": 4,
-  "gemini_calls": 20,
+  "picked": 9,
+  "published": 5,
+  "gemini_calls": 21,
   "top_scored": [
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "India–United States Interim Bilateral Trade Agreement",
-      "why": "Interim bilateral trade deal concluded between India and United States"
+      "title": "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami",
+      "why": "Major international multilateral summit featuring Prime Minister's participation."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Prime Minister addresses the Opening Plenary Session of G20 Leaders’ Summit in Miami",
-      "why": "PM addressed G20 Summit opening session on growth and deregulation"
+      "title": "India-United States Interim Bilateral Trade Agreement",
+      "why": "Significant interim bilateral trade deal signed between India and US."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "India, U.S. announce ‘substantial conclusion in the negotiations for an interim trade deal’",
-      "why": "India and US conclude negotiations for interim bilateral trade agreement"
+      "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+      "why": "Major updates on India-EU Free Trade Agreement and Bilateral Investment Treaty."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "India intends to purchase $500 billion of U.S. goods over next 5 years: Statement",
-      "why": "India plans 500 billion USD US goods procurement under trade deal"
+      "title": "India Justice Report flags 56,002 human rights complaints pending amid vacancies across 12 State commissions",
+      "why": "Major report on state human rights commission pendency and vacancies."
+    },
+    {
+      "score": 9.0,
+      "level": "BASIC",
+      "source": "The Hindu National",
+      "title": "IAF to induct three indigenous HTT-40 trainer aircraft on December 22",
+      "why": "Induction of HAL's indigenous basic trainer aircraft into IAF."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Modi proposes three initiatives to propel development of Global South",
-      "why": "PM proposed three Global South development initiatives at G20 summit"
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Challenge to constitutional amendment, new Delimitation Law reaches Supreme Court",
-      "why": "Constitutional challenge in Supreme Court against delimitation provisions."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "India and Canada move from bickering to cooperation on security issues",
-      "why": "Major shift in bilateral ties with Joint Security Task Force."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "A closer look at the India-Canada CEPA",
-      "why": "Key economic trade agreement reducing tariffs across major sectors."
+      "title": "India, Australia, Canada agree on action plan for AI, chip design: PM Modi",
+      "why": "Inaugural ACITI summit establishing trilateral AI and semiconductor action plan."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "English Translation of Prime Minister’s Remarks during G20 Summit: Session 1- “Growth and Deregulation”",
-      "why": "PM remarks at G20 Summit session on growth and deregulation"
+      "title": "Joint Statement: ACITI Trilateral Meeting at Leaders' Level",
+      "why": "Joint statement released from ACITI trilateral leaders summit meeting."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "National RAMP Conclave-cum-6th Meeting of the National MSME Council Showcases State-Led Innovations in Digitalisation, Sustainability, Entrepreneurship and MSME Development",
-      "why": "National MSME Council meeting highlighted state-led digital and sustainable innovations"
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "APEDA Launches BHARATI Phase II to Strengthen Export Readiness of Farmer Producer Organisations and Farmer Producer Companies",
-      "why": "APEDA launched BHARATI Phase II to boost agricultural exports by FPOs"
+      "title": "India Hosts First ACITI Leaders’ Summit in Miami",
+      "why": "India hosts inaugural ACITI leaders summit, key diplomatic development."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Vice President of India Felicitates Winners of the National Energy Conservation Awards 2026",
-      "why": "National Energy Conservation Awards 2026 conferred by Vice President"
+      "title": "Union Minister Sarbananda Sonowal Inaugurates Modern Sea Port Terminal at Swaraj Dweep, Boosting Island Connectivity & Tourism",
+      "why": "Strategic modern sea port terminal inaugurated at Swaraj Dweep."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "DFS Launches e-DRT 2.0 to Make Debt Recovery Tribunals More Efficient and Transparent",
-      "why": "Digital portal e-DRT 2.0 launched for Debt Recovery Tribunals efficiency"
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Amit Shah to chair important meeting on Mahanadi water dispute",
-      "why": "High-level inter-state river water dispute meeting chaired by Union Home Minister."
+      "title": "Union Minister Shri C. R. Patil celebrates India’s historic achievement of lifting nearly 50 crore citizens out of poverty and Highlight the Role of Water and Sanitation",
+      "why": "Major milestone on poverty reduction linked to water and sanitation."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Kashi Tamil Sangamam: A bridge from Kashi to Kanniyakumari",
-      "why": "Fifth edition of major Central cultural integration program Kashi Tamil Sangamam."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Yogi Adityanath launches CM Kamal Yojana, applications open December 15",
-      "why": "Launch of Uttar Pradesh state welfare scheme providing financial assistance."
+      "source": "RBI Press Releases",
+      "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+      "why": "RBI regulatory amendments regarding Business Correspondent framework and branch authorisation."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
-      "why": "Key economic indicator showing CPI retail inflation data."
+      "title": "PM Modi four-nation tour LIVE: PM on the way to Brussels after concluding U.S. visit",
+      "why": "PM's visit to Brussels for signing landmark EU trade deal."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
-      "why": "Official update on India-US bilateral trade agreement status."
+      "title": "J&K L-G Manoj Singa fills 5 nominated seats in Assembly, pushes seat strength to 95",
+      "why": "J&K Lieutenant Governor nominates 5 members to Assembly."
+    },
+    {
+      "score": 8.0,
+      "level": "BASIC",
+      "source": "The Hindu National",
+      "title": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy",
+      "why": "Prestigious music award presented at milestone cultural festival."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Uniform Civil Code under active consideration of Haryana govt: CM in Assembly",
+      "why": "Important state initiative towards drafting Uniform Civil Code legislation."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu Business/Economy",
-      "title": "States ask Centre for GST revenue loss compensation, continuation of capex scheme",
-      "why": "Pre-Budget federal fiscal demands on GST and capital expenditure."
+      "title": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
+      "why": "Strategic progress and terms of India-US bilateral trade agreement."
     },
     {
-      "score": 8.0,
+      "score": 7.0,
       "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "India’s trade deficit jumps 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports",
-      "why": "Monthly trade deficit and import-export volume data release."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu Business/Economy",
-      "title": "WPI inflation eases to 11.92% in November",
-      "why": "Macroeconomic report on Wholesale Price Index inflation figures."
+      "source": "PIB India",
+      "title": "English Translation of Prime Minister’s Remarks during the G20 Summit: Session 2-\"Energy Abundance\"",
+      "why": "Prime Minister's specific address on energy abundance at G20."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "CCRAS Announces Winners of Three National Recognitions under Ayurshodh 2026 at World Ayurveda Congress",
-      "why": "Ayurshodh awards announced by CCRAS during World Ayurveda Congress"
+      "title": "National Symposium on NAKSHA 2026 to Focus on Implementation Progress and Expansion to 1,000 Urban Local Bodies",
+      "why": "Expansion of NAKSHA urban mapping project across 1,000 local bodies."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Ladakh’s election results expression of disappointment with Centre: LAB leaders",
+      "why": "Political developments regarding Sixth Schedule status for Ladakh."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Centre to revise CRPF recruitment rules, limit direct intake of Assistant Commandants to 25%",
-      "why": "Proposed amendment to CRPF recruitment rules limiting direct AC intake"
+      "title": "Delhi’s sex ratio rises to 929 female per 1000 male; 75% home births without medical assistance",
+      "why": "Demographic statistics on sex ratio and birth medical registration."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Bengal assembly repeals 2 colonial-era acts, amends 2 others due to ‘redundancy’",
-      "why": "Legislative reform repealing redundant colonial-era laws in West Bengal Assembly."
+      "title": "India’s deadliest coal mine disasters: Major tragedies since 1936",
+      "why": "Government report data on coal mine disasters and safety issues."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Back on track: On India-Canada bilateral ties",
-      "why": "Editorial analysis of bilateral diplomatic ties between India and Canada."
+      "source": "The Hindu Business/Economy",
+      "title": "Rabi crops face bigger El Niño threat as farm stress deepens",
+      "why": "Macroeconomic and agricultural impact of El Niño on Rabi season."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "India’s ‘sustained comparative advantage’ to remain even if U.S. changes base tariffs: Commerce Secretary",
+      "why": "Official trade policy statements regarding US tariff changes."
+    },
+    {
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "IMD and Climate Trends hold media workshop on El Niño and India's weather risks",
+      "why": "IMD workshop focusing on El Niño impact and climate risks."
+    },
+    {
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Union Health Minister Shri Jagat Prakash Nadda Reviews Progress of AIIMS New Delhi; Inaugurates Advanced Healthcare Facilities and Witnesses Demonstration of Indigenous AI Applications",
+      "why": "Inauguration of indigenous AI healthcare applications at AIIMS."
     }
   ],
   "rejected": [
     {
-      "title": "India–United States Interim Bilateral Trade Agreement",
+      "title": "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami",
       "reason": "fact check",
       "problems": [
-        "The headline and bullets contain details (such as the agreement being signed, boosting commerce/economic cooperation, serving as a bridge to a comprehensive partnership, and enhancing supply chain resilience/trade security) that are not supported by the provided source."
+        "Bullets 2 and 3 contain claims and details about the plenary deliberations and India's emphasis that are not supported by the source text."
       ]
     },
     {
-      "title": "Prime Minister addresses the Opening Plenary Session of G20 Leaders’ Summit in Miami",
+      "title": "India-United States Interim Bilateral Trade Agreement",
       "reason": "fact check",
       "problems": [
-        "The source does not mention 'India' or specify that the Prime Minister is 'of India' (Bullet 1 and Bullet 3)."
+        "Bullets contain details and organisations (such as the Ministry of Commerce and Industry and US trade representatives) that are not supported by the SOURCE."
       ]
     },
     {
-      "title": "Amit Shah to chair important meeting on Mahanadi water dispute",
+      "title": "Union Minister Sarbananda Sonowal Inaugurates Modern Sea Port Terminal at Swaraj Dweep, Boosting Island Connectivity & Tourism",
       "reason": "fact check",
       "problems": [
-        "The designation 'Union Home Minister' for Amit Shah is not mentioned in the source text."
+        "Bullet points contain details and names not supported by the source, such as 'Andaman and Nicobar Islands', 'passenger handling capacity', and 'maritime infrastructure'."
       ]
     },
     {
-      "title": "States ask Centre for GST revenue loss compensation, continuation of capex scheme",
+      "title": "India’s ‘sustained comparative advantage’ to remain even if U.S. changes base tariffs: Commerce Secretary",
       "reason": "fact check",
       "problems": [
-        "Bullet 3 describes the capex scheme as a '50-year interest-free' loan scheme, but the specific details ('50-year interest-free') are absent from the source text."
+        "Bullet 3 mentions the organization 'WTO', which is not supported by the source text."
       ]
     }
   ]

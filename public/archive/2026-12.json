@@ -1,8 +1,334 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 138,
+  "total_cards": 143,
   "cards": [
+    {
+      "serial_no": 139,
+      "id": "n2n-2026-12-16-0139",
+      "published_date": "2026-12-16",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India and EU Must Conclude Bilateral Investment Treaty Soon: EU Ambassador",
+          "bullets": [
+            "EU Ambassador to India Jean Eric Pacquet urged concluding a Bilateral Investment Treaty alongside the impending Free Trade Agreement (FTA).",
+            "The proposed India-EU FTA will encompass more than 20% of global GDP and cover two billion people.",
+            "Upon conclusion, this agreement will mark the largest FTA ever signed by either India or the European Union."
+          ],
+          "static_gk": "Under Article 253 of the Constitution of India, Parliament has the power to make laws for implementing international treaties and agreements. The European Union, headquartered in Brussels, Belgium, was formally established by the Maastricht Treaty in 1993."
+        },
+        "hi": {
+          "headline": "भारत और ईयू जल्द द्विपक्षीय निवेश संधि संपन्न करें: यूरोपीय संघ राजदूत",
+          "bullets": [
+            "भारत में यूरोपीय संघ के राजदूत जीन एरिक पैक्वेट ने मुक्त व्यापार समझौते (FTA) के साथ द्विपक्षीय निवेश संधि (BIT) को जल्द पूरा करने पर जोर दिया।",
+            "प्रस्तावित भारत-ईयू मुक्त व्यापार समझौता वैश्विक सकल घरेलू उत्पाद (GDP) के 20% से अधिक और दो अरब आबादी का प्रतिनिधित्व करता है।",
+            "संपन्न होने के बाद, यह समझौता भारत अथवा यूरोपीय संघ द्वारा हस्ताक्षरित अब तक का सबसे बड़ा मुक्त व्यापार समझौता होगा।"
+          ],
+          "static_gk": "भारतीय संविधान के अनुच्छेद 253 के तहत संसद को अंतर्राष्ट्रीय संधियों और समझौतों को लागू करने के लिए कानून बनाने की शक्ति प्राप्त है। ब्रुसेल्स स्थित यूरोपीय संघ का औपचारिक गठन 1993 की मास्ट्रिच संधि के माध्यम से हुआ था।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Which Constitutional provision in India empowers Parliament to make laws for implementing international treaties and agreements?",
+          "options": [
+            "Article 253",
+            "Article 246",
+            "Article 263",
+            "Article 300A"
+          ],
+          "correct_index": 0,
+          "explanation": "Article 253 of the Indian Constitution empowers Parliament to legislate for the whole or any part of the territory of India to implement any international treaty, agreement, or convention."
+        },
+        "hi": {
+          "question": "भारतीय संविधान का कौन सा प्रावधान संसद को अंतर्राष्ट्रीय संधियों और समझौतों को लागू करने के लिए कानून बनाने की शक्ति प्रदान करता है?",
+          "options": [
+            "अनुच्छेद 253",
+            "अनुच्छेद 246",
+            "अनुच्छेद 263",
+            "अनुच्छेद 300A"
+          ],
+          "correct_index": 0,
+          "explanation": "भारतीय संविधान का अनुच्छेद 253 संसद को किसी भी अंतर्राष्ट्रीय संधि, समझौते या सम्मेलन को लागू करने के लिए संपूर्ण भारत या उसके किसी भाग के लिए कानून बनाने का अधिकार देता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 140,
+      "id": "n2n-2026-12-16-0140",
+      "published_date": "2026-12-16",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Indices & Reports",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India Justice Report Flags 56,002 Pending Complaints Across State Human Rights Commissions",
+          "bullets": [
+            "The India Justice Report revealed that 56,002 human rights complaints remain pending across 12 State Human Rights Commissions (SHRCs).",
+            "Institutional oversight saw a sharp decline, with prison and facility visits dropping from 117 in 2023-24 to 40 in 2025-26.",
+            "Investigation wings across 23 SHRCs suffer from staff shortages, facing nearly 50% vacancies that further weaken investigative capacities."
+          ],
+          "static_gk": "State Human Rights Commissions are statutory bodies established under the Protection of Human Rights Act, 1993. Under Section 21 of the Act, state governments are empowered to constitute SHRCs to inquire into human rights violations."
+        },
+        "hi": {
+          "headline": "इंडिया जस्टिस रिपोर्ट: 12 राज्य मानवाधिकार आयोगों में 56,002 शिकायतें लंबित",
+          "bullets": [
+            "इंडिया जस्टिस रिपोर्ट के अनुसार, 12 राज्य मानवाधिकार आयोगों (SHRCs) के पास कुल 56,002 मानव अधिकार शिकायतें लंबित हैं।",
+            "जेलों और अन्य संस्थानों के निरीक्षण दौरों में भारी गिरावट दर्ज की गई, जो 2023-24 में 117 से घटकर 2025-26 में 40 रह गए।",
+            "देश के 23 राज्य मानवाधिकार आयोगों के जांच विंग में लगभग 50% पद खाली पड़े हैं, जिससे उनकी जांच क्षमता कमजोर हुई है।"
+          ],
+          "static_gk": "राज्य मानवाधिकार आयोग (SHRC) मानव अधिकार संरक्षण अधिनियम, 1993 के तहत गठित वैधानिक निकाय हैं। इस अधिनियम की धारा 21 के तहत राज्य सरकारों को मानवाधिकार उल्लंघनों की जांच के लिए आयोग गठित करने का अधिकार प्राप्त है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the State Human Rights Commissions (SHRCs) in India, consider the following statements:\n1. SHRCs are statutory bodies established under the Protection of Human Rights Act, 1993.\n2. The Chairperson of an SHRC is appointed by the President of India on the recommendation of a state selection committee.\n3. An SHRC can inquire into human rights violations only in respect of subjects covered under the State List and Concurrent List.\nWhich of the statements given above are correct?",
+          "options": [
+            "1 and 3 only",
+            "1 and 2 only",
+            "2 and 3 only",
+            "1, 2 and 3"
+          ],
+          "correct_index": 0,
+          "explanation": "Statement 1 is correct as SHRCs were established under the Protection of Human Rights Act, 1993. Statement 2 is incorrect because the Chairperson and members of an SHRC are appointed by the Governor of the state, not the President. Statement 3 is correct as SHRCs can only inquire into human rights violations related to subjects in List II (State List) and List III (Concurrent List)."
+        },
+        "hi": {
+          "question": "भारत में राज्य मानवाधिकार आयोग (SHRC) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. SHRC मानव अधिकार संरक्षण अधिनियम, 1993 के तहत स्थापित वैधानिक निकाय हैं।\n2. SHRC के अध्यक्ष की नियुक्ति एक राज्य चयन समिति की सिफारिश पर भारत के राष्ट्रपति द्वारा की जाती है।\n3. SHRC केवल राज्य सूची और समवर्ती सूची के अंतर्गत आने वाले विषयों से संबंधित मानवाधिकार उल्लंघनों की जांच कर सकता है।\nउपर्युक्त में से कौन से कथन सही हैं?",
+          "options": [
+            "केवल 1 और 3",
+            "केवल 1 और 2",
+            "केवल 2 और 3",
+            "1, 2 और 3"
+          ],
+          "correct_index": 0,
+          "explanation": "कथन 1 सही है क्योंकि SHRC का गठन मानव अधिकार संरक्षण अधिनियम, 1993 के तहत हुआ था। कथन 2 गलत है क्योंकि अध्यक्ष और सदस्यों की नियुक्ति राष्ट्रपति नहीं बल्कि राज्य के राज्यपाल द्वारा की जाती है। कथन 3 सही है क्योंकि SHRC केवल राज्य सूची (सूची II) और समवर्ती सूची (सूची III) के विषयों से संबंधित मानवाधिकार उल्लंघनों की जांच कर सकता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 141,
+      "id": "n2n-2026-12-16-0141",
+      "published_date": "2026-12-16",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "DEFENCE",
+        "SSC",
+        "UPSC",
+        "BANKING"
+      ],
+      "subject": "Defence & Security",
+      "importance": "HIGH",
+      "level": "BASIC",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/iaf-to-induct-three-indigenous-htt-40-trainer-aircraft-on-december-22/article71818640.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "IAF to Induct Three Indigenous HTT-40 Trainer Aircraft on December 22",
+          "bullets": [
+            "The Indian Air Force will induct three indigenous Hindustan Turbo Trainer-40 (HTT-40) aircraft on December 22.",
+            "The basic trainer aircraft has been developed by Hindustan Aeronautics Limited to meet pilot training requirements.",
+            "These aircraft will fulfill the primary flight training needs of newly inducted pilots in the Indian Air Force."
+          ],
+          "static_gk": "Hindustan Aeronautics Limited (HAL) was established in 1940 and is headquartered in Bengaluru, Karnataka."
+        },
+        "hi": {
+          "headline": "भारतीय वायु सेना 22 दिसंबर को तीन स्वदेशी HTT-40 ट्रेनर विमान शामिल करेगी",
+          "bullets": [
+            "भारतीय वायु सेना (IAF) 22 दिसंबर को तीन स्वदेशी हिंदुस्तान टर्बो ट्रेनर-40 (HTT-40) विमानों को शामिल करेगी।",
+            "यह बेसिक ट्रेनर विमान हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL) द्वारा पायलट प्रशिक्षण की आवश्यकताओं को पूरा करने के लिए विकसित किया गया है।",
+            "यह विमान भारतीय वायु सेना के नए शामिल किए गए पायलटों के प्राथमिक उड़ान प्रशिक्षण को पूरा करेगा।"
+          ],
+          "static_gk": "हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL) की स्थापना वर्ष 1940 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में स्थित है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "EASY",
+        "target_exam": "Defence / SSC",
+        "en": {
+          "question": "Which institution has developed the HTT-40 basic trainer aircraft inducted by the Indian Air Force?",
+          "options": [
+            "Hindustan Aeronautics Limited (HAL)",
+            "Defence Research and Development Organisation (DRDO)",
+            "Bharat Electronics Limited (BEL)",
+            "Ordnance Factory Board (OFB)"
+          ],
+          "correct_index": 0,
+          "explanation": "The Hindustan Turbo Trainer-40 (HTT-40) aircraft has been indigenously developed by Hindustan Aeronautics Limited (HAL)."
+        },
+        "hi": {
+          "question": "भारतीय वायु सेना द्वारा शामिल किए गए HTT-40 बेसिक ट्रेनर विमान का विकास किस संस्थान ने किया है?",
+          "options": [
+            "हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL)",
+            "रक्षा अनुसंधान एवं विकास संगठन (DRDO)",
+            "भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL)",
+            "आयुध निर्माणी बोर्ड (OFB)"
+          ],
+          "correct_index": 0,
+          "explanation": "हिंदुस्तान टर्बो ट्रेनर-40 (HTT-40) विमान हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL) द्वारा स्वदेशी रूप से विकसित किया गया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 142,
+      "id": "n2n-2026-12-16-0142",
+      "published_date": "2026-12-16",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Issues Amendment Directions on Branch Authorisation for Banks",
+          "bullets": [
+            "The Reserve Bank of India issued final Amendment Directions on Branch Authorisation for Commercial, Small Finance, Payments, and Local Area Banks.",
+            "Following a review of the Business Correspondent framework, draft directions were initially published in April 2026 for stakeholder feedback.",
+            "The modified final directions incorporate public feedback and will officially come into effect from April 1, 2027."
+          ],
+          "static_gk": "The RBI regulates bank branch licensing under Section 23 of the Banking Regulation Act, 1949. RBI was established on April 1, 1935, under the RBI Act, 1934."
+        },
+        "hi": {
+          "headline": "आरबीआई ने बैंकों के लिए शाखा प्राधिकरण पर संशोधन दिशा-निर्देश जारी किए",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक ने वाणिज्यिक, लघु वित्त, भुगतान और स्थानीय क्षेत्र के बैंकों के लिए शाखा प्राधिकरण पर अंतिम संशोधन दिशा-निर्देश जारी किए।",
+            "बिजनेस कॉरेस्पोंडेंट ढांचे की समीक्षा के बाद, हितधारकों की प्रतिक्रिया के लिए अप्रैल 2026 में मसौदा दिशा-निर्देश जारी किए गए थे।",
+            "प्राप्त प्रतिक्रियाओं को शामिल करने के बाद ये अंतिम संशोधित दिशा-निर्देश 1 अप्रैल, 2027 से लागू होंगे।"
+          ],
+          "static_gk": "भारतीय रिज़र्व बैंक, बैंकिंग विनियमन अधिनियम, 1949 की धारा 23 के तहत बैंक शाखा लाइसेंसिंग को नियंत्रित करता है। RBI की स्थापना 1 अप्रैल 1935 को हुई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking",
+        "en": {
+          "question": "According to the RBI's notification in December 2026, when will the final Amendment Directions on Branch Authorisation for banks come into effect?",
+          "options": [
+            "April 1, 2027",
+            "January 1, 2027",
+            "April 6, 2026",
+            "October 1, 2026"
+          ],
+          "correct_index": 0,
+          "explanation": "The Reserve Bank of India finalized the Branch Authorisation Amendment Directions after reviewing stakeholder feedback, specifying an enforcement date of April 1, 2027."
+        },
+        "hi": {
+          "question": "दिसंबर 2026 में जारी आरबीआई की अधिसूचना के अनुसार, बैंकों के लिए शाखा प्राधिकरण पर अंतिम संशोधन दिशा-निर्देश किस तिथि से प्रभावी होंगे?",
+          "options": [
+            "1 अप्रैल, 2027",
+            "1 जनवरी, 2027",
+            "6 अप्रैल, 2026",
+            "1 अक्टूबर, 2026"
+          ],
+          "correct_index": 0,
+          "explanation": "भारतीय रिज़र्व बैंक ने हितधारकों की प्रतिक्रियाओं की समीक्षा के बाद शाखा प्राधिकरण संशोधन दिशा-निर्देशों को अंतिम रूप दिया, जो 1 अप्रैल, 2027 से लागू होंगे।"
+        }
+      }
+    },
+    {
+      "serial_no": 143,
+      "id": "n2n-2026-12-16-0143",
+      "published_date": "2026-12-16",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy//article71818525.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Rabi Crops Face El Niño Threat Prompting Calls for Budget Support",
+          "bullets": [
+            "Rising El Niño threats to Rabi crops have deepened agricultural stress, impacting rural consumption and farm incomes across regions.",
+            "Farmers' organisations and industry stakeholders are urging increased budgetary allocations to mitigate weather-induced financial risks.",
+            "Demands focus on targeted relief mechanisms within the upcoming Union Budget to cushion agricultural losses."
+          ],
+          "static_gk": "Article 112 of the Indian Constitution mandates the presentation of the Annual Financial Statement (Union Budget). Rabi crops are winter crops sown from October to December and harvested between March and April."
+        },
+        "hi": {
+          "headline": "रबी फसलों पर अल नीनो का खतरा: केंद्रीय बजट से राहत की मांग",
+          "bullets": [
+            "बढ़ते अल नीनो के खतरे के कारण रबी फसलों और ग्रामीण अर्थव्यवस्था पर दबाव गहरा गया है, जिससे किसान आय प्रभावित हो रही है।",
+            "किसान संगठनों और उद्योग हितधारकों ने आगामी केंद्रीय बजट में कृषि आवंटन बढ़ाने की मांग की है।",
+            "इसका मुख्य उद्देश्य मौसम संबंधी नुकसान से राहत प्रदान करने के लिए लक्षित वित्तीय सहायता और बजटीय आवंटन सुनिश्चित करना है।"
+          ],
+          "static_gk": "भारतीय संविधान का अनुच्छेद 112 वार्षिक वित्तीय विवरण (केंद्रीय बजट) से संबंधित है। रबी फसलें शीत ऋतु (अक्टूबर-दिसंबर) में बोई जाती हैं और वसंत (मार्च-अप्रैल) में काटी जाती हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Consider the following statements regarding Rabi crops and climate phenomena in India:\n1. Rabi crops are sown during the winter season and depend significantly on sub-soil moisture and irrigation.\n2. El Niño refers to the abnormal warming of surface waters in the equatorial Pacific Ocean, which can adversely affect monsoon and precipitation patterns.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. Rabi crops are winter-sown crops harvested in spring, and El Niño causes warming in the central and eastern tropical Pacific, frequently disrupting global precipitation patterns including Indian precipitation."
+        },
+        "hi": {
+          "question": "भारत में रबी फसलों और जलवायु परिघटनाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. रबी फसलें शीत ऋतु में बोई जाती हैं और मुख्य रूप से मिट्टी की नमी तथा सिंचाई पर निर्भर करती हैं।\n2. अल नीनो विषुवतीय प्रशांत महासागर के सतही जल के असामान्य रूप से गर्म होने की घटना है, जो वर्षा पैटर्न को प्रभावित कर सकती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। रबी फसलें शीत ऋतु (अक्टूबर-दिसंबर) में बोई जाती हैं, और अल नीनो प्रशांत महासागर के उष्णकटिबंधीय क्षेत्र में जल के गर्म होने की प्रक्रिया है जो वर्षा को प्रभावित करती है।"
+        }
+      }
+    },
     {
       "serial_no": 135,
       "id": "n2n-2026-12-15-0135",
