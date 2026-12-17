@@ -1,8 +1,335 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 143,
+  "total_cards": 148,
   "cards": [
+    {
+      "serial_no": 144,
+      "id": "n2n-2026-12-17-0144",
+      "published_date": "2026-12-17",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 10.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India and European Union Sign Historic Free Trade Agreement",
+          "bullets": [
+            "India and the European Union signed a landmark Free Trade Agreement (FTA), hailed as a historic turning point in bilateral relations.",
+            "The trade deal covers approximately two billion people and accounts for nearly a quarter of global Gross Domestic Product (GDP).",
+            "As part of the agreement, India officially joined the €93.5 billion Horizon Europe research and innovation programme."
+          ],
+          "static_gk": "The European Union, headquartered in Brussels, Belgium, was formally established by the Maastricht Treaty in 1993. Under Article 253 of the Indian Constitution, Parliament has the power to legislate to implement international treaties and agreements."
+        },
+        "hi": {
+          "headline": "भारत और यूरोपीय संघ ने ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए",
+          "bullets": [
+            "भारत और यूरोपीय संघ (EU) ने एक ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए हैं, जिसे द्विपक्षीय संबंधों में एक महत्वपूर्ण मोड़ माना जा रहा है।",
+            "यह व्यापार समझौता लगभग दो अरब लोगों को कवर करता है और वैश्विक सकल घरेलू उत्पाद (GDP) के लगभग एक-चौथाई हिस्से का प्रतिनिधित्व करता है।",
+            "इस समझौते के तहत, भारत आधिकारिक तौर पर 93.5 अरब यूरो के 'हॉरिजन यूरोप' अनुसंधान और नवाचार कार्यक्रम में शामिल हो गया है।"
+          ],
+          "static_gk": "ब्रसेल्स (बेल्जियम) में मुख्यालय वाला यूरोपीय संघ औपचारिक रूप से 1993 की मास्ट्रिच संधि द्वारा स्थापित किया गया था। भारतीय संविधान का अनुच्छेद 253 संसद को अंतरराष्ट्रीय संधियों और समझौतों को लागू करने के लिए कानून बनाने की शक्ति प्रदान करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the recently signed India-EU bilateral agreements, consider the following statements:\n1. The Free Trade Agreement encompasses around one-fourth of the global GDP.\n2. India has joined the €93.5 billion Horizon Europe research and innovation programme.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. The India-EU FTA covers about two billion people and a quarter of global GDP, and India has joined the €93.5 billion Horizon Europe research programme."
+        },
+        "hi": {
+          "question": "हाल ही में हस्ताक्षरित भारत-ईयू द्विपक्षीय समझौतों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. यह मुक्त व्यापार समझौता वैश्विक जीडीपी के लगभग एक-चौथाई हिस्से को कवर करता है।\n2. भारत 93.5 अरब यूरो के 'हॉरिजन यूरोप' अनुसंधान और नवाचार कार्यक्रम में शामिल हो गया है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। भारत-ईयू एफटीए लगभग दो अरब लोगों और वैश्विक जीडीपी के एक-चौथाई हिस्से को कवर करता है, तथा भारत 93.5 अरब यूरो के हॉरिजन यूरोप अनुसंधान कार्यक्रम में शामिल हो गया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 145,
+      "id": "n2n-2026-12-17-0145",
+      "published_date": "2026-12-17",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "CUET"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/supreme-court-asks-why-bns-does-not-cover-male-on-male-rape/article71822077.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "SC Questions Non-Inclusion of Male-on-Male Rape Under BNS Provisions",
+          "bullets": [
+            "The Supreme Court questioned why the Bharatiya Nyaya Sanhita (BNS) does not cover sexual offences committed against men by men.",
+            "The court's query came during the hearing of a plea filed by a senior advocate challenging the non-gender-neutral nature of the law.",
+            "The petition highlights that sexual offence provisions under the newly enacted BNS remain non-gender-neutral regarding male victims."
+          ],
+          "static_gk": "The Bharatiya Nyaya Sanhita (BNS), 2023 replaced the Indian Penal Code of 1860 and came into effect on July 1, 2024. Article 14 of the Indian Constitution guarantees equality before the law and equal protection of the laws."
+        },
+        "hi": {
+          "headline": "सुप्रीम कोर्ट ने बीएनएस में पुरुषों के साथ दुष्कर्म के प्रावधान न होने पर उठाए सवाल",
+          "bullets": [
+            "सुप्रीम कोर्ट ने सवाल उठाया कि भारतीय न्याय संहिता (BNS) में पुरुषों द्वारा पुरुषों के खिलाफ किए गए यौन अपराधों को शामिल क्यों नहीं किया गया है।",
+            "यह सवाल एक वरिष्ठ अधिवक्ता द्वारा दायर याचिका की सुनवाई के दौरान सामने आया, जिसमें कानून के लैंगिक-तटस्थ न होने को चुनौती दी गई है।",
+            "याचिका में कहा गया है कि नए लागू किए गए बीएनएस कानून के तहत यौन अपराधों से संबंधित प्रावधान पुरुषों के संदर्भ में लैंगिक-तटस्थ नहीं हैं।"
+          ],
+          "static_gk": "भारतीय न्याय संहिता (BNS), 2023 ने 1 जुलाई 2024 से 1860 के भारतीय दंड संहिता (IPC) का स्थान लिया है। भारतीय संविधान का अनुच्छेद 14 विधि के समक्ष समता और विधियों के समान संरक्षण की गारंटी देता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Which Article of the Indian Constitution guarantees 'Equality before the Law' and 'Equal Protection of the Laws' to all persons within India?",
+          "options": [
+            "Article 14",
+            "Article 15",
+            "Article 19",
+            "Article 21"
+          ],
+          "correct_index": 0,
+          "explanation": "Article 14 guarantees equality before the law and equal protection of the laws to all persons within the territory of India."
+        },
+        "hi": {
+          "question": "भारतीय संविधान का कौन सा अनुच्छेद भारत के राज्यक्षेत्र के भीतर सभी व्यक्तियों को 'विधि के समक्ष समता' और 'विधियों के समान संरक्षण' की गारंटी देता है?",
+          "options": [
+            "अनुच्छेद 14",
+            "अनुच्छेद 15",
+            "अनुच्छेद 19",
+            "अनुच्छेद 21"
+          ],
+          "correct_index": 0,
+          "explanation": "अनुच्छेद 14 भारत के राज्यक्षेत्र में सभी व्यक्तियों को विधि के समक्ष समता और विधियों का समान संरक्षण प्रदान करता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 146,
+      "id": "n2n-2026-12-17-0146",
+      "published_date": "2026-12-17",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "Science & Tech",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350707"
+      },
+      "content": {
+        "en": {
+          "headline": "CSIR-CRRI Wins National Project Excellence Award 2026 for 'ECOFIX'",
+          "bullets": [
+            "CSIR-Central Road Research Institute (CSIR-CRRI) received the prestigious National Project Excellence Award 2026.",
+            "The award was conferred for 'ECOFIX', an innovative technology designed to convert steel-industry waste into road-repair solutions.",
+            "This pan-India solution promotes sustainable infrastructure development by utilizing industrial waste in road construction across the country."
+          ],
+          "static_gk": "CSIR-Central Road Research Institute (CSIR-CRRI), established in 1952 in New Delhi, is a constituent laboratory of the Council of Scientific and Industrial Research (CSIR)."
+        },
+        "hi": {
+          "headline": "CSIR-CRRI ने 'ECOFIX' के लिए राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार 2026 जीता",
+          "bullets": [
+            "CSIR-केंद्रीय सड़क अनुसंधान संस्थान (CSIR-CRRI) को प्रतिष्ठित राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार 2026 से सम्मानित किया गया है।",
+            "यह पुरस्कार 'ECOFIX' तकनीक के लिए प्रदान किया गया, जो स्टील उद्योग के कचरे को सड़क मरम्मत समाधान में बदलती है।",
+            "यह पैन-इंडिया समाधान देश भर में सड़क निर्माण में औद्योगिक कचरे का उपयोग करके टिकाऊ बुनियादी ढांचे के विकास को बढ़ावा देता है।"
+          ],
+          "static_gk": "CSIR-केंद्रीय सड़क अनुसंधान संस्थान (CSIR-CRRI) की स्थापना 1952 में नई दिल्ली में हुई थी, जो वैज्ञानिक और औद्योगिक अनुसंधान परिषद (CSIR) की एक प्रमुख प्रयोगशाला है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking & CUET",
+        "en": {
+          "question": "Which institute was awarded the National Project Excellence Award 2026 for its 'ECOFIX' technology, which converts steel-industry waste into road-repair solutions?",
+          "options": [
+            "CSIR-Central Road Research Institute (CSIR-CRRI)",
+            "Indian Institute of Technology (IIT) Delhi",
+            "National Highways Authority of India (NHAI)",
+            "CSIR-National Metallurgical Laboratory (CSIR-NML)"
+          ],
+          "correct_index": 0,
+          "explanation": "CSIR-CRRI won the National Project Excellence Award 2026 for 'ECOFIX', a technology that converts steel-industry waste into sustainable road-repair solutions across India."
+        },
+        "hi": {
+          "question": "किस संस्थान को उसकी 'ECOFIX' तकनीक के लिए राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार 2026 से सम्मानित किया गया, जो स्टील उद्योग के कचरे को सड़क मरम्मत समाधान में बदलती है?",
+          "options": [
+            "CSIR-केंद्रीय सड़क अनुसंधान संस्थान (CSIR-CRRI)",
+            "भारतीय प्रौद्योगिकी संस्थान (IIT) दिल्ली",
+            "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI)",
+            "CSIR-राष्ट्रीय धातुकर्म प्रयोगशाला (CSIR-NML)"
+          ],
+          "correct_index": 0,
+          "explanation": "CSIR-CRRI को 'ECOFIX' तकनीक के लिए राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार 2026 से सम्मानित किया गया, जो स्टील उद्योग के कचरे से सड़क मरम्मत के टिकाऊ समाधान बनाती है।"
+        }
+      }
+    },
+    {
+      "serial_no": 147,
+      "id": "n2n-2026-12-17-0147",
+      "published_date": "2026-12-17",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India Safeguards Trade Deals Against EU Environmental and US Tariff Changes",
+          "bullets": [
+            "India has secured protections against potential future policy and tariff shifts in trade negotiations with the European Union and the United States.",
+            "The European Union is currently framing and implementing environmental regulatory measures that may impact future international trade dynamics.",
+            "Meanwhile, the United States is in the process of finalizing its baseline tariffs for global trade partners."
+          ],
+          "static_gk": "Under Article 253 of the Indian Constitution, Parliament has the power to enact laws to implement international agreements. Foreign trade and international treaties fall under the Union List of the Seventh Schedule."
+        },
+        "hi": {
+          "headline": "भारत ने यूरोपीय संघ और अमेरिकी व्यापार समझौतों में नीतिगत बदलावों से सुरक्षा प्राप्त की",
+          "bullets": [
+            "भारत ने यूरोपीय संघ (EU) और संयुक्त राज्य अमेरिका के साथ अपने व्यापार समझौतों में भविष्य के नीतिगत और शुल्क परिवर्तनों से सुरक्षा उपाय सुनिश्चित किए हैं।",
+            "यूरोपीय संघ वर्तमान में विभिन्न पर्यावरणीय उपायों को लागू और तैयार कर रहा है, जो भविष्य के वैश्विक व्यापार को प्रभावित कर सकते हैं।",
+            "इसके अतिरिक्त, संयुक्त राज्य अमेरिका अंतरराष्ट्रीय व्यापार भागीदारों के लिए अपने आधारभूत शुल्क (बेसलाइन टैरिफ) को अंतिम रूप देने की प्रक्रिया में है।"
+          ],
+          "static_gk": "भारतीय संविधान के अनुच्छेद 253 के तहत, संसद को अंतरराष्ट्रीय समझौतों को लागू करने के लिए कानून बनाने का अधिकार प्राप्त है। विदेशी व्यापार और अंतरराष्ट्रीय संधियां संविधान की सातवीं अनुसूची की संघ सूची के अंतर्गत आती हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to international trade agreements and constitutional provisions in India, consider the following statements:\n1. Article 253 empowers Parliament to enact laws for implementing any international treaty or agreement.\n2. Foreign trade and international treaties fall under the State List of the Seventh Schedule of the Constitution.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Statement 1 is correct: Article 253 empowers Parliament to legislate for giving effect to international treaties. Statement 2 is incorrect: Foreign trade, commercial relations, and treaties fall under the Union List (Entries 14 and 41), not the State List."
+        },
+        "hi": {
+          "question": "अंतरराष्ट्रीय व्यापार समझौतों और भारत में संवैधानिक प्रावधानों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. अनुच्छेद 253 संसद को किसी भी अंतरराष्ट्रीय संधि या समझौते को लागू करने के लिए कानून बनाने की शक्ति प्रदान करता है।\n2. विदेशी व्यापार और अंतरराष्ट्रीय संधियां संविधान की सातवीं अनुसूची की राज्य सूची के अंतर्गत आती हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "कथन 1 सही है: अनुच्छेद 253 संसद को अंतरराष्ट्रीय संधियों को लागू करने के लिए कानून बनाने की शक्ति देता है। कथन 2 गलत है: विदेशी व्यापार और संधियां सातवीं अनुसूची की संघ सूची के अंतर्गत आती हैं, न कि राज्य सूची के अंतर्गत।"
+        }
+      }
+    },
+    {
+      "serial_no": 148,
+      "id": "n2n-2026-12-17-0148",
+      "published_date": "2026-12-17",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Environment & Ecology",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/rabi-crops-face-bigger-el-nino-threat-as-farm-stress-deepens/article71818525.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Rabi Crops Face Severe El Niño Risk Amid Rising Rural Stress",
+          "bullets": [
+            "Farmers’ organisations and industry stakeholders are urging increased agricultural allocations in the upcoming Union Budget.",
+            "Mounting risks to farm incomes and rural consumption stem from severe weather-related crop losses.",
+            "Targeted relief measures are being sought to cushion agricultural sector vulnerabilities against impending climate disruptions like El Niño."
+          ],
+          "static_gk": "Agriculture falls under the State List (List II) of the Seventh Schedule of the Indian Constitution. Oceanographically, El Niño refers to the abnormal warming of surface waters in the equatorial Pacific, which historically weakens the Indian monsoon and reduces post-monsoon soil moisture essential for Rabi crops."
+        },
+        "hi": {
+          "headline": "रबी फसलों पर अल नीनो का खतरा गहराया, बजट से राहत की उम्मीद",
+          "bullets": [
+            "किसान संगठनों और उद्योग जगत ने आगामी केंद्रीय बजट में कृषि क्षेत्र के लिए उच्च आवंटन की मांग की है।",
+            "मौसम संबंधी फसल नुकसान के कारण ग्रामीण खपत और किसानों की आय पर जोखिम लगातार बढ़ रहा है।",
+            "अल नीनो जैसी जलवायु आपदाओं के प्रभाव को कम करने के लिए लक्षित वित्तीय राहत की आवश्यकता जताई गई है।"
+          ],
+          "static_gk": "भारतीय संविधान की सातवीं अनुसूची के तहत 'कृषि' राज्य सूची (सूची II) का विषय है। अल नीनो भूमध्यरेखीय प्रशांत महासागर के सतही जल के असामान्य रूप से गर्म होने की घटना है, जो भारतीय मानसून को कमजोर कर रबी फसलों के लिए आवश्यक मृदा नमी को प्रभावित करती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to 'El Niño' and its impact on Indian agriculture, consider the following statements:\n1. El Niño involves the anomalous warming of central and eastern equatorial Pacific ocean waters.\n2. It often reduces post-monsoon soil moisture, adversely impacting the sowing of Rabi crops in India.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "El Niño is characterized by the warming of central and eastern tropical Pacific waters, which typically weakens the Indian southwest monsoon and depletes soil moisture required for Rabi crops."
+        },
+        "hi": {
+          "question": "'अल नीनो' (El Niño) तथा भारतीय कृषि पर इसके प्रभाव के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. अल नीनो में मध्य और पूर्वी भूमध्यरेखीय प्रशांत महासागरीय जल का असामान्य रूप से गर्म होना शामिल है।\n2. यह अक्सर मानसून के बाद मिट्टी की नमी को कम करता है, जिससे भारत में रबी फसलों की बुआई प्रभावित होती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "अल नीनो प्रशांत महासागर के सतही जल के गर्म होने की प्रक्रिया है, जो भारतीय मानसून को कमजोर करती है और रबी फसलों के लिए आवश्यक नमी में कमी लाती है।"
+        }
+      }
+    },
     {
       "serial_no": 139,
       "id": "n2n-2026-12-16-0139",

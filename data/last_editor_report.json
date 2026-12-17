@@ -1,213 +1,206 @@
 {
-  "run_at": "2026-12-16T07:23:05+05:30",
-  "candidates": 86,
-  "picked": 9,
+  "run_at": "2026-12-17T07:20:22+05:30",
+  "candidates": 82,
+  "picked": 8,
   "published": 5,
-  "gemini_calls": 21,
+  "gemini_calls": 25,
   "top_scored": [
     {
+      "score": 10.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
+      "why": "Landmark Free Trade Agreement signed between India and the EU."
+    },
+    {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami",
-      "why": "Major international multilateral summit featuring Prime Minister's participation."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "India-United States Interim Bilateral Trade Agreement",
-      "why": "Significant interim bilateral trade deal signed between India and US."
+      "title": "50 crore people rise above the poverty line, with extreme poverty declining to just 2.6%; the four departments under the Ministries of Agriculture & Farmers Welfare and Rural Development present historic figures at a workshop in Delhi",
+      "why": "Official figures show extreme poverty down to 2.6% in India."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
-      "why": "Major updates on India-EU Free Trade Agreement and Bilateral Investment Treaty."
+      "title": "Supreme Court asks why BNS does not cover rape of men by men",
+      "why": "Supreme Court scrutiny of gender neutrality under Bharatiya Nyaya Sanhita."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "India Justice Report flags 56,002 human rights complaints pending amid vacancies across 12 State commissions",
-      "why": "Major report on state human rights commission pendency and vacancies."
-    },
-    {
-      "score": 9.0,
-      "level": "BASIC",
-      "source": "The Hindu National",
-      "title": "IAF to induct three indigenous HTT-40 trainer aircraft on December 22",
-      "why": "Induction of HAL's indigenous basic trainer aircraft into IAF."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "India, Australia, Canada agree on action plan for AI, chip design: PM Modi",
-      "why": "Inaugural ACITI summit establishing trilateral AI and semiconductor action plan."
+      "source": "The Hindu Business/Economy",
+      "title": "Several labour-surplus Indian sectors to see immediate duty-free access under EU FTA",
+      "why": "Key tariff removal details under the newly signed India-EU FTA."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Joint Statement: ACITI Trilateral Meeting at Leaders' Level",
-      "why": "Joint statement released from ACITI trilateral leaders summit meeting."
+      "title": "Prime Minister Shri Narendra Modi and European Commission President, H.E. Ursula von der Leyen participated in the India-EU Business Roundtable in Brussels",
+      "why": "PM Modi and EU President participate in India-EU Business Roundtable."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "India Hosts First ACITI Leaders’ Summit in Miami",
-      "why": "India hosts inaugural ACITI leaders summit, key diplomatic development."
+      "title": "Ministry of DoNER Celebrates India’s Historic Achievement of Lifting Nearly 50 Crore Citizens Out of Poverty",
+      "why": "Celebrates landmark data of 50 crore citizens lifted out of poverty."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Union Minister Sarbananda Sonowal Inaugurates Modern Sea Port Terminal at Swaraj Dweep, Boosting Island Connectivity & Tourism",
-      "why": "Strategic modern sea port terminal inaugurated at Swaraj Dweep."
+      "title": "CSIR-CRRI Wins National Project Excellence Award 2026 for ECOFIX: Turning Steel-Industry Waste into a Pan-India Road-Repair Solution",
+      "why": "CSIR-CRRI wins National Award for ECOFIX steel waste road tech."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Union Minister Shri C. R. Patil celebrates India’s historic achievement of lifting nearly 50 crore citizens out of poverty and Highlight the Role of Water and Sanitation",
-      "why": "Major milestone on poverty reduction linked to water and sanitation."
+      "title": "Prime Minister’s meeting with the Prime Minister of the Kingdom of Belgium",
+      "why": "Bilateral meeting between PM Modi and Belgian Prime Minister."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "List of outcomes: Visit of the Prime Minister to Brussels",
+      "why": "Key outcomes released for PM's official visit to Brussels."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium",
+      "why": "Official joint statement issued for India-Belgium bilateral visit."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Union Jal Shakti Minister Shri C R Patil Chairs 40th Annual General Meeting of NWDA Society and 26th Meeting of Special Committee for Interlinking of Rivers (SCILR) in New Delhi",
+      "why": "26th meeting of Special Committee for Interlinking of Rivers chaired."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
+      "why": "India to launch its largest national drug use survey by 2027."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "SC says ‘air slightly better this time’, Delhi government affidavit shows 77.5% hospital admission surge in Deepavali month",
+      "why": "SC hears Delhi air pollution case featuring hospital admission stats."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Hotels need separate copyright licence to play music on cable TV in rooms, SC says",
+      "why": "SC rules hotels need separate copyright licence for cable TV music."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "4 militancy victims, one Partition sufferer nominated to J&K assembly",
+      "why": "Significant statutory nominations of militancy victims to J&K Legislative Assembly."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Supreme Court asks ECI to examine if new ID cards endanger welfare benefits of re-enrolled voters in Delhi",
+      "why": "Supreme Court reviews ECI voter re-enrollment rules and extends deadline."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Draft a policy providing separate quota for transpersons in public employment, HC tells T.N. govt.",
+      "why": "High Court directs state to frame reservation policy for transpersons."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
-      "source": "RBI Press Releases",
-      "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
-      "why": "RBI regulatory amendments regarding Business Correspondent framework and branch authorisation."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "PM Modi four-nation tour LIVE: PM on the way to Brussels after concluding U.S. visit",
-      "why": "PM's visit to Brussels for signing landmark EU trade deal."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "J&K L-G Manoj Singa fills 5 nominated seats in Assembly, pushes seat strength to 95",
-      "why": "J&K Lieutenant Governor nominates 5 members to Assembly."
-    },
-    {
-      "score": 8.0,
-      "level": "BASIC",
-      "source": "The Hindu National",
-      "title": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy",
-      "why": "Prestigious music award presented at milestone cultural festival."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Uniform Civil Code under active consideration of Haryana govt: CM in Assembly",
-      "why": "Important state initiative towards drafting Uniform Civil Code legislation."
+      "title": "Karnataka government signs ₹2,500-crore MoU with Asian Development Bank for higher education sector",
+      "why": "Significant loan agreement between state government and multilateral bank ADB."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu Business/Economy",
-      "title": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
-      "why": "Strategic progress and terms of India-US bilateral trade agreement."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "English Translation of Prime Minister’s Remarks during the G20 Summit: Session 2-\"Energy Abundance\"",
-      "why": "Prime Minister's specific address on energy abundance at G20."
+      "title": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
+      "why": "Strategic trade policy mechanisms shielding Indian exports from future global tariffs."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "National Symposium on NAKSHA 2026 to Focus on Implementation Progress and Expansion to 1,000 Urban Local Bodies",
-      "why": "Expansion of NAKSHA urban mapping project across 1,000 local bodies."
+      "title": "Prime Minister meets with the President of the European Parliament",
+      "why": "PM meeting with President of European Parliament during EU visit."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "English Translation of Prime Minister’s Press Statement during the Joint Press Statement with the President of the European Council and the President of the European Commission",
+      "why": "Official press statement during India-EU summit in Brussels."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Ministry of Social Justice and Empowerment to Sign MoUs with Sant Nirankari Mission and Patanjali Yogpeeth to Promote Holistic Wellbeing of Senior Citizens",
+      "why": "MoUs signed for holistic wellbeing of senior citizens."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Ladakh’s election results expression of disappointment with Centre: LAB leaders",
-      "why": "Political developments regarding Sixth Schedule status for Ladakh."
+      "title": "BMC achieves success in ‘Anvekshan‘ AI Pilot to fix sanitation staff attendance",
+      "why": "BMC tests 'Anvekshan' AI system for sanitation attendance."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Delhi’s sex ratio rises to 929 female per 1000 male; 75% home births without medical assistance",
-      "why": "Demographic statistics on sex ratio and birth medical registration."
+      "title": "NMC launches online portal to streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions",
+      "why": "National Medical Commission launches online portal to verify foreign medical institutions."
     },
     {
       "score": 7.0,
-      "level": "ADVANCED",
+      "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "India’s deadliest coal mine disasters: Major tragedies since 1936",
-      "why": "Government report data on coal mine disasters and safety issues."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "Rabi crops face bigger El Niño threat as farm stress deepens",
-      "why": "Macroeconomic and agricultural impact of El Niño on Rabi season."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "India’s ‘sustained comparative advantage’ to remain even if U.S. changes base tariffs: Commerce Secretary",
-      "why": "Official trade policy statements regarding US tariff changes."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "IMD and Climate Trends hold media workshop on El Niño and India's weather risks",
-      "why": "IMD workshop focusing on El Niño impact and climate risks."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Union Health Minister Shri Jagat Prakash Nadda Reviews Progress of AIIMS New Delhi; Inaugurates Advanced Healthcare Facilities and Witnesses Demonstration of Indigenous AI Applications",
-      "why": "Inauguration of indigenous AI healthcare applications at AIIMS."
+      "title": "Amit Shah wants to make BBSSL India’s largest seed-producing body in three years",
+      "why": "Government policy push for cooperative seed production and non-GM seeds."
     }
   ],
   "rejected": [
     {
-      "title": "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami",
+      "title": "50 crore people rise above the poverty line, with extreme poverty declining to just 2.6%; the four departments under the Ministries of Agriculture & Farmers Welfare and Rural Development present historic figures at a workshop in Delhi",
       "reason": "fact check",
       "problems": [
-        "Bullets 2 and 3 contain claims and details about the plenary deliberations and India's emphasis that are not supported by the source text."
+        "Bullet 1 claims 'Over 50 crore people', but the source specifies '50 crore people'."
       ]
     },
     {
-      "title": "India-United States Interim Bilateral Trade Agreement",
+      "title": "Prime Minister Shri Narendra Modi and European Commission President, H.E. Ursula von der Leyen participated in the India-EU Business Roundtable in Brussels",
       "reason": "fact check",
       "problems": [
-        "Bullets contain details and organisations (such as the Ministry of Commerce and Industry and US trade representatives) that are not supported by the SOURCE."
+        "Bullet 3 claims the event focused on promoting trade, investment, and strategic bilateral commercial partnerships, which is not stated in the source text."
       ]
     },
     {
-      "title": "Union Minister Sarbananda Sonowal Inaugurates Modern Sea Port Terminal at Swaraj Dweep, Boosting Island Connectivity & Tourism",
+      "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
       "reason": "fact check",
       "problems": [
-        "Bullet points contain details and names not supported by the source, such as 'Andaman and Nicobar Islands', 'passenger handling capacity', and 'maritime infrastructure'."
-      ]
-    },
-    {
-      "title": "India’s ‘sustained comparative advantage’ to remain even if U.S. changes base tariffs: Commerce Secretary",
-      "reason": "fact check",
-      "problems": [
-        "Bullet 3 mentions the organization 'WTO', which is not supported by the source text."
+        "Bullet 2 contains facts/reasons ('to ensure smooth conduct without election-related disruptions') that are not supported by the provided source text."
       ]
     }
   ]
