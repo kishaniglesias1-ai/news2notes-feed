@@ -1,206 +1,206 @@
 {
-  "run_at": "2026-12-17T07:20:22+05:30",
-  "candidates": 82,
-  "picked": 8,
-  "published": 5,
-  "gemini_calls": 25,
+  "run_at": "2026-12-18T07:59:02+05:30",
+  "candidates": 86,
+  "picked": 6,
+  "published": 3,
+  "gemini_calls": 30,
   "top_scored": [
     {
       "score": 10.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
-      "why": "Landmark Free Trade Agreement signed between India and the EU."
+      "source": "PIB India",
+      "title": "India and European Union Free Trade Agreement Signed",
+      "why": "Historic signing of Free Trade Agreement between India and European Union."
+    },
+    {
+      "score": 9.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Bharatiya Tatrakshak Inducts Second Indigenous Pollution Control Vessel ‘Samudra Prachet’",
+      "why": "Indian Coast Guard inducts second indigenous pollution control vessel Samudra Prachet."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "50 crore people rise above the poverty line, with extreme poverty declining to just 2.6%; the four departments under the Ministries of Agriculture & Farmers Welfare and Rural Development present historic figures at a workshop in Delhi",
-      "why": "Official figures show extreme poverty down to 2.6% in India."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Supreme Court asks why BNS does not cover rape of men by men",
-      "why": "Supreme Court scrutiny of gender neutrality under Bharatiya Nyaya Sanhita."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "Several labour-surplus Indian sectors to see immediate duty-free access under EU FTA",
-      "why": "Key tariff removal details under the newly signed India-EU FTA."
+      "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
+      "why": "Finance Ministry releases framework of India's Climate Finance Taxonomy."
     },
     {
       "score": 8.0,
-      "level": "ADVANCED",
+      "level": "BASIC",
       "source": "PIB India",
-      "title": "Prime Minister Shri Narendra Modi and European Commission President, H.E. Ursula von der Leyen participated in the India-EU Business Roundtable in Brussels",
-      "why": "PM Modi and EU President participate in India-EU Business Roundtable."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Ministry of DoNER Celebrates India’s Historic Achievement of Lifting Nearly 50 Crore Citizens Out of Poverty",
-      "why": "Celebrates landmark data of 50 crore citizens lifted out of poverty."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "CSIR-CRRI Wins National Project Excellence Award 2026 for ECOFIX: Turning Steel-Industry Waste into a Pan-India Road-Repair Solution",
-      "why": "CSIR-CRRI wins National Award for ECOFIX steel waste road tech."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Prime Minister’s meeting with the Prime Minister of the Kingdom of Belgium",
-      "why": "Bilateral meeting between PM Modi and Belgian Prime Minister."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "List of outcomes: Visit of the Prime Minister to Brussels",
-      "why": "Key outcomes released for PM's official visit to Brussels."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium",
-      "why": "Official joint statement issued for India-Belgium bilateral visit."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Union Jal Shakti Minister Shri C R Patil Chairs 40th Annual General Meeting of NWDA Society and 26th Meeting of Special Committee for Interlinking of Rivers (SCILR) in New Delhi",
-      "why": "26th meeting of Special Committee for Interlinking of Rivers chaired."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
-      "why": "India to launch its largest national drug use survey by 2027."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "SC says ‘air slightly better this time’, Delhi government affidavit shows 77.5% hospital admission surge in Deepavali month",
-      "why": "SC hears Delhi air pollution case featuring hospital admission stats."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Hotels need separate copyright licence to play music on cable TV in rooms, SC says",
-      "why": "SC rules hotels need separate copyright licence for cable TV music."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "4 militancy victims, one Partition sufferer nominated to J&K assembly",
-      "why": "Significant statutory nominations of militancy victims to J&K Legislative Assembly."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Supreme Court asks ECI to examine if new ID cards endanger welfare benefits of re-enrolled voters in Delhi",
-      "why": "Supreme Court reviews ECI voter re-enrollment rules and extends deadline."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Draft a policy providing separate quota for transpersons in public employment, HC tells T.N. govt.",
-      "why": "High Court directs state to frame reservation policy for transpersons."
+      "title": "India's Youth Olympic Medallists felicitated by Dr. Mansukh Mandaviya After Historic Dakar Campaign",
+      "why": "Felicitation of Indian Youth Olympic medallists after Dakar campaign."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Karnataka government signs ₹2,500-crore MoU with Asian Development Bank for higher education sector",
-      "why": "Significant loan agreement between state government and multilateral bank ADB."
+      "title": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
+      "why": "Centre orders comprehensive safety audit of all coal mines nationwide."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
-      "why": "Strategic trade policy mechanisms shielding Indian exports from future global tariffs."
+      "source": "The Hindu National",
+      "title": "House panel slams govt. for continued dependence of CGHS on private chemists for medicines",
+      "why": "Parliamentary committee flags major deficiencies in CGHS medicine procurement."
     },
     {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Prime Minister meets with the President of the European Parliament",
-      "why": "PM meeting with President of European Parliament during EU visit."
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
+      "why": "Bilateral investment protection agreement negotiations between India and EU."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "English Translation of Prime Minister’s Press Statement during the Joint Press Statement with the President of the European Council and the President of the European Commission",
-      "why": "Official press statement during India-EU summit in Brussels."
+      "title": "Ministry of Social Justice and Empowerment Organises Special Interaction Programme to Celebrate the Historic Achievement of Nearly 50 Crore People Moving Out of Poverty",
+      "why": "Government celebrates report on 50 crore people moving out of poverty."
     },
     {
       "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Shri Shivraj Singh Chouhan Emphasises Greater Centre-State Coordination to Strengthen NAKSHA Implementation",
+      "why": "Minister calls for Centre-State coordination to strengthen NAKSHA scheme implementation."
+    },
+    {
+      "score": 7.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "PM Modi’s Vision of ‘Train to Kashmir’ defines unification of hearts, says Dr. Jitendra Singh during the launching of the third Vande Bharat train between Jammu and Srinagar",
+      "why": "Third Vande Bharat train launched connecting Jammu and Srinagar."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Centre abolishes 32 Fast Track Courts trying rape and POCSO cases in Keralam",
+      "why": "Policy changes and pendency review in Fast Track Special Courts scheme."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "NASA recognises VIT-A.P. students for reporting critical security risks",
+      "why": "NASA recognizes Indian university students for reporting security vulnerabilities."
+    },
+    {
+      "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Ministry of Social Justice and Empowerment to Sign MoUs with Sant Nirankari Mission and Patanjali Yogpeeth to Promote Holistic Wellbeing of Senior Citizens",
-      "why": "MoUs signed for holistic wellbeing of senior citizens."
+      "title": "Regional Workshop under DISHA 2.0 Scheme held at National Law University, Jodhpur",
+      "why": "Regional workshop held under DISHA 2.0 scheme for legal empowerment."
     },
     {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
+      "score": 6.0,
+      "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "BMC achieves success in ‘Anvekshan‘ AI Pilot to fix sanitation staff attendance",
-      "why": "BMC tests 'Anvekshan' AI system for sanitation attendance."
+      "title": "WOFA 2026: experts role of technology and ethical AI in the conference",
+      "why": "Experts discuss role of technology and ethical AI at WOFA 2026."
     },
     {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
+      "score": 6.0,
+      "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "NMC launches online portal to streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions",
-      "why": "National Medical Commission launches online portal to verify foreign medical institutions."
+      "title": "Delhi High Court directs removal of encroachments from Zone ‘O’ along Yamuna river",
+      "why": "High Court order to protect Yamuna active floodplains."
     },
     {
-      "score": 7.0,
+      "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Amit Shah wants to make BBSSL India’s largest seed-producing body in three years",
-      "why": "Government policy push for cooperative seed production and non-GM seeds."
+      "title": "Two-day special session of Karnataka legislature to be held from December 21",
+      "why": "Special legislative session on state identity bills and delimitation."
+    },
+    {
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Not possible to complete GBA polls by February 15, Karnataka SEC tells Supreme Court",
+      "why": "State Election Commission submits election timeline to Supreme Court."
+    },
+    {
+      "score": 5.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Year- End Review 2026: Department of Land Resources",
+      "why": "Year-end review highlighting achievements of Department of Land Resources."
+    },
+    {
+      "score": 5.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Year End Review 2026: Ministry of Culture",
+      "why": "Year-end review outlining major initiatives of Ministry of Culture."
+    },
+    {
+      "score": 5.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Naveen Patnaik demands public of CWC report on Mahanadi water sharing",
+      "why": "Inter-state Mahanadi river water sharing dispute report request."
+    },
+    {
+      "score": 4.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "CHIEF OF THE AIR STAFF PRESIDES OVER COMMANDERS' CONFERENCE AT SOUTHERN AIR COMMAND",
+      "why": "Routine commanders conference at Southern Air Command presided by CAS."
+    },
+    {
+      "score": 4.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Union Minister of Jal Shakti Shri C. R. Paatil chairs Virtual Conference with States and UTs to review progress on Departmental Summit on Water",
+      "why": "Review conference on progress of Departmental Summit on Water."
+    },
+    {
+      "score": 4.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Union Minister of Textiles Shri Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
+      "why": "Inaugural meeting of Coordination Committee for Export Promotion Councils."
+    },
+    {
+      "score": 4.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah inaugurates the renovated headquarters of NAFED in New Delhi and performs Bhoomi Pujan and lays foundation stones of three cooperative projects in Delhi, Gujarat and Haryana",
+      "why": "Renovated NAFED headquarters inaugurated along with cooperative projects."
+    },
+    {
+      "score": 4.0,
+      "level": "INTERMEDIATE",
+      "source": "RBI Press Releases",
+      "title": "Governor’s Interaction with MSMEs and Banks",
+      "why": "RBI Governor interacts with MSME entrepreneurs and bankers in Shillong."
     }
   ],
   "rejected": [
     {
-      "title": "50 crore people rise above the poverty line, with extreme poverty declining to just 2.6%; the four departments under the Ministries of Agriculture & Farmers Welfare and Rural Development present historic figures at a workshop in Delhi",
+      "title": "India and European Union Free Trade Agreement Signed",
       "reason": "fact check",
       "problems": [
-        "Bullet 1 claims 'Over 50 crore people', but the source specifies '50 crore people'."
+        "Bullet points include extra facts and numbers (e.g., boosting trade in goods and services, reducing tariffs, and the '27-member' count) not supported by the source text."
       ]
     },
     {
-      "title": "Prime Minister Shri Narendra Modi and European Commission President, H.E. Ursula von der Leyen participated in the India-EU Business Roundtable in Brussels",
+      "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
       "reason": "fact check",
       "problems": [
-        "Bullet 3 claims the event focused on promoting trade, investment, and strategic bilateral commercial partnerships, which is not stated in the source text."
+        "Bullets 2 and 3 contain specific details about the framework's objectives and functions (e.g., preventing greenwashing, mobilizing green capital across key sectors) that are not supported by the provided source."
       ]
     },
     {
-      "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
+      "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
       "reason": "fact check",
       "problems": [
-        "Bullet 2 contains facts/reasons ('to ensure smooth conduct without election-related disruptions') that are not supported by the provided source text."
+        "The source refers only to 'Goyal'/'Mr. Goyal'; the full name 'Piyush Goyal' and title 'Commerce Minister' / 'Union Commerce Minister' are absent from the source text."
       ]
     }
   ]

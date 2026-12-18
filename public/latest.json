@@ -1,8 +1,203 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 148,
+  "total_cards": 150,
   "cards": [
+    {
+      "serial_no": 149,
+      "id": "n2n-2026-12-18-0149",
+      "published_date": "2026-12-18",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "DEFENCE"
+      ],
+      "subject": "Defence & Security",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 9.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351198"
+      },
+      "content": {
+        "en": {
+          "headline": "Indian Coast Guard Inducts Second Indigenous Pollution Control Vessel 'Samudra Prachet'",
+          "bullets": [
+            "Bharatiya Tatrakshak (Indian Coast Guard) has inducted its second indigenous Pollution Control Vessel, named ‘Samudra Prachet’.",
+            "The vessel is designed to enhance operational capabilities in responding to marine oil spills and environmental hazards.",
+            "Built indigenously, 'Samudra Prachet' strengthens maritime security infrastructure and commitment to preserving marine ecosystems."
+          ],
+          "static_gk": "The Indian Coast Guard (ICG) was formally established on August 18, 1978, under the Coast Guard Act, 1978. It functions under the Ministry of Defence and is headquartered in New Delhi."
+        },
+        "hi": {
+          "headline": "भारतीय तटरक्षक बल ने दूसरे स्वदेशी प्रदूषण नियंत्रण पोत 'समुद्र प्रचेत' को शामिल किया",
+          "bullets": [
+            "भारतीय तटरक्षक बल ने अपने दूसरे स्वदेशी प्रदूषण नियंत्रण पोत (PCV) 'समुद्र प्रचेत' को शामिल किया है।",
+            "यह पोत समुद्री तेल रिसाव और पर्यावरणीय खतरों से निपटने में परिचालन क्षमताओं को बढ़ाने के लिए डिज़ाइन किया गया है।",
+            "स्वदेशी रूप से निर्मित 'समुद्र प्रचेत' समुद्री सुरक्षा अवसंरचना और समुद्री पारिस्थितिकी तंत्र के संरक्षण को मजबूत करता है।"
+          ],
+          "static_gk": "भारतीय तटरक्षक बल (ICG) की स्थापना औपचारिक रूप से 18 अगस्त 1978 को तटरक्षक अधिनियम, 1978 के तहत की गई थी। यह रक्षा मंत्रालय के तहत कार्य करता है और इसका मुख्यालय नई दिल्ली में है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking & CUET",
+        "en": {
+          "question": "What is the name of the second indigenous Pollution Control Vessel (PCV) inducted by the Bharatiya Tatrakshak (Indian Coast Guard)?",
+          "options": [
+            "Samudra Prachet",
+            "Samudra Prahari",
+            "Samudra Paheredar",
+            "Samudra Rakshak"
+          ],
+          "correct_index": 0,
+          "explanation": "'Samudra Prachet' is the second indigenous Pollution Control Vessel inducted by the Indian Coast Guard to handle marine pollution and oil spills."
+        },
+        "hi": {
+          "question": "भारतीय तटरक्षक बल द्वारा शामिल किए गए दूसरे स्वदेशी प्रदूषण नियंत्रण पोत (PCV) का नाम क्या है?",
+          "options": [
+            "समुद्र प्रचेत",
+            "समुद्र प्रहरी",
+            "समुद्र पहरेदार",
+            "समुद्र रक्षक"
+          ],
+          "correct_index": 0,
+          "explanation": "'समुद्र प्रचेत' भारतीय तटरक्षक बल द्वारा समुद्री प्रदूषण और तेल रिसाव से निपटने के लिए शामिल किया गया दूसरा स्वदेशी प्रदूषण नियंत्रण पोत है।"
+        }
+      }
+    },
+    {
+      "serial_no": 150,
+      "id": "n2n-2026-12-18-0150",
+      "published_date": "2026-12-18",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "National Affairs",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Union Government to Conduct Safety Audit of All Coal Mines",
+          "bullets": [
+            "Union Minister for Coal G. Kishan Reddy announced a comprehensive safety audit for all coal mines across the country.",
+            "The decision aims to prevent the recurrence of recent mine incidents and enhance overall operational security.",
+            "The Ministry of Coal committed to working at full capacity to ensure maximum safety standards in mining operations."
+          ],
+          "static_gk": "In India, mine safety regulations are primarily governed under the Mines Act, 1952. The Directorate General of Mines Safety (DGMS), under the Ministry of Labour and Employment, acts as the regulatory authority for safety in mines."
+        },
+        "hi": {
+          "headline": "केंद्र सरकार सभी कोयला खदानों का सुरक्षा ऑडिट कराएगी: कोयला मंत्री",
+          "bullets": [
+            "केंद्रीय कोयला मंत्री जी. किशन रेड्डी ने देशभर की सभी कोयला खदानों का व्यापक सुरक्षा ऑडिट कराने की घोषणा की।",
+            "इस पहल का मुख्य उद्देश्य हालिया खदान हादसों की पुनरावृत्ति को रोकना और खनन सुरक्षा में सुधार करना है।",
+            "कोयला मंत्रालय ने खदानों में 100% सुरक्षा और मानक सुरक्षा व्यवस्था सुनिश्चित करने की प्रतिबद्धता जताई है।"
+          ],
+          "static_gk": "भारत में खदान सुरक्षा को मुख्य रूप से खान अधिनियम, 1952 (Mines Act, 1952) के तहत विनियमित किया जाता है। श्रम और रोजगार मंत्रालय के तहत खान सुरक्षा महानिदेशालय (DGMS) खदानों में सुरक्षा नियामक के रूप में कार्य करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking / CUET",
+        "en": {
+          "question": "Which regulatory body under the Ministry of Labour and Employment is responsible for enforcing safety standards in Indian mines?",
+          "options": [
+            "Directorate General of Mines Safety (DGMS)",
+            "Coal India Limited (CIL)",
+            "National Mineral Development Corporation (NMDC)",
+            "Mineral Exploration and Consultancy Limited (MECL)"
+          ],
+          "correct_index": 0,
+          "explanation": "The Directorate General of Mines Safety (DGMS) is the regulatory agency under the Ministry of Labour and Employment that enforces safety regulations in Indian mines under the Mines Act, 1952."
+        },
+        "hi": {
+          "question": "श्रम और रोजगार मंत्रालय के तहत कौन सा नियामक निकाय भारतीय खदानों में सुरक्षा मानकों को लागू करने के लिए जिम्मेदार है?",
+          "options": [
+            "खान सुरक्षा महानिदेशालय (DGMS)",
+            "कोल इंडिया लिमिटेड (CIL)",
+            "राष्ट्रीय खनिज विकास निगम (NMDC)",
+            "खनिज गवेषणा और परामर्श लिमिटेड (MECL)"
+          ],
+          "correct_index": 0,
+          "explanation": "खान सुरक्षा महानिदेशालय (DGMS) श्रम और रोजगार मंत्रालय के तहत नियामक एजेंसी है जो खान अधिनियम, 1952 के तहत भारतीय खदानों में सुरक्षा नियमों को लागू करती है।"
+        }
+      }
+    },
+    {
+      "serial_no": 151,
+      "id": "n2n-2026-12-18-0151",
+      "published_date": "2026-12-18",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/sci-tech/health/house-panel-slams-govt-for-continued-dependence-of-cghs-on-private-chemists-for-medicines/article71827846.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Parliamentary Panel Criticises CGHS Dependence on Private Chemists for Medicines",
+          "bullets": [
+            "A brief prepared for the Public Accounts Committee flagged CGHS's ongoing reliance on private chemists for drug supplies.",
+            "The report highlighted persistent shortages in bulk drug supply, substandard medicines, and prolonged delays in empaneled hospital payments.",
+            "It noted that the procurement policy updated after a decade failed to address these key operational deficiencies."
+          ],
+          "static_gk": "The Public Accounts Committee (PAC) was first set up in 1921 under the Government of India Act 1919. It examines the audit reports of the Comptroller and Auditor General (CAG) to ensure accountability in public expenditure."
+        },
+        "hi": {
+          "headline": "CGHS की निजी दवा विक्रेताओं पर निर्भरता पर संसदीय समिति ने सरकार की आलोचना की",
+          "bullets": [
+            "लोक लेखा समिति (PAC) के लिए तैयार एक संक्षिप्त रिपोर्ट में CGHS की निजी दवा विक्रेताओं पर निरंतर निर्भरता को उजागर किया गया है।",
+            "रिपोर्ट में थोक दवा आपूर्ति में कमी, गुणवत्ताहीन दवाओं और सूचीबद्ध अस्पतालों के भुगतान में देरी पर चिंता जताई गई है।",
+            "इसमें उल्लेख किया गया है कि एक दशक के बाद लागू की गई खरीद नीति भी इन प्रमुख परिचालन कमियों को दूर करने में विफल रही।"
+          ],
+          "static_gk": "भारत में लोक लेखा समिति (PAC) की स्थापना सबसे पहले 1921 में भारत सरकार अधिनियम 1919 के तहत की गई थी। यह सार्वजनिक व्यय में जवाबदेही सुनिश्चित करने के लिए भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) की लेखापरीक्षा रिपोर्टों की जांच करती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Public Accounts Committee (PAC) in India, consider the following statements:\n1. It was first established in 1921 under the provisions of the Government of India Act 1919.\n2. Its primary role is to examine the expenditure and audit reports submitted by the Comptroller and Auditor General of India (CAG).\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. The PAC was set up under Montagu-Chelmsford Reforms (Government of India Act 1919) in 1921 and examines CAG reports to ensure parliamentary financial control."
+        },
+        "hi": {
+          "question": "भारत में लोक लेखा समिति (PAC) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. यह पहली बार 1921 में भारत सरकार अधिनियम 1919 के प्रावधानों के तहत स्थापित की गई थी।\n2. इसकी प्राथमिक भूमिका भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) द्वारा प्रस्तुत व्यय और लेखापरीक्षा रिपोर्टों की जांच करना है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। लोक लेखा समिति की स्थापना 1921 में भारत सरकार अधिनियम 1919 के तहत हुई थी और यह संसदीय वित्तीय नियंत्रण सुनिश्चित करने के लिए CAG की रिपोर्टों का परीक्षण करती है।"
+        }
+      }
+    },
     {
       "serial_no": 144,
       "id": "n2n-2026-12-17-0144",
@@ -9407,68 +9602,6 @@
           ],
           "correct_index": 1,
           "explanation": "डीप ब्रेन स्टिमुलेशन (DBS) का उपयोग मुख्य रूप से पार्किंसंस और अन्य न्यूरोलॉजिकल मूवमेंट डिसऑर्डर के उपचार में होता है।"
-        }
-      }
-    },
-    {
-      "serial_no": 100,
-      "id": "2026-12-01-adb-veritas-finance-75m",
-      "published_date": "2026-12-01",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "BANKING",
-        "SSC"
-      ],
-      "subject": "Economy & Banking",
-      "importance": "low",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-1-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "ADB Signs $75 Million Loan with Veritas Finance for MSME Lending",
-          "bullets": [
-            "ADB signed a USD 75 million loan agreement with Veritas Finance Limited (VFL) to expand MSME credit in India.",
-            "At least 30% of the ADB financing will go to eligible women borrowers and women-owned enterprises.",
-            "This marks Veritas Finance's first External Commercial Borrowing (ECB) and first syndicated USD loan."
-          ],
-          "static_gk": "External Commercial Borrowings (ECBs) are commercial loans raised by eligible Indian entities from recognised non-resident lenders under FEMA."
-        },
-        "hi": {
-          "headline": "ADB ने MSME ऋण विस्तार के लिए वेरिटास फाइनेंस के साथ $75 मिलियन का ऋण समझौता किया",
-          "bullets": [
-            "ADB ने भारत में MSME ऋण बढ़ाने के लिए वेरिटास फाइनेंस लिमिटेड के साथ $75 मिलियन का ऋण समझौता किया।",
-            "इस वित्तपोषण का कम से कम 30% हिस्सा महिला उद्यमियों और महिला-स्वामित्व वाले उद्यमों को आवंटित होगा।",
-            "यह वेरिटास फाइनेंस की पहली बाह्य वाणिज्यिक उधारी (ECB) है।"
-          ],
-          "static_gk": "बाह्य वाणिज्यिक उधारी (ECB) FEMA के तहत भारतीय संस्थाओं द्वारा गैर-निवासी ऋणदाताओं से जुटाए गए वाणिज्यिक ऋण होते हैं।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "BANKING",
-        "en": {
-          "question": "What minimum share of ADB's USD 75 million loan to Veritas Finance is earmarked for women borrowers and women-owned enterprises?",
-          "options": [
-            "15%",
-            "20%",
-            "30%",
-            "50%"
-          ],
-          "correct_index": 2,
-          "explanation": "At least 30% of the USD 75 million ADB loan to Veritas Finance will be allocated to women borrowers and women-owned enterprises."
-        },
-        "hi": {
-          "question": "वेरिटास फाइनेंस को दिए गए ADB के $75 मिलियन ऋण का न्यूनतम कितना प्रतिशत महिला उधारकर्ताओं के लिए निर्धारित है?",
-          "options": [
-            "15%",
-            "20%",
-            "30%",
-            "50%"
-          ],
-          "correct_index": 2,
-          "explanation": "वेरिटास फाइनेंस को ADB के $75 मिलियन ऋण का कम से कम 30% महिला उधारकर्ताओं और महिला-स्वामित्व वाले उद्यमों के लिए आरक्षित है।"
         }
       }
     }
