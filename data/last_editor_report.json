@@ -1,206 +1,200 @@
 {
-  "run_at": "2026-12-18T07:59:02+05:30",
-  "candidates": 86,
-  "picked": 6,
-  "published": 3,
-  "gemini_calls": 30,
+  "run_at": "2026-12-19T07:44:44+05:30",
+  "candidates": 90,
+  "picked": 10,
+  "published": 8,
+  "gemini_calls": 43,
   "top_scored": [
     {
-      "score": 10.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "India and European Union Free Trade Agreement Signed",
-      "why": "Historic signing of Free Trade Agreement between India and European Union."
-    },
-    {
       "score": 9.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Bharatiya Tatrakshak Inducts Second Indigenous Pollution Control Vessel ‘Samudra Prachet’",
-      "why": "Indian Coast Guard inducts second indigenous pollution control vessel Samudra Prachet."
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "PM returns from 4-nation tour; says U.S., EU, Canada trade deals will ‘open up numerous opportunities’",
+      "why": "Major trade agreements negotiated with US, EU, and Canada."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "India to allow 15 EU bank branches over four years under FTA",
+      "why": "Reciprocal banking access provisions under proposed India-EU Free Trade Agreement."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
+      "why": "Proposed legislative bill to raise FDI limit in public sector banks."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
-      "why": "Finance Ministry releases framework of India's Climate Finance Taxonomy."
+      "title": "Union Minister Shri Ashwini Vaishnaw launches Pillar 1 (Design) under the Second Phase of the Semicon India Programme (Semicon 2.0)",
+      "why": "Launch of Design Pillar under Semicon India Programme 2.0."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Japan commits Official Development Assistance (ODA) of Rs. 6,624.22 crore to India for Delhi Mass Rapid Transport System Project (Phase 5A) (I)",
+      "why": "Japan commits ODA loan for Delhi Metro Phase 5A."
     },
     {
       "score": 8.0,
       "level": "BASIC",
       "source": "PIB India",
-      "title": "India's Youth Olympic Medallists felicitated by Dr. Mansukh Mandaviya After Historic Dakar Campaign",
-      "why": "Felicitation of Indian Youth Olympic medallists after Dakar campaign."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
-      "why": "Centre orders comprehensive safety audit of all coal mines nationwide."
+      "title": "Ministry of Ayush Declares 21st December as Siddha Day",
+      "why": "Ayush Ministry officially declares 21st December as Siddha Day."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "House panel slams govt. for continued dependence of CGHS on private chemists for medicines",
-      "why": "Parliamentary committee flags major deficiencies in CGHS medicine procurement."
+      "source": "RBI Press Releases",
+      "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+      "why": "RBI releases Minutes of Monetary Policy Committee meeting."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
-      "why": "Bilateral investment protection agreement negotiations between India and EU."
+      "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+      "why": "Commercial satellite reliance in defence highlights strategic space security challenges."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
       "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Ministry of Social Justice and Empowerment Organises Special Interaction Programme to Celebrate the Historic Achievement of Nearly 50 Crore People Moving Out of Poverty",
-      "why": "Government celebrates report on 50 crore people moving out of poverty."
+      "source": "The Hindu National",
+      "title": "Indian Air Force set to accept LCA Tejas Mk1A jets with concessions; HAL has 25 airframes ready",
+      "why": "Major defence procurement milestone regarding IAF's LCA Tejas Mk1A induction."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
       "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Shri Shivraj Singh Chouhan Emphasises Greater Centre-State Coordination to Strengthen NAKSHA Implementation",
-      "why": "Minister calls for Centre-State coordination to strengthen NAKSHA scheme implementation."
+      "source": "The Hindu National",
+      "title": "Iron Age human skeletons discovered in Malayadipatti",
+      "why": "Archaeological discovery of Iron Age human skeletons valuable for History syllabus."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Spotting of endangered Kashmir markhor close to fenced LoC puts spotlight on its divided habitat",
+      "why": "Spotting of endangered Kashmir Markhor highlights species conservation and habitat fragmentation."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "How significant is the India-Canada CEPA | Explained",
+      "why": "Progress and significance of India-Canada Comprehensive Economic Partnership Agreement."
     },
     {
       "score": 7.0,
-      "level": "BASIC",
+      "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "PM Modi’s Vision of ‘Train to Kashmir’ defines unification of hearts, says Dr. Jitendra Singh during the launching of the third Vande Bharat train between Jammu and Srinagar",
-      "why": "Third Vande Bharat train launched connecting Jammu and Srinagar."
+      "title": "IWAI and Jammu & Kashmir Government Review Progress of River Cruise Tourism and Srinagar Water Metro Project",
+      "why": "Review of Srinagar Water Metro and river cruise project."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "National Commission for Minorities Celebrates Minorities Rights Day 2026; Highlights Role of Minority Communities in Viksit Bharat 2047",
+      "why": "National Commission for Minorities celebrates Minorities Rights Day."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Centre abolishes 32 Fast Track Courts trying rape and POCSO cases in Keralam",
-      "why": "Policy changes and pendency review in Fast Track Special Courts scheme."
+      "title": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
+      "why": "US sanctions two Indian firms over Iran oil trade."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "NASA recognises VIT-A.P. students for reporting critical security risks",
-      "why": "NASA recognizes Indian university students for reporting security vulnerabilities."
+      "title": "Salar Jung Museum: A past of riches, a future of ideas",
+      "why": "Salar Jung Museum completes 75 years of opening."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "Infrastructure push for dredgers, but who gains the most?",
+      "why": "NITI Aayog proposal to grant infrastructure status to dredging sector."
     },
     {
       "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Regional Workshop under DISHA 2.0 Scheme held at National Law University, Jodhpur",
-      "why": "Regional workshop held under DISHA 2.0 scheme for legal empowerment."
+      "title": "A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP",
+      "why": "MSP procurement approval for pulses and oilseeds in UP, CG."
     },
     {
       "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "WOFA 2026: experts role of technology and ethical AI in the conference",
-      "why": "Experts discuss role of technology and ethical AI at WOFA 2026."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Delhi High Court directs removal of encroachments from Zone ‘O’ along Yamuna river",
-      "why": "High Court order to protect Yamuna active floodplains."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Two-day special session of Karnataka legislature to be held from December 21",
-      "why": "Special legislative session on state identity bills and delimitation."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Not possible to complete GBA polls by February 15, Karnataka SEC tells Supreme Court",
-      "why": "State Election Commission submits election timeline to Supreme Court."
-    },
-    {
-      "score": 5.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Year- End Review 2026: Department of Land Resources",
-      "why": "Year-end review highlighting achievements of Department of Land Resources."
-    },
-    {
-      "score": 5.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Year End Review 2026: Ministry of Culture",
-      "why": "Year-end review outlining major initiatives of Ministry of Culture."
-    },
-    {
-      "score": 5.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Naveen Patnaik demands public of CWC report on Mahanadi water sharing",
-      "why": "Inter-state Mahanadi river water sharing dispute report request."
-    },
-    {
-      "score": 4.0,
-      "level": "BASIC",
-      "source": "PIB India",
-      "title": "CHIEF OF THE AIR STAFF PRESIDES OVER COMMANDERS' CONFERENCE AT SOUTHERN AIR COMMAND",
-      "why": "Routine commanders conference at Southern Air Command presided by CAS."
-    },
-    {
-      "score": 4.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Union Minister of Jal Shakti Shri C. R. Paatil chairs Virtual Conference with States and UTs to review progress on Departmental Summit on Water",
-      "why": "Review conference on progress of Departmental Summit on Water."
-    },
-    {
-      "score": 4.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Union Minister of Textiles Shri Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
-      "why": "Inaugural meeting of Coordination Committee for Export Promotion Councils."
-    },
-    {
-      "score": 4.0,
-      "level": "BASIC",
-      "source": "PIB India",
-      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah inaugurates the renovated headquarters of NAFED in New Delhi and performs Bhoomi Pujan and lays foundation stones of three cooperative projects in Delhi, Gujarat and Haryana",
-      "why": "Renovated NAFED headquarters inaugurated along with cooperative projects."
-    },
-    {
-      "score": 4.0,
       "level": "INTERMEDIATE",
       "source": "RBI Press Releases",
-      "title": "Governor’s Interaction with MSMEs and Banks",
-      "why": "RBI Governor interacts with MSME entrepreneurs and bankers in Shillong."
+      "title": "626 th Meeting of Central Board of the Reserve Bank of India",
+      "why": "RBI Central Board holds 626th meeting in Shillong."
+    },
+    {
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Clinical Establishments Bill passed in Maharashtra Assembly",
+      "why": "State-level legislative bill regulating healthcare and medical establishments across systems."
+    },
+    {
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "CAG flags systemic lapses, unfruitful spending across Assam government departments",
+      "why": "CAG audit report flagging systemic governance and financial lapses in state."
+    },
+    {
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Draft policy for rare diseases to be submitted to A.P. govt. in a week",
+      "why": "Draft state policy and Centre of Excellence planned for rare diseases."
+    },
+    {
+      "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "IndiaAI Mission and IIT Delhi Host Special Address by Dr. Vishal Sikka on “Building Trusted and Purposeful AI for a Billion Entrepreneurs”",
+      "why": "IndiaAI Mission and IIT Delhi session on purposeful AI."
+    },
+    {
+      "score": 5.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "NCC establishes Independent Directorate in Jharkhand",
+      "why": "NCC sets up an independent Directorate in Jharkhand."
+    },
+    {
+      "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Ministry of Minority Affairs holds orientation for Central Prabhari Officers to strengthen ground-level monitoring of PMJVK",
+      "why": "Prabhari Officers orientation for PMJVK scheme ground monitoring."
     }
   ],
   "rejected": [
     {
-      "title": "India and European Union Free Trade Agreement Signed",
+      "title": "Ministry of Ayush Declares 21st December as Siddha Day",
       "reason": "fact check",
       "problems": [
-        "Bullet points include extra facts and numbers (e.g., boosting trade in goods and services, reducing tariffs, and the '27-member' count) not supported by the source text."
+        "Bullets contain facts and names (such as 'India' and details about the Siddha medical system) that are not supported by the source."
       ]
     },
     {
-      "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
+      "title": "How significant is the India-Canada CEPA | Explained",
       "reason": "fact check",
       "problems": [
-        "Bullets 2 and 3 contain specific details about the framework's objectives and functions (e.g., preventing greenwashing, mobilizing green capital across key sectors) that are not supported by the provided source."
-      ]
-    },
-    {
-      "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
-      "reason": "fact check",
-      "problems": [
-        "The source refers only to 'Goyal'/'Mr. Goyal'; the full name 'Piyush Goyal' and title 'Commerce Minister' / 'Union Commerce Minister' are absent from the source text."
+        "Bullet 3 claims that the agreement focuses on tariff reduction, regulatory cooperation, and boosting services trade, which is not mentioned in the provided source.",
+        "The static GK incorrectly states that services and intellectual property are governed under GATT Article XXIV; GATT Article XXIV specifically governs trade in goods, whereas trade in services is governed under GATS Article V."
       ]
     }
   ]

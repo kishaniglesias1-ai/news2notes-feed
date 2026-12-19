@@ -1,8 +1,534 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 151,
+  "total_cards": 159,
   "cards": [
+    {
+      "serial_no": 152,
+      "id": "n2n-2026-12-19-0152",
+      "published_date": "2026-12-19",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/pm-returns-from-4-nation-tour-says-us-eu-canada-trade-deals-will-open-up-numerous-opportunities/article71831918.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "PM Concludes Four-Nation Tour Highlighting Trade Deals With US, EU, Canada",
+          "bullets": [
+            "Prime Minister concluded a four-nation tour, emphasizing that recent trade deals with the U.S., EU, and Canada will unlock significant opportunities.",
+            "The three trade agreements were signed between December 12 and December 16, representing distinct stages of formalisation across these partner entities.",
+            "These strategic agreements aim to enhance bilateral economic engagement, boost trade integration, and expand market access across key global economies."
+          ],
+          "static_gk": "Under Article 253 of the Indian Constitution, Parliament has the power to make laws for implementing international treaties and agreements. Foreign trade and commerce fall under Entry 41 of the Union List in the Seventh Schedule."
+        },
+        "hi": {
+          "headline": "प्रधानमंत्री की चार देशों की यात्रा संपन्न; अमेरिका, यूरोपीय संघ और कनाडा समझौतों पर जोर",
+          "bullets": [
+            "प्रधानमंत्री ने चार देशों की अपनी यात्रा पूरी की और कहा कि अमेरिका, यूरोपीय संघ और कनाडा के साथ हुए व्यापार समझौते नए अवसर खोलेंगे।",
+            "12 दिसंबर से 16 दिसंबर के बीच हस्ताक्षरित ये तीन व्यापारिक समझौते औपचारिक रूप देने के विभिन्न चरणों में हैं।",
+            "इन महत्वपूर्ण समझौतों का उद्देश्य प्रमुख वैश्विक अर्थव्यवस्थाओं के साथ द्विपक्षीय आर्थिक संबंधों को मजबूत करना तथा व्यापार पहुंच का विस्तार करना है।"
+          ],
+          "static_gk": "भारतीय संविधान का अनुच्छेद 253 संसद को अंतरराष्ट्रीय संधियों और समझौतों को लागू करने के लिए कानून बनाने का अधिकार देता है। विदेशी व्यापार और वाणिज्य सातवीं अनुसूची की संघ सूची के अंतर्गत आता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to international trade agreements and constitutional provisions in India, consider the following statements:\n1. Parliament has the exclusive power to legislate for implementing any international treaty or agreement under Article 253.\n2. Foreign trade and commerce fall under the Concurrent List of the Seventh Schedule.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Article 253 empowers Parliament to enact laws for implementing international agreements. Foreign trade and commerce fall under Entry 41 of the Union List (List I), not the Concurrent List."
+        },
+        "hi": {
+          "question": "अंतरराष्ट्रीय व्यापार समझौतों और संवैधानिक प्रावधानों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. अनुच्छेद 253 के तहत संसद के पास किसी अंतरराष्ट्रीय संधि या समझौते को लागू करने के लिए कानून बनाने की विशेष शक्ति है।\n2. विदेशी व्यापार और वाणिज्य का विषय सातवीं अनुसूची की समवर्ती सूची में शामिल है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "अनुच्छेद 253 संसद को अंतरराष्ट्रीय समझौतों को लागू करने के लिए कानून बनाने की शक्ति प्रदान करता है। विदेशी व्यापार और वाणिज्य सातवीं अनुसूची की संघ सूची (सूची I) का विषय है, न कि समवर्ती सूची का।"
+        }
+      }
+    },
+    {
+      "serial_no": 153,
+      "id": "n2n-2026-12-19-0153",
+      "published_date": "2026-12-19",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING",
+        "STATE_PCS",
+        "CUET"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India to Allow 15 EU Bank Branches in Four Years Under FTA",
+          "bullets": [
+            "India has agreed to permit 15 European Union bank branches to operate in the country over a four-year period under a Free Trade Agreement.",
+            "In exchange, Indian digital payment companies will gain access to enter the European financial market.",
+            "This reciprocal arrangement aims to leverage India’s expertise and global strength in the Unified Payments Interface ecosystem."
+          ],
+          "static_gk": "Foreign banks operating in India are regulated by the Reserve Bank of India under the Banking Regulation Act, 1949. Financial services trade in FTAs is aligned with the WTO's General Agreement on Trade in Services framework."
+        },
+        "hi": {
+          "headline": "भारत-एफटीए: चार वर्षों में 15 यूरोपीय बैंक शाखाओं को अनुमति",
+          "bullets": [
+            "मुक्त व्यापार समझौते (FTA) के तहत भारत चार वर्षों में यूरोपीय संघ के बैंकों की 15 शाखाओं को अनुमति देगा।",
+            "इसके बदले भारतीय डिजिटल भुगतान कंपनियों को यूरोपीय वित्तीय बाजार में प्रवेश की सुविधा मिलेगी।",
+            "यह पारस्परिक समझौता यूनिफाइड पेमेंट्स इंटरफेस (UPI) में भारत की वैश्विक ताकत का लाभ उठाने पर केंद्रित है।"
+          ],
+          "static_gk": "भारत में विदेशी बैंक शाखाओं का विनियमन भारतीय रिज़र्व बैंक द्वारा बैंककारी विनियमन अधिनियम, 1949 के तहत किया जाता है। एफटीए में वित्तीय सेवाओं का व्यापार डब्ल्यूटीओ के जीएटीएस ढांचे के अनुरूप होता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to foreign banking operations and services trade in India, consider the following statements:\n1. Foreign bank branches operating in India are regulated by the Reserve Bank of India under the Banking Regulation Act, 1949.\n2. Cross-border trade in financial services under bilateral agreements generally aligns with the General Agreement on Trade in Services (GATS) framework.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Foreign banks in India operate under the supervisory framework of the Reserve Bank of India pursuant to the Banking Regulation Act, 1949. International trade in financial services within FTAs adheres to GATS rules under the World Trade Organization."
+        },
+        "hi": {
+          "question": "भारत में विदेशी बैंकिंग संचालन और सेवाओं के व्यापार के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. भारत में कार्यरत विदेशी बैंक शाखाओं का विनियमन भारतीय रिज़र्व बैंक द्वारा बैंककारी विनियमन अधिनियम, 1949 के तहत किया जाता है।\n2. द्विपक्षीय समझौतों के तहत वित्तीय सेवाओं में सीमा पार व्यापार आम तौर पर 'जीएटीएस' (GATS) ढांचे के अनुकूल होता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "भारत में विदेशी बैंक बैंककारी विनियमन अधिनियम, 1949 के तहत भारतीय रिज़र्व बैंक की देखरेख में काम करते हैं। इसके अलावा, एफटीए में वित्तीय सेवाओं का व्यापार विश्व व्यापार संगठन के GATS नियमों के अनुरूप होता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 154,
+      "id": "n2n-2026-12-19-0154",
+      "published_date": "2026-12-19",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Government to Table Bill Raising Foreign Direct Investment in Public Banks",
+          "bullets": [
+            "The Union Government plans to introduce a bill raising the Foreign Direct Investment (FDI) limit in Public Sector Banks.",
+            "The bill will be introduced alongside six other legislative bills during the upcoming Winter Session of Parliament.",
+            "Opposition parties have criticized the proposal, describing the move as a prelude to the privatization of state-run banks."
+          ],
+          "static_gk": "Currently, FDI in Public Sector Banks is capped at 20% under the government approval route. In contrast, private sector banks allow FDI up to 74% under existing framework."
+        },
+        "hi": {
+          "headline": "सरकार सार्वजनिक क्षेत्र के बैंकों में FDI सीमा बढ़ाने हेतु विधेयक लाएगी",
+          "bullets": [
+            "केंद्र सरकार सार्वजनिक क्षेत्र के बैंकों (PSBs) में प्रत्यक्ष विदेशी निवेश (FDI) की सीमा बढ़ाने के लिए एक विधेयक पेश करेगी।",
+            "यह विधेयक संसद के आगामी शीतकालीन सत्र के दौरान पेश किए जाने वाले छह अन्य विधेयकों में शामिल है।",
+            "विपक्षी दलों ने इस कदम को सरकारी बैंकों के निजीकरण की प्रस्तावना बताते हुए इसका विरोध करने की घोषणा की है।"
+          ],
+          "static_gk": "वर्तमान में, सार्वजनिक क्षेत्र के बैंकों में सरकारी मंजूरी मार्ग के तहत अधिकतम 20% FDI की अनुमति है। इसके विपरीत, निजी क्षेत्र के बैंकों में मौजूदा ढांचे के तहत 74% तक FDI की अनुमति है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to Foreign Direct Investment (FDI) in the Indian banking sector, consider the following statements:\n1. FDI in Public Sector Banks (PSBs) is currently capped at 20% through the government approval route.\n2. In Private Sector Banks, FDI is permitted up to 74%, with up to 49% allowed under the automatic route.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. Currently, FDI in Public Sector Banks is capped at 20% via the government route, while private sector banks allow FDI up to 74% (up to 49% via automatic route and beyond 49% up to 74% via approval route)."
+        },
+        "hi": {
+          "question": "भारतीय बैंकिंग क्षेत्र में प्रत्यक्ष विदेशी निवेश (FDI) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. सार्वजनिक क्षेत्र के बैंकों (PSBs) में वर्तमान में सरकारी मंजूरी मार्ग के माध्यम से FDI की अधिकतम सीमा 20% तय है।\n2. निजी क्षेत्र के बैंकों में 74% तक FDI की अनुमति है, जिसमें 49% तक स्वचालित मार्ग शामिल है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। वर्तमान में, सार्वजनिक क्षेत्र के बैंकों में सरकारी मार्ग से 20% FDI की सीमा है, जबकि निजी बैंकों में 49% स्वचालित मार्ग से और 74% तक सरकारी मंजूरी से FDI की अनुमति है।"
+        }
+      }
+    },
+    {
+      "serial_no": 155,
+      "id": "n2n-2026-12-19-0155",
+      "published_date": "2026-12-19",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "Science & Tech",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351746"
+      },
+      "content": {
+        "en": {
+          "headline": "Union Minister Launches Pillar 1 (Design) Under Semicon India Programme 2.0",
+          "bullets": [
+            "Union Minister Ashwini Vaishnaw launched Pillar 1, focusing on Design, under the second phase of the Semicon India Programme (Semicon 2.0).",
+            "The Semicon India Programme aims to establish a sustainable semiconductor and display ecosystem in the country.",
+            "Pillar 1 specifically targets enhancing domestic chip design capabilities, innovation, and intellectual property creation."
+          ],
+          "static_gk": "The India Semiconductor Mission (ISM) was launched in 2021 under the Ministry of Electronics and Information Technology (MeitY) to build a robust semiconductor manufacturing and design ecosystem."
+        },
+        "hi": {
+          "headline": "केंद्रीय मंत्री ने सेमीकॉन इंडिया कार्यक्रम 2.0 के तहत पिलर 1 (डिजाइन) लॉन्च किया",
+          "bullets": [
+            "केंद्रीय मंत्री अश्विनी वैष्णव ने सेमीकॉन इंडिया कार्यक्रम के दूसरे चरण (सेमीकॉन 2.0) के तहत पिलर 1 (डिजाइन) का शुभारंभ किया।",
+            "सेमीकॉन इंडिया कार्यक्रम का मुख्य उद्देश्य देश में एक टिकाऊ सेमीकंडक्टर और डिस्प्ले विनिर्माण पारिस्थितिकी तंत्र स्थापित करना है।",
+            "पिलर 1 विशेष रूप से घरेलू चिप डिजाइन क्षमताओं, नवाचार और बौद्धिक संपदा (IP) निर्माण को मजबूत करने पर केंद्रित है।"
+          ],
+          "static_gk": "इंडिया सेमीकंडक्टर मिशन (ISM) की स्थापना वर्ष 2021 में इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत भारत में सेमीकंडक्टर पारिस्थितिकी तंत्र के विकास को बढ़ावा देने के लिए की गई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Semicon India Programme, consider the following statements:\n1. The India Semiconductor Mission (ISM) functions under the Ministry of Electronics and Information Technology (MeitY).\n2. Pillar 1 under Phase 2 (Semicon 2.0) primarily focuses on semiconductor design.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. ISM was created in 2021 under MeitY to build a resilient semiconductor ecosystem, and Pillar 1 of Semicon 2.0 is specifically dedicated to bolstering domestic chip design capabilities."
+        },
+        "hi": {
+          "question": "सेमीकॉन इंडिया कार्यक्रम के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इंडिया सेमीकंडक्टर मिशन (ISM) इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत कार्य करता है।\n2. दूसरे चरण (सेमीकॉन 2.0) के तहत पिलर 1 मुख्य रूप से सेमीकंडक्टर डिजाइन पर केंद्रित है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। ISM की स्थापना 2021 में MeitY के तहत की गई थी और सेमीकॉन 2.0 का पिलर 1 विशेष रूप से घरेलू सेमीकंडक्टर डिजाइन क्षमता को बढ़ावा देने पर केंद्रित है।"
+        }
+      }
+    },
+    {
+      "serial_no": 156,
+      "id": "n2n-2026-12-19-0156",
+      "published_date": "2026-12-19",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351689"
+      },
+      "content": {
+        "en": {
+          "headline": "Japan Commits ₹6,624 Crore ODA Loan for Delhi Metro Phase 5A",
+          "bullets": [
+            "Japan has committed an Official Development Assistance loan of Rs 6,624.22 crore to India.",
+            "The fund is allocated for the Delhi Mass Rapid Transport System Project Phase 5A (I).",
+            "This financial assistance will strengthen urban mobility infrastructure and improve regional connectivity in the capital region."
+          ],
+          "static_gk": "Japan International Cooperation Agency (JICA) administers Japan's ODA loans globally. Delhi Metro Rail Corporation (DMRC) was incorporated in May 1995 as a joint venture between the Government of India and the Government of Delhi."
+        },
+        "hi": {
+          "headline": "जापान ने दिल्ली मेट्रो फेज 5A के लिए ₹6,624.22 करोड़ ODA ऋण दिया",
+          "bullets": [
+            "जापान ने भारत को ₹6,624.22 करोड़ की आधिकारिक विकास सहायता (ODA) प्रदान करने की प्रतिबद्धता जताई है।",
+            "यह वित्तीय राशि दिल्ली मास रैपिड ट्रांसपोर्ट सिस्टम प्रोजेक्ट (फेज 5A) (I) के लिए आवंटित की गई है।",
+            "इस सहायता का उद्देश्य राष्ट्रीय राजधानी क्षेत्र में शहरी परिवहन बुनियादी ढांचे को मजबूत करना है।"
+          ],
+          "static_gk": "जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) जापान सरकार की ओर से आधिकारिक विकास सहायता (ODA) लागू करती है। दिल्ली मेट्रो रेल कॉर्पोरेशन (DMRC) की स्थापना मई 1995 में की गई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking/CUET",
+        "en": {
+          "question": "Japan committed an Official Development Assistance (ODA) loan of Rs 6,624.22 crore to India for which project?",
+          "options": [
+            "Delhi Mass Rapid Transport System Project (Phase 5A)",
+            "Mumbai-Ahmedabad High-Speed Rail Project",
+            "Western Dedicated Freight Corridor Project",
+            "Bengaluru Suburban Rail Project"
+          ],
+          "correct_index": 0,
+          "explanation": "Japan signed an agreement to provide Rs 6,624.22 crore under Official Development Assistance (ODA) specifically for Phase 5A (I) of the Delhi Mass Rapid Transport System Project."
+        },
+        "hi": {
+          "question": "जापान ने किस परियोजना के लिए भारत को ₹6,624.22 करोड़ की आधिकारिक विकास सहायता (ODA) देने की प्रतिबद्धता व्यक्त की है?",
+          "options": [
+            "दिल्ली मास रैपिड ट्रांसपोर्ट सिस्टम प्रोजेक्ट (फेज 5A)",
+            "मुंबई-अहमदाबाद हाई-स्पीड रेल प्रोजेक्ट",
+            "पश्चिमी समर्पित माल ढुलाई गलियारा परियोजना",
+            "बेंगलुरु उपनगरीय रेल परियोजना"
+          ],
+          "correct_index": 0,
+          "explanation": "जापान ने दिल्ली मास रैपिड ट्रांसपोर्ट सिस्टम प्रोजेक्ट के फेज 5A (I) के लिए ₹6,624.22 करोड़ की ओडीए (ODA) सहायता की प्रतिबद्धता जताई है।"
+        }
+      }
+    },
+    {
+      "serial_no": 157,
+      "id": "n2n-2026-12-19-0157",
+      "published_date": "2026-12-19",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Releases Minutes of 64th Monetary Policy Committee Meeting",
+          "bullets": [
+            "The Reserve Bank of India published minutes of the 64th Monetary Policy Committee meeting held during December 2-4, 2026.",
+            "Chaired by RBI Governor Sanjay Malhotra, the meeting included internal officials and external members Dr. Nagesh Kumar, Saugata Bhattacharya, and Ram Singh.",
+            "The publication of meeting minutes was executed under Section 45ZL of the Reserve Bank of India Act, 1934."
+          ],
+          "static_gk": "The Monetary Policy Committee (MPC) was statutorily instituted under Section 45ZB of the RBI Act, 1934 (amended in 2016) to maintain price stability while keeping in mind the objective of growth. It consists of six members: three from the RBI and three appointed by the Central Government."
+        },
+        "hi": {
+          "headline": "आरबीआई ने 64वीं मौद्रिक नीति समिति बैठक के मिनट्स किए जारी",
+          "bullets": [
+            "भारतीय रिजर्व बैंक ने 2 से 4 दिसंबर, 2026 के दौरान आयोजित 64वीं मौद्रिक नीति समिति (MPC) की बैठक का विवरण (मिनट्स) प्रकाशित किया।",
+            "आरबीआई गवर्नर संजय मल्होत्रा की अध्यक्षता में आयोजित इस बैठक में आंतरिक अधिकारियों और बाह्य विशेषज्ञों जैसे डॉ. नागेश कुमार और प्रो. राम सिंह ने भाग लिया।",
+            "बैठक की कार्यवाही का यह प्रकाशन भारतीय रिजर्व बैंक अधिनियम, 1934 की धारा 45ZL के वैधानिक प्रावधानों के तहत किया गया है।"
+          ],
+          "static_gk": "मौद्रिक नीति समिति (MPC) का वैधानिक गठन वित्त अधिनियम 2016 के माध्यम से आरबीआई अधिनियम, 1934 की धारा 45ZB के तहत किया गया था। इसमें 6 सदस्य होते हैं (3 आरबीआई से और 3 केंद्र सरकार द्वारा नामित), जिनका मुख्य उद्देश्य मूल्य स्थिरता बनाए रखना है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Under which section of the Reserve Bank of India Act, 1934, is the RBI required to publish the minutes of the proceedings of every Monetary Policy Committee (MPC) meeting?",
+          "options": [
+            "Section 45ZL",
+            "Section 45ZB",
+            "Section 45ZA",
+            "Section 45ZM"
+          ],
+          "correct_index": 0,
+          "explanation": "Under Section 45ZL of the Reserve Bank of India Act, 1934, the RBI is mandated to publish the minutes of the proceedings of every MPC meeting. Section 45ZB governs the constitution of the MPC itself."
+        },
+        "hi": {
+          "question": "भारतीय रिजर्व बैंक अधिनियम, 1934 की किस धारा के तहत आरबीआई को मौद्रिक नीति समिति (MPC) की प्रत्येक बैठक का विवरण (मिनट्स) प्रकाशित करना अनिवार्य है?",
+          "options": [
+            "धारा 45ZL",
+            "धारा 45ZB",
+            "धारा 45ZA",
+            "धारा 45ZM"
+          ],
+          "correct_index": 0,
+          "explanation": "भारतीय रिजर्व बैंक अधिनियम, 1934 की धारा 45ZL के तहत आरबीआई के लिए प्रत्येक MPC बैठक का विवरण प्रकाशित करना अनिवार्य है, जबकि धारा 45ZB समिति के गठन का प्रावधान करती है।"
+        }
+      }
+    },
+    {
+      "serial_no": 158,
+      "id": "n2n-2026-12-19-0158",
+      "published_date": "2026-12-19",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "DEFENCE"
+      ],
+      "subject": "Defence & Security",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Commercial Satellite Dependence Highlights Need for India's Sovereign Orbital Capabilities",
+          "bullets": [
+            "Commercial satellite mega-constellations offer improved resilience against direct physical attacks compared to traditional single orbital systems.",
+            "Reliance on privately controlled foreign space infrastructure introduces acute vulnerabilities and sovereign control risks during geopolitical conflicts.",
+            "Lessons from recent conflicts, including Ukraine, underscore India's imperative to bolster domestic sovereign space capabilities and strategic autonomy."
+          ],
+          "static_gk": "India established the Defence Space Agency (DSA) in 2019 to integrate tri-service space defence assets, complemented by IN-SPACe created under the Department of Space to regulate commercial space activities."
+        },
+        "hi": {
+          "headline": "वाणिज्यिक उपग्रहों पर निर्भरता ने भारत की संप्रभु अंतरिक्ष क्षमताओं की आवश्यकता रेखांकित की",
+          "bullets": [
+            "वाणिज्यिक उपग्रह नेटवर्क पारंपरिक प्रणालियों की तुलना में प्रत्यक्ष भौतिक हमलों के विरुद्ध अधिक परिचालन लचीलापन प्रदान करते हैं।",
+            "निजी स्वामित्व वाले बुनियादी ढांचे पर निर्भरता से गंभीर रणनीतिक कमजोरियां और भू-राजनीतिक संघर्षों में संप्रभु नियंत्रण के जोखिम उत्पन्न होते हैं।",
+            "यूक्रेन संघर्ष के अनुभवों ने भारत के लिए अपनी संप्रभु अंतरिक्ष क्षमताओं और रणनीतिक स्वायत्तता को सुदृढ़ करने की अनिवार्यता सिद्ध की है।"
+          ],
+          "static_gk": "भारत ने तीनों सेनाओं की अंतरिक्ष परिसंपत्तियों के एकीकरण हेतु 2019 में रक्षा अंतरिक्ष एजेंसी (DSA) की स्थापना की थी। वहीं, अंतरिक्ष विभाग के अधीन 'इन-स्पेस' (IN-SPACe) गैर-सरकारी निजी अंतरिक्ष गतिविधियों को विनियमित करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to India's space and defence architecture, consider the following statements:\n1. The Defence Space Agency (DSA) is a tri-service agency tasked with managing space-warfare and orbital assets for the armed forces.\n2. The Indian Space Policy 2023 completely prohibits the non-government private sector from operating commercial communication and remote sensing satellite constellations.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Statement 1 is correct; DSA was established in 2019 to integrate the armed forces' space capabilities. Statement 2 is incorrect; the Indian Space Policy 2023 explicitly encourages non-government entities to build, own, and operate satellite constellations."
+        },
+        "hi": {
+          "question": "भारत के अंतरिक्ष और रक्षा ढांचे के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. रक्षा अंतरिक्ष एजेंसी (DSA) तीनों सेनाओं की एक एकीकृत एजेंसी है, जिसे सशस्त्र बलों के अंतरिक्ष-युद्ध और उपग्रह परिसंपत्तियों के प्रबंधन का कार्य सौंपा गया है।\n2. भारतीय अंतरिक्ष नीति 2023 गैर-सरकारी निजी क्षेत्र को वाणिज्यिक संचार और रिमोट सेंसिंग उपग्रह समूहों के संचालन से पूरी तरह प्रतिबंधित करती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "कथन 1 सही है क्योंकि 2019 में स्थापित DSA सशस्त्र बलों की अंतरिक्ष परिसंपत्तियों का संचालन करती है। कथन 2 गलत है क्योंकि भारतीय अंतरिक्ष नीति 2023 निजी संस्थाओं को उपग्रह समूह बनाने और संचालित करने की पूर्ण अनुमति एवं प्रोत्साहन देती है।"
+        }
+      }
+    },
+    {
+      "serial_no": 159,
+      "id": "n2n-2026-12-19-0159",
+      "published_date": "2026-12-19",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "DEFENCE",
+        "SSC"
+      ],
+      "subject": "Defence & Security",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/indian-air-force-set-to-accept-lca-tejas-mk1a-jets-with-concessions-hal-has-25-airframes-ready/article71832590.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "IAF to Accept LCA Tejas Mk-1A Jets with Concessions from HAL",
+          "bullets": [
+            "The Indian Air Force is set to accept LCA Tejas Mk-1A fighter aircraft with concessions to prevent induction delays.",
+            "Hindustan Aeronautics Limited has already manufactured 25 airframes that are currently ready for supply.",
+            "Accepting with concessions allows the manufacturer and certification authorities to address pending technical and certification parameters."
+          ],
+          "static_gk": "The Light Combat Aircraft (LCA) programme was initiated in 1984 under the Aeronautical Development Agency (ADA) with HAL as the manufacturing partner. Tejas is an indigenous single-engine, delta-wing multi-role fighter aircraft."
+        },
+        "hi": {
+          "headline": "भारतीय वायुसेना रियायतों के साथ एलसीए तेजस एमके1ए विमान स्वीकार करेगी",
+          "bullets": [
+            "भारतीय वायुसेना ने विमानों को शामिल करने में होने वाले विलंब को टालने के लिए रियायतों के साथ एलसीए तेजस एमके-1ए को स्वीकार करने का निर्णय लिया है।",
+            "हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL) के पास डिलीवरी के लिए 25 एयरफ्रेम तैयार हैं।",
+            "यह व्यवस्था निर्माता और प्रमाणन प्राधिकरणों को शेष तकनीकी और प्रमाणन आवश्यकताओं को समानांतर रूप से हल करने की अनुमति देगी।"
+          ],
+          "static_gk": "एलसीए (LCA) कार्यक्रम 1984 में वैमानिकी विकास एजेंसी (ADA) के तहत शुरू किया गया था, जिसमें HAL इसका विनिर्माण भागीदार है। तेजस एक स्वदेशी एकल-इंजन, डेल्टा-विंग बहुउद्देश्यीय लड़ाकू विमान है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Light Combat Aircraft (LCA) Tejas programme in India, consider the following statements:\n1. It was designed by the Aeronautical Development Agency (ADA) under the Ministry of Defence.\n2. LCA Tejas is a twin-engine, tailless compound delta-wing fighter aircraft.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Statement 1 is correct as ADA is the nodal agency for designing LCA Tejas. Statement 2 is incorrect because LCA Tejas is a single-engine, compound delta-wing supersonic fighter aircraft, not twin-engine."
+        },
+        "hi": {
+          "question": "भारत में लाइट कॉम्बैट एयरक्राफ्ट (LCA) तेजस कार्यक्रम के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे रक्षा मंत्रालय के अधीन वैमानिकी विकास एजेंसी (ADA) द्वारा डिजाइन किया गया था।\n2. एलसीए तेजस एक दोहरे इंजन वाला, टेललेस कंपाउंड डेल्टा-विंग लड़ाकू विमान है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "कथन 1 सही है क्योंकि ADA तेजस के डिजाइन की नोडल एजेंसी है। कथन 2 गलत है क्योंकि एलसीए तेजस एकल इंजन (single-engine) वाला सुपरसोनिक लड़ाकू विमान है, न कि दोहरे इंजन वाला।"
+        }
+      }
+    },
     {
       "serial_no": 149,
       "id": "n2n-2026-12-18-0149",
