@@ -1,8 +1,337 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 159,
+  "total_cards": 164,
   "cards": [
+    {
+      "serial_no": 160,
+      "id": "n2n-2026-12-20-0160",
+      "published_date": "2026-12-20",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "DEFENCE",
+        "SSC",
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Defence & Security",
+      "importance": "HIGH",
+      "level": "BASIC",
+      "ai_score": 9.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351841"
+      },
+      "content": {
+        "en": {
+          "headline": "Indian Navy Commissions INS Amini and DSC A22 Vessels",
+          "bullets": [
+            "The Indian Navy has formally commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft (ASW SWC).",
+            "Alongside INS Amini, the Navy commissioned DSC A22, a specialised Diving Support Craft for underwater operations.",
+            "These newly inducted vessels aim to significantly boost coastal security, ASW capabilities, and diving support operations."
+          ],
+          "static_gk": "Indian Navy Day is celebrated annually on December 4 to commemorate Operation Trident during the 1971 Indo-Pak War. The Chief of the Naval Staff heads the Indian Navy."
+        },
+        "hi": {
+          "headline": "भारतीय नौसेना ने INS अमिनी और DSC A22 पोतों को शामिल किया",
+          "bullets": [
+            "भारतीय नौसेना ने तटीय सुरक्षा बढ़ाने के लिए पनडुब्बी रोधी जलपोत INS अमिनी (ASW SWC) को नौसेना में शामिल किया है।",
+            "INS अमिनी के साथ ही, गोताखोरी सहायता अभियानों के लिए DSC A22 (डाइविंग सपोर्ट क्राफ्ट) को भी नौसेना में शामिल किया गया।",
+            "ये नए पोत भारतीय नौसेना की उथले पानी में निगरानी, तटीय रक्षा और गोताखोरी सहायता क्षमताओं को मजबूत करेंगे।"
+          ],
+          "static_gk": "भारत में प्रतिवर्ष 4 दिसंबर को नौसेना दिवस मनाया जाता है, जो 1971 के भारत-पाक युद्ध के दौरान 'ऑपरेशन ट्राइडेंट' की सफलता की याद में मनाया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "EASY",
+        "target_exam": "SSC / Defence",
+        "en": {
+          "question": "Which Anti-Submarine Warfare Shallow Water Craft (ASW SWC) was recently commissioned by the Indian Navy alongside DSC A22?",
+          "options": [
+            "INS Amini",
+            "INS Arnala",
+            "INS Androth",
+            "INS Anjadip"
+          ],
+          "correct_index": 0,
+          "explanation": "The Indian Navy commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft, along with DSC A22, a Diving Support Craft."
+        },
+        "hi": {
+          "question": "हाल ही में भारतीय नौसेना द्वारा DSC A22 के साथ किस एंटी-सबमरीन वॉरफेयर शैलो वॉटर क्राफ्ट (ASW SWC) को शामिल किया गया है?",
+          "options": [
+            "INS अमिनी",
+            "INS अरनाला",
+            "INS अंद्रोत",
+            "INS अंजदीप"
+          ],
+          "correct_index": 0,
+          "explanation": "भारतीय नौसेना ने हाल ही में एंटी-सबमरीन वॉरफेयर शैलो वॉटर क्राफ्ट INS अमिनी और डाइविंग सपोर्ट क्राफ्ट DSC A22 को औपचारिक रूप से नौसेना में शामिल किया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 161,
+      "id": "n2n-2026-12-20-0161",
+      "published_date": "2026-12-20",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "STATE_PCS",
+        "CUET"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Bank Union Opposes Bill to Increase FDI Limit in PSU Banks",
+          "bullets": [
+            "The United Forum of Bank Unions (UFBU) opposed a proposed Bill to raise Foreign Direct Investment (FDI) limits in Public Sector Banks.",
+            "UFBU threatened a nationwide strike, arguing that privatization and higher foreign stakes reverse the historic nationalisation process.",
+            "The union asserted that privatising state-run lenders contradicts the central government's vision of achieving a developed nation under 'Viksit Bharat'."
+          ],
+          "static_gk": "Major bank nationalisation in India occurred in 1969 under the Banking Companies (Acquisition and Transfer of Undertakings) Act. Currently, FDI in Public Sector Banks is capped at 20% under the government approval route."
+        },
+        "hi": {
+          "headline": "पीएसयू बैंकों में एफडीआई सीमा बढ़ाने के विधेयक का बैंक यूनियनों ने किया विरोध",
+          "bullets": [
+            "यूनाइटेड फोरम ऑफ बैंक यूनियन्स (UFBU) ने सार्वजनिक क्षेत्र के बैंकों में प्रत्यक्ष विदेशी निवेश (FDI) सीमा बढ़ाने वाले विधेयक का विरोध किया।",
+            "संगठन ने हड़ताल की चेतावनी देते हुए कहा कि बैंकों का निजीकरण ऐतिहासिक बैंक राष्ट्रीयकरण की प्रक्रिया को कमजोर करेगा।",
+            "यूनियन का तर्क है कि सरकारी बैंकों का निजीकरण केंद्र सरकार के 'विकसित भारत' के दृष्टिकोण के विपरीत है।"
+          ],
+          "static_gk": "भारत में पहला प्रमुख बैंक राष्ट्रीयकरण 1969 में बैंकिंग कंपनी (उपक्रमों का अधिग्रहण और अंतरण) अधिनियम के तहत हुआ था। वर्तमान नीति के तहत, सार्वजनिक क्षेत्र के बैंकों में 20% तक FDI की अनुमति है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Which of the following statements regarding Foreign Direct Investment (FDI) limits in the Indian banking sector is correct?",
+          "options": [
+            "FDI up to 20% is permitted in Public Sector Banks under the government approval route.",
+            "FDI up to 100% is allowed in Private Sector Banks under the automatic route.",
+            "Foreign portfolio investors are completely prohibited from investing in Public Sector Banks.",
+            "FDI policies for Public Sector Banks are framed exclusively by the Securities and Exchange Board of India."
+          ],
+          "correct_index": 0,
+          "explanation": "Under current Indian FDI guidelines, Foreign Direct Investment in Public Sector Banks (PSBs) is capped at 20% through the government approval route. Private sector banks permit FDI up to 74%."
+        },
+        "hi": {
+          "question": "भारतीय बैंकिंग क्षेत्र में प्रत्यक्ष विदेशी निवेश (FDI) सीमा के संबंध में निम्नलिखित में से कौन सा कथन सही है?",
+          "options": [
+            "सार्वजनिक क्षेत्र के बैंकों (PSB) में सरकारी मंजूरी मार्ग के तहत 20% तक FDI की अनुमति है।",
+            "निजी क्षेत्र के बैंकों में स्वचालित मार्ग से 100% FDI की अनुमति है।",
+            "विदेशी पोर्टफोलियो निवेशकों को सार्वजनिक क्षेत्र के बैंकों में निवेश करने से पूरी तरह प्रतिबंधित किया गया है।",
+            "सार्वजनिक क्षेत्र के बैंकों के लिए FDI नीतियां विशेष रूप से भारतीय प्रतिभूति और विनिमय बोर्ड द्वारा बनाई जाती हैं।"
+          ],
+          "correct_index": 0,
+          "explanation": "वर्तमान भारतीय एफडीआई दिशानिर्देशों के तहत, सार्वजनिक क्षेत्र के बैंकों (PSBs) में सरकारी स्वीकृति मार्ग से 20% तक प्रत्यक्ष विदेशी निवेश की अनुमति है, जबकि निजी बैंकों में यह सीमा 74% तक है।"
+        }
+      }
+    },
+    {
+      "serial_no": 162,
+      "id": "n2n-2026-12-20-0162",
+      "published_date": "2026-12-20",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "STATE_PCS",
+        "CUET"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI MPC Minutes Reveal 5-1 Vote for 50-bps Repo Rate Hike",
+          "bullets": [
+            "RBI's Monetary Policy Committee minutes revealed a 5-1 vote majority supporting a 50 basis points hike in the repo rate.",
+            "Following the December decision, the central bank increased the key interest rate to 6% to tackle inflationary pressures.",
+            "RBI Governor called for a firm and forceful response to inflation, maintaining a stance of calibrated tightening."
+          ],
+          "static_gk": "The Monetary Policy Committee (MPC) is a statutory six-member body constituted under Section 45ZB of the Reserve Bank of India Act, 1934. It determines the policy interest rate required to achieve the target inflation rate."
+        },
+        "hi": {
+          "headline": "आरबीआई एमपीसी मिनट्स: रेपो रेट में 50 बीपीएस वृद्धि के लिए 5-1 से मतदान",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक की मौद्रिक नीति समिति (MPC) के मिनट्स के अनुसार, रेपो दर में 50 आधार अंकों की वृद्धि का 5-1 बहुमत से समर्थन किया गया।",
+            "दिसंबर के निर्णय के बाद केंद्रीय बैंक ने मुद्रास्फीति को नियंत्रित करने के लिए रेपो दर को बढ़ाकर 6% कर दिया है।",
+            "आरबीआई गवर्नर ने मुद्रास्फीति पर 'दृढ़ और सशक्त' कार्रवाई का आह्वान करते हुए 'कैलिब्रेटेड टाइटनिंग' का रुख बनाए रखा।"
+          ],
+          "static_gk": "मौद्रिक नीति समिति (MPC) का गठन भारतीय रिज़र्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत किया गया एक छह सदस्यीय वैधानिक निकाय है। यह लक्षित मुद्रास्फीति दर प्राप्त करने के लिए नीतिगत ब्याज दर निर्धारित करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Monetary Policy Committee (MPC) of the Reserve Bank of India, which of the following statements is correct?",
+          "options": [
+            "It is a statutory six-member body established under Section 45ZB of the RBI Act, 1934.",
+            "The RBI Governor holds absolute veto power to overturn any decision made by the committee.",
+            "All six members of the MPC are directly nominated by the Union Ministry of Finance.",
+            "The statutory requirement mandates the MPC to meet at least once every month."
+          ],
+          "correct_index": 0,
+          "explanation": "The MPC is a 6-member statutory body constituted under Section 45ZB of the RBI Act, 1934 (amended in 2016). It consists of 3 RBI officials and 3 members appointed by the Central Government, and is mandated to meet at least 4 times a year."
+        },
+        "hi": {
+          "question": "भारतीय रिज़र्व बैंक की मौद्रिक नीति समिति (MPC) के संदर्भ में, निम्नलिखित में से कौन सा कथन सही है?",
+          "options": [
+            "यह भारतीय रिज़र्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत स्थापित एक छह सदस्यीय वैधानिक निकाय है।",
+            "आरबीआई गवर्नर के पास समिति द्वारा लिए गए किसी भी निर्णय को रद्द करने का पूर्ण वीटो अधिकार है।",
+            "एमपीसी के सभी छह सदस्य सीधे केंद्रीय वित्त मंत्रालय द्वारा मनोनीत किए जाते हैं।",
+            "वैधानिक आवश्यकता के अनुसार एमपीसी की बैठक महीने में कम से कम एक बार होना अनिवार्य है।"
+          ],
+          "correct_index": 0,
+          "explanation": "एमपीसी आरबीआई अधिनियम, 1934 (2016 में संशोधित) की धारा 45ZB के तहत गठित एक 6-सदस्यीय वैधानिक निकाय है। इसमें 3 आरबीआई अधिकारी और केंद्र सरकार द्वारा नियुक्त 3 सदस्य शामिल होते हैं, और इसकी वर्ष में कम से कम 4 बार बैठक होना अनिवार्य है।"
+        }
+      }
+    },
+    {
+      "serial_no": 163,
+      "id": "n2n-2026-12-20-0163",
+      "published_date": "2026-12-20",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351929"
+      },
+      "content": {
+        "en": {
+          "headline": "Draft Child-Safety Guidelines Released for Social Media and Gaming Platforms",
+          "bullets": [
+            "Draft child-safety guidelines have been officially released to regulate intermediaries, including social media and online gaming platforms.",
+            "Public comments and stakeholder inputs have been formally invited to refine the proposed safety and compliance framework.",
+            "The initiative seeks to strengthen digital space security, ensuring robust online protection for children across digital platforms."
+          ],
+          "static_gk": "In India, digital platforms and intermediaries are governed under the Information Technology Act, 2000. Additionally, Article 39(f) of the Directive Principles of State Policy directs the State to protect children from exploitation and moral abandonment."
+        },
+        "hi": {
+          "headline": "सोशल मीडिया और गेमिंग प्लेटफॉर्म्स हेतु मसौदा बाल-सुरक्षा दिशानिर्देश जारी",
+          "bullets": [
+            "सोशल मीडिया और ऑनलाइन गेमिंग प्लेटफॉर्म सहित डिजिटल मध्यवर्तियों को विनियमित करने के लिए मसौदा बाल-सुरक्षा दिशानिर्देश जारी किए गए हैं।",
+            "प्रस्तावित सुरक्षा और अनुपालन ढांचे को बेहतर बनाने के लिए सार्वजनिक टिप्पणियाँ और हितधारकों के सुझाव आमंत्रित किए गए हैं।",
+            "इस पहल का उद्देश्य डिजिटल स्पेस में सुरक्षा को मजबूत करना और बच्चों के लिए ऑनलाइन सुरक्षा उपाय सुनिश्चित करना है।"
+          ],
+          "static_gk": "भारत में डिजिटल प्लेटफॉर्म और मध्यवर्ती इकाइयाँ सूचना प्रौद्योगिकी अधिनियम, 2000 के तहत विनियमित होती हैं। इसके अलावा, राज्य के नीति निदेशक तत्वों का अनुच्छेद 39(f) राज्य को बच्चों को शोषण और नैतिक परित्याग से बचाने का निर्देश देता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to cyber governance and child welfare in India, consider the following statements:\n1. The Information Technology Act, 2000 provides the primary statutory framework for regulating digital intermediaries.\n2. Article 39(f) of the Constitution directs the State to ensure children are protected against exploitation.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "The Information Technology Act, 2000 is the flagship legislation governing digital intermediaries. Article 39(f) under the Directive Principles of State Policy mandates the protection of children against exploitation and abandonment."
+        },
+        "hi": {
+          "question": "भारत में साइबर शासन और बाल कल्याण के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. सूचना प्रौद्योगिकी अधिनियम, 2000 डिजिटल मध्यवर्तियों को विनियमित करने के लिए प्राथमिक वैधानिक ढांचा प्रदान करता है।\n2. संविधान का अनुच्छेद 39(f) राज्य को बच्चों को शोषण से सुरक्षा सुनिश्चित करने का निर्देश देता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "सूचना प्रौद्योगिकी अधिनियम, 2000 डिजिटल मध्यवर्तियों को विनियमित करने वाला मुख्य कानून है। नीति निदेशक तत्वों के तहत अनुच्छेद 39(f) राज्य को बच्चों के स्वस्थ विकास और शोषण से सुरक्षा का निर्देश देता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 164,
+      "id": "n2n-2026-12-20-0164",
+      "published_date": "2026-12-20",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "STATE_PCS",
+        "UPSC",
+        "SSC"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "MEDIUM",
+      "level": "INTERMEDIATE",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/kerala/rti-online-portal-operational-across-keralam-state-govt-tells-high-court/article71835418.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Kerala Govt Informs High Court of Operational RTI Online Portal",
+          "bullets": [
+            "The Kerala state government informed the High Court that the RTI online portal is now fully operational across the state.",
+            "Citizens can now file Right to Information (RTI) applications directly through the dedicated web portal.",
+            "Online fee payments for RTI applications can be seamlessly processed using the state's e-Treasury facility."
+          ],
+          "static_gk": "The Right to Information (RTI) Act was enacted in India in 2005 to promote transparency and accountability in public administration."
+        },
+        "hi": {
+          "headline": "केरल सरकार ने उच्च न्यायालय को राज्य में आरटीआई ऑनलाइन पोर्टल के चालू होने की जानकारी दी",
+          "bullets": [
+            "केरल राज्य सरकार ने उच्च न्यायालय को सूचित किया कि पूरे राज्य में आरटीआई ऑनलाइन पोर्टल अब चालू हो गया है।",
+            "नागरिक अब समर्पित वेब पोर्टल के माध्यम से सीधे सूचना का अधिकार (आरटीआई) आवेदन दर्ज कर सकते हैं।",
+            "आरटीआई आवेदनों के शुल्क का ऑनलाइन भुगतान राज्य की ई-ट्रेजरी सुविधा का उपयोग करके किया जा सकता है।"
+          ],
+          "static_gk": "सार्वजनिक प्रशासन में पारदर्शिता और जवाबदेही को बढ़ावा देने के लिए भारत में वर्ष 2005 में सूचना का अधिकार (RTI) अधिनियम लागू किया गया था।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "CUET",
+        "en": {
+          "question": "In which year was the landmark Right to Information (RTI) Act enacted in India?",
+          "options": [
+            "2002",
+            "2005",
+            "2008",
+            "2010"
+          ],
+          "correct_index": 1,
+          "explanation": "The Right to Information (RTI) Act was enacted in 2005, replacing the Freedom of Information Act, 2002, to empower citizens with the right to access government records."
+        },
+        "hi": {
+          "question": "भारत में ऐतिहासिक सूचना का अधिकार (RTI) अधिनियम किस वर्ष अधिनियमित किया गया था?",
+          "options": [
+            "2002",
+            "2005",
+            "2008",
+            "2010"
+          ],
+          "correct_index": 1,
+          "explanation": "सूचना का अधिकार (RTI) अधिनियम 2005 में अधिनियमित किया गया था, जिसने नागरिकों को सरकारी रिकॉर्ड तक पहुंचने का अधिकार देने के लिए सूचना की स्वतंत्रता अधिनियम, 2002 का स्थान लिया।"
+        }
+      }
+    },
     {
       "serial_no": 152,
       "id": "n2n-2026-12-19-0152",

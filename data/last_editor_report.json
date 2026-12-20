@@ -1,200 +1,199 @@
 {
-  "run_at": "2026-12-19T07:44:44+05:30",
-  "candidates": 90,
-  "picked": 10,
-  "published": 8,
-  "gemini_calls": 43,
+  "run_at": "2026-12-20T07:33:03+05:30",
+  "candidates": 80,
+  "picked": 7,
+  "published": 5,
+  "gemini_calls": 26,
   "top_scored": [
     {
       "score": 9.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "INDIAN NAVY COMMISSIONS INS AMINI, ASW SHALLOW WATER CRAFT, AND DSC A22, DIVING SUPPORT CRAFT",
+      "why": "Indian Navy commissions anti-submarine craft INS Amini and diving craft DSC A22."
+    },
+    {
+      "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "PM returns from 4-nation tour; says U.S., EU, Canada trade deals will ‘open up numerous opportunities’",
-      "why": "Major trade agreements negotiated with US, EU, and Canada."
+      "title": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
+      "why": "Major banking reform bill concerning PSU bank FDI limits."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu Business/Economy",
-      "title": "India to allow 15 EU bank branches over four years under FTA",
-      "why": "Reciprocal banking access provisions under proposed India-EU Free Trade Agreement."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
-      "why": "Proposed legislative bill to raise FDI limit in public sector banks."
+      "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+      "why": "Crucial monetary policy decisions and MPC voting details."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Union Minister Shri Ashwini Vaishnaw launches Pillar 1 (Design) under the Second Phase of the Semicon India Programme (Semicon 2.0)",
-      "why": "Launch of Design Pillar under Semicon India Programme 2.0."
+      "title": "Public comments invited on draft child-safety guidelines for social media and gaming platforms",
+      "why": "New government policy framework regulating social media and online gaming safety."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Government Steps Up Efforts to Strengthen Export Credit and Boost Export Growth",
+      "why": "Policy efforts and structural reforms to enhance export credit and trade growth."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Japan commits Official Development Assistance (ODA) of Rs. 6,624.22 crore to India for Delhi Mass Rapid Transport System Project (Phase 5A) (I)",
-      "why": "Japan commits ODA loan for Delhi Metro Phase 5A."
+      "title": "INDIAN NAVY ASSISTS MAURITIUS NATIONAL COAST GUARD IN ANTI-NARCOTICS OPERATION OFF MAURITIUS",
+      "why": "Joint anti-narcotics operation by Indian Navy and Mauritius Coast Guard."
     },
     {
       "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
+      "why": "Important statutory body policy guidelines for child digital safety."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Progress of Financial Inclusion Saturation Campaign - 21st October 2026 to 15th January 2027",
+      "why": "Important government drive targeting total financial inclusion across districts."
+    },
+    {
+      "score": 7.0,
       "level": "BASIC",
       "source": "PIB India",
-      "title": "Ministry of Ayush Declares 21st December as Siddha Day",
-      "why": "Ayush Ministry officially declares 21st December as Siddha Day."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "RBI Press Releases",
-      "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
-      "why": "RBI releases Minutes of Monetary Policy Committee meeting."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
-      "why": "Commercial satellite reliance in defence highlights strategic space security challenges."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Indian Air Force set to accept LCA Tejas Mk1A jets with concessions; HAL has 25 airframes ready",
-      "why": "Major defence procurement milestone regarding IAF's LCA Tejas Mk1A induction."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Iron Age human skeletons discovered in Malayadipatti",
-      "why": "Archaeological discovery of Iron Age human skeletons valuable for History syllabus."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Spotting of endangered Kashmir markhor close to fenced LoC puts spotlight on its divided habitat",
-      "why": "Spotting of endangered Kashmir Markhor highlights species conservation and habitat fragmentation."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "How significant is the India-Canada CEPA | Explained",
-      "why": "Progress and significance of India-Canada Comprehensive Economic Partnership Agreement."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "IWAI and Jammu & Kashmir Government Review Progress of River Cruise Tourism and Srinagar Water Metro Project",
-      "why": "Review of Srinagar Water Metro and river cruise project."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "National Commission for Minorities Celebrates Minorities Rights Day 2026; Highlights Role of Minority Communities in Viksit Bharat 2047",
-      "why": "National Commission for Minorities celebrates Minorities Rights Day."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
-      "why": "US sanctions two Indian firms over Iran oil trade."
+      "title": "Prime Minister congratulates Roosevelt Skerrit on his re-election as Prime Minister of Dominica",
+      "why": "World leader re-election of Roosevelt Skerrit as Prime Minister of Dominica."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Salar Jung Museum: A past of riches, a future of ideas",
-      "why": "Salar Jung Museum completes 75 years of opening."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "Infrastructure push for dredgers, but who gains the most?",
-      "why": "NITI Aayog proposal to grant infrastructure status to dredging sector."
+      "title": "RTI online portal operational across Keralam, State govt. tells High Court",
+      "why": "State e-governance implementation for digital transparency."
     },
     {
       "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP",
-      "why": "MSP procurement approval for pulses and oilseeds in UP, CG."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "RBI Press Releases",
-      "title": "626 th Meeting of Central Board of the Reserve Bank of India",
-      "why": "RBI Central Board holds 626th meeting in Shillong."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Clinical Establishments Bill passed in Maharashtra Assembly",
-      "why": "State-level legislative bill regulating healthcare and medical establishments across systems."
+      "title": "National Workshop on Leveraging AI in Rural Development 2.0",
+      "why": "Workshop focused on integrating artificial intelligence into rural development programs."
     },
     {
       "score": 6.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "CAG flags systemic lapses, unfruitful spending across Assam government departments",
-      "why": "CAG audit report flagging systemic governance and financial lapses in state."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Draft policy for rare diseases to be submitted to A.P. govt. in a week",
-      "why": "Draft state policy and Centre of Excellence planned for rare diseases."
+      "title": "Former Union Minister Srikant Jena calls for convening a special session to frame PESA rules for Odisha",
+      "why": "Demand for framing Panchayat Extension to Scheduled Areas rules in Odisha."
     },
     {
       "score": 5.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "IndiaAI Mission and IIT Delhi Host Special Address by Dr. Vishal Sikka on “Building Trusted and Purposeful AI for a Billion Entrepreneurs”",
-      "why": "IndiaAI Mission and IIT Delhi session on purposeful AI."
+      "title": "GSV to Advance Manufacturing Sector, Tunnel Engineering, Defence Logistics and Solution Mindset: Shri Ashwini Vaishnaw",
+      "why": "Focus on Gati Shakti Vishwavidyalaya advancing manufacturing and defence logistics skills."
     },
     {
       "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Minister of State for Commerce and Industry Shri Jitin Prasada Holds Bilateral Meeting with Morocco’s Minister Delegate for Foreign Trade",
+      "why": "Bilateral trade discussions between Indian minister and Morocco foreign trade delegate."
+    },
+    {
+      "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "‘SARAS Shakti Collection’ Pavilion Inaugurated. Brings premium handloom & crafts to the India Women Trade Fair (IWTF) 2026",
+      "why": "Inauguration of SARAS Shakti Pavilion showcasing SHG handloom crafts at IWTF."
+    },
+    {
+      "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
+      "why": "Major cyber fraud incident impacting public sector bank portal security."
+    },
+    {
+      "score": 5.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Nadu",
+      "why": "Historic judicial remark concerning Article 360 Financial Emergency provisions."
+    },
+    {
+      "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Marine fish catch in Karnataka declines since November 2026",
+      "why": "State-level fisheries output data decline."
+    },
+    {
+      "score": 4.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "National Institute of Social Defence Invites Applications for ‘Geriatric Care Provider’ Course to Strengthen Skilled Workforce for Senior Citizen Care",
+      "why": "Skill training initiative for senior citizen care by social defence institute."
+    },
+    {
+      "score": 4.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "AI, Deep tech and Quantum Technology to shape next Industrial Revolution: Dr Jitendra Singh",
+      "why": "Ministerial speech highlighting AI, deep tech, and quantum technology importance."
+    },
+    {
+      "score": 4.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "India emerging as a global destination for cost-effective healthcare, pharmaceutical innovation and preventive medicine: Dr Jitendra Singh",
+      "why": "Speech reflecting India's growing role in global healthcare and pharma innovation."
+    },
+    {
+      "score": 4.0,
+      "level": "INTERMEDIATE",
+      "source": "RBI Press Releases",
+      "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+      "why": "Routine State Level Bankers' Committee meeting convened in Rajasthan."
+    },
+    {
+      "score": 4.0,
       "level": "BASIC",
-      "source": "PIB India",
-      "title": "NCC establishes Independent Directorate in Jharkhand",
-      "why": "NCC sets up an independent Directorate in Jharkhand."
+      "source": "The Hindu National",
+      "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+      "why": "BSF neutralises armed intruder along India-Pakistan border in Ferozepur."
     },
     {
-      "score": 5.0,
+      "score": 4.0,
+      "level": "BASIC",
+      "source": "The Hindu National",
+      "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+      "why": "Rescue updates and review meeting following fatal mine explosion in Bengal."
+    },
+    {
+      "score": 4.0,
       "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Ministry of Minority Affairs holds orientation for Central Prabhari Officers to strengthen ground-level monitoring of PMJVK",
-      "why": "Prabhari Officers orientation for PMJVK scheme ground monitoring."
+      "source": "The Hindu National",
+      "title": "No fresh Nipah cases reported in Telangana for seventh consecutive day",
+      "why": "Public health update regarding Nipah virus containment in Telangana."
     }
   ],
   "rejected": [
     {
-      "title": "Ministry of Ayush Declares 21st December as Siddha Day",
+      "title": "Government Steps Up Efforts to Strengthen Export Credit and Boost Export Growth",
       "reason": "fact check",
       "problems": [
-        "Bullets contain facts and names (such as 'India' and details about the Siddha medical system) that are not supported by the source."
+        "The headline and bullet 1 mention 'India' and 'Indian exporters', which are not specified or supported by the provided source."
       ]
     },
     {
-      "title": "How significant is the India-Canada CEPA | Explained",
+      "title": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
       "reason": "fact check",
       "problems": [
-        "Bullet 3 claims that the agreement focuses on tariff reduction, regulatory cooperation, and boosting services trade, which is not mentioned in the provided source.",
-        "The static GK incorrectly states that services and intellectual property are governed under GATT Article XXIV; GATT Article XXIV specifically governs trade in goods, whereas trade in services is governed under GATS Article V."
+        "Bullet 3 mentions 'seeking public comments for final implementation', which is not supported by the source (the source states guidelines were finalized after considering all stakeholders)."
       ]
     }
   ]
