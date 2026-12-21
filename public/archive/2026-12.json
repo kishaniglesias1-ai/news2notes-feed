@@ -1,8 +1,265 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 164,
+  "total_cards": 168,
   "cards": [
+    {
+      "serial_no": 165,
+      "id": "n2n-2026-12-21-0165",
+      "published_date": "2026-12-21",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Environment & Ecology",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352047"
+      },
+      "content": {
+        "en": {
+          "headline": "National Biodiversity Authority Disburses ₹13.97 Crore Under ABS Mechanism",
+          "bullets": [
+            "The National Biodiversity Authority (NBA) disbursed ₹13.97 crore under the Access and Benefit-Sharing (ABS) mechanism.",
+            "The disbursed funds aim to support biodiversity conservation and enhance local community welfare initiatives.",
+            "This mechanism ensures equitable sharing of benefits derived from commercial and research utilization of biological resources."
+          ],
+          "static_gk": "The National Biodiversity Authority (NBA) was established in 2003 under the Biological Diversity Act, 2002, as a statutory autonomous body headquartered in Chennai under the Ministry of Environment, Forest and Climate Change."
+        },
+        "hi": {
+          "headline": "राष्ट्रीय जैव विविधता प्राधिकरण ने एबीएस तंत्र के तहत ₹13.97 करोड़ जारी किए",
+          "bullets": [
+            "राष्ट्रीय जैव विविधता प्राधिकरण (NBA) ने पहुँच और लाभ-साझाकरण (ABS) तंत्र के तहत ₹13.97 करोड़ की राशि वितरित की।",
+            "इस राशि का मुख्य उद्देश्य जैव विविधता संरक्षण को बढ़ावा देना और स्थानीय समुदायों का कल्याण सुनिश्चित करना है।",
+            "एबीएस तंत्र जैविक संसाधनों के व्यावसायिक और अनुसंधान उपयोग से प्राप्त लाभों के न्यायसंगत वितरण को सुनिश्चित करता है।"
+          ],
+          "static_gk": "राष्ट्रीय जैव विविधता प्राधिकरण (NBA) की स्थापना जैविक विविधता अधिनियम, 2002 के तहत वर्ष 2003 में की गई थी। इसका मुख्यालय चेन्नई में स्थित है और यह पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय के अधीन कार्य करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Access and Benefit-Sharing (ABS) mechanism and the National Biodiversity Authority (NBA), consider the following statements:\n1. The NBA is a statutory autonomous body established under the Biological Diversity Act, 2002.\n2. The ABS mechanism mandates the equitable sharing of benefits arising from the utilization of biological resources with local communities.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. The NBA is a statutory body established under the Biological Diversity Act, 2002, and the ABS mechanism is designed to ensure that benefits from using bio-resources are shared fairly with local biodiversity custodians."
+        },
+        "hi": {
+          "question": "पहुँच और लाभ-साझाकरण (ABS) तंत्र और राष्ट्रीय जैव विविधता प्राधिकरण (NBA) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. NBA जैविक विविधता अधिनियम, 2002 के तहत स्थापित एक वैधानिक स्वायत्त निकाय है।\n2. एबीएस (ABS) तंत्र जैविक संसाधनों के उपयोग से प्राप्त लाभों का स्थानीय समुदायों के साथ न्यायसंगत वितरण अनिवार्य बनाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। NBA एक वैधानिक निकाय है जिसकी स्थापना जैविक विविधता अधिनियम, 2002 के तहत की गई थी, और एबीएस तंत्र जैविक संसाधनों के उपयोग से मिलने वाले लाभों का न्यायसंगत साझाकरण सुनिश्चित करता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 166,
+      "id": "n2n-2026-12-21-0166",
+      "published_date": "2026-12-21",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Environment & Ecology",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "NBWL Approves Survey for Mekedatu Reservoir Amid Wildlife Conflict Warnings",
+          "bullets": [
+            "The National Board for Wildlife granted approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project.",
+            "Wildlife scientist Dr. Sanjay Gubbi wrote to the Minister warning against constructing the project at its current proposed site.",
+            "He warned that the project risks worsening human-elephant conflict, comparing the potential fallout to the situation in Hassan district."
+          ],
+          "static_gk": "The Mekedatu project is a proposed balancing reservoir across the Cauvery River in Karnataka. The National Board for Wildlife (NBWL) is a statutory body constituted under the Wildlife (Protection) Act, 1972, and is chaired by the Prime Minister."
+        },
+        "hi": {
+          "headline": "मेकेदातु जलाशय परियोजना: वन्यजीव सर्वेक्षण को मंजूरी, मानव-हाथी संघर्ष की चेतावनी",
+          "bullets": [
+            "राष्ट्रीय वन्यजीव बोर्ड (NBWL) ने प्रस्तावित मेकेदातु संतुलन जलाशय परियोजना के सर्वेक्षण और जांच कार्य को मंजूरी दी है।",
+            "वन्यजीव वैज्ञानिक डॉ. संजय गुब्बी ने संबंधित मंत्री को पत्र लिखकर वर्तमान स्थान पर परियोजना निर्माण के प्रति आगाह किया है।",
+            "चेतावनी के अनुसार, यह परियोजना हासन जिले के समान मानव-हाथी संघर्ष में गंभीर वृद्धि का कारण बन सकती है।"
+          ],
+          "static_gk": "मेकेदातु कर्नाटक में कावेरी नदी पर निर्मित होने वाला एक प्रस्तावित संतुलन जलाशय है। राष्ट्रीय वन्यजीव बोर्ड (NBWL) वन्यजीव (संरक्षण) अधिनियम, 1972 के तहत गठित एक वैधानिक निकाय है, जिसकी अध्यक्षता प्रधानमंत्री करते हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Mekedatu Reservoir Project and the National Board for Wildlife (NBWL), consider the following statements:\n1. The Mekedatu Balancing Reservoir Project is proposed across the Cauvery River.\n2. The National Board for Wildlife (NBWL) is a statutory body established under the Wildlife (Protection) Act, 1972.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Statement 1 is correct as Mekedatu is a proposed balancing reservoir across the Cauvery River in Karnataka. Statement 2 is also correct as NBWL is a statutory body constituted under Section 5A of the Wildlife (Protection) Act, 1972."
+        },
+        "hi": {
+          "question": "मेकेदातु जलाशय परियोजना और राष्ट्रीय वन्यजीव बोर्ड (NBWL) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मेकेदातु संतुलन जलाशय परियोजना कावेरी नदी पर प्रस्तावित है।\n2. राष्ट्रीय वन्यजीव बोर्ड (NBWL) वन्यजीव (संरक्षण) अधिनियम, 1972 के तहत स्थापित एक वैधानिक निकाय है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "कथन 1 सही है क्योंकि मेकेदातु कर्नाटक में कावेरी नदी पर प्रस्तावित एक संतुलन जलाशय है। कथन 2 भी सही है क्योंकि NBWL वन्यजीव (संरक्षण) अधिनियम, 1972 की धारा 5A के तहत गठित एक वैधानिक निकाय है।"
+        }
+      }
+    },
+    {
+      "serial_no": 167,
+      "id": "n2n-2026-12-21-0167",
+      "published_date": "2026-12-21",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/rural-development-ministry-disputes-nrega-sangharsh-morchas-findings-on-employment-wages/article71838333.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Rural Development Ministry Clarifies NREGA and VB-G RAM-G Employment Data",
+          "bullets": [
+            "The Ministry of Rural Development disputed findings regarding employment days under rural employment schemes.",
+            "Average employment stands at 49.44 days when combining work given under MGNREGA and the new VB-G RAM-G scheme.",
+            "The ministry noted 3.5 months remain in the financial year, while the new VB-G RAM-G program promises 125 workdays."
+          ],
+          "static_gk": "The Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) was enacted in 2005 to operationalize the Directive Principle of State Policy under Article 41 of the Constitution (Right to Work)."
+        },
+        "hi": {
+          "headline": "ग्रामीण विकास मंत्रालय ने MGNREGA और VB-G RAM-G रोजगार आंकड़ों पर स्पष्टीकरण दिया",
+          "bullets": [
+            "ग्रामीण विकास मंत्रालय ने ग्रामीण रोजगार योजनाओं के तहत रोजगार दिवसों से जुड़े निष्कर्षों का खंडन किया है।",
+            "मनरेगा (MGNREGA) और नए VB-G RAM-G कार्यक्रम को मिलाकर औसतन 49.44 दिन का रोजगार दर्ज किया गया है।",
+            "मंत्रालय के अनुसार वित्तीय वर्ष में 3.5 महीने शेष हैं, जबकि नया VB-G RAM-G कार्यक्रम 125 कार्य दिवसों का आश्वासन देता है।"
+          ],
+          "static_gk": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम (MGNREGA) 2005 में पारित किया गया था, जो संविधान के अनुच्छेद 41 (काम का अधिकार) के तहत राज्य के नीति निदेशक तत्वों को लागू करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to rural employment guarantee frameworks in India, consider the following statements:\n1. Article 41 of the Constitution directs the State to secure the Right to Work.\n2. MGNREGA provides a legal guarantee for wage employment to adult members of rural households.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Article 41 of the Directive Principles of State Policy deals with the Right to Work. MGNREGA 2005 provides a statutory guarantee for 100 days of wage employment to rural households."
+        },
+        "hi": {
+          "question": "भारत में ग्रामीण रोजगार गारंटी ढांचे के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. संविधान का अनुच्छेद 41 राज्य को काम का अधिकार सुरक्षित करने का निर्देश देता है।\n2. मनरेगा ग्रामीण परिवारों के वयस्क सदस्यों को मजदूरी रोजगार की वैधानिक गारंटी प्रदान करता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "राज्य के नीति निदेशक तत्वों का अनुच्छेद 41 काम के अधिकार से संबंधित है। मनरेगा (MGNREGA) 2005 ग्रामीण परिवारों को मजदूरी रोजगार की कानूनी गारंटी प्रदान करता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 168,
+      "id": "n2n-2026-12-21-0168",
+      "published_date": "2026-12-21",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Karnataka Legislature Session to Pass Resolution Against Proposed Delimitation",
+          "bullets": [
+            "The Karnataka Legislature convened a special session to adopt a resolution expressing concerns over the proposed delimitation exercise.",
+            "The state government highlighted potential adverse impacts of population-based parliamentary seat reallocation on southern Indian states.",
+            "The government also reiterated its firm support for women’s reservation alongside its stance on federal delimitation issues."
+          ],
+          "static_gk": "Under Article 82 of the Constitution, Parliament enacts a Delimitation Act after every census to readjust electoral constituencies. The 84th Constitutional Amendment Act, 2001, froze the readjustment of seats until the first census taken after 2026."
+        },
+        "hi": {
+          "headline": "परिसीमन के खिलाफ प्रस्ताव पारित करने के लिए कर्नाटक विधानसभा का विशेष सत्र",
+          "bullets": [
+            "कर्नाटक विधानमंडल ने प्रस्तावित परिसीमन अभ्यास पर चिंता व्यक्त करते हुए एक प्रस्ताव अपनाने के लिए विशेष सत्र बुलाया।",
+            "राज्य सरकार ने दक्षिणी राज्यों पर जनसंख्या-आधारित संसदीय सीटों के पुनरआवंटन के संभावित प्रतिकूल प्रभावों पर प्रकाश डाला।",
+            "सरकार ने परिसीमन पर अपनी चिंताओं को व्यक्त करने के साथ-साथ महिला आरक्षण के प्रति भी अपना समर्थन दोहराया।"
+          ],
+          "static_gk": "भारतीय संविधान के अनुच्छेद 82 के तहत, संसद प्रत्येक जनगणना के बाद निर्वाचन क्षेत्रों के पुनर्समायोजन के लिए परिसीमन अधिनियम लागू करती है। 84वें संविधान संशोधन अधिनियम, 2001 द्वारा सीटों के आवंटन पर रोक को 2026 के बाद की पहली जनगणना तक बढ़ाया गया था।"
+        }
+      },
+      "mcq": {
+        "difficulty": "HARD",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Which Constitutional Amendment Act extended the freeze on the reallocation of seats in the Lok Sabha and State Legislative Assemblies until the first census taken after 2026?",
+          "options": [
+            "42nd Constitutional Amendment Act, 1976",
+            "84th Constitutional Amendment Act, 2001",
+            "87th Constitutional Amendment Act, 2003",
+            "91st Constitutional Amendment Act, 2003"
+          ],
+          "correct_index": 1,
+          "explanation": "The 84th Constitutional Amendment Act, 2001, extended the freeze on the readjustment of Lok Sabha and Assembly seats until the first census published after the year 2026."
+        },
+        "hi": {
+          "question": "किस संविधान संशोधन अधिनियम द्वारा लोकसभा और राज्य विधानसभा सीटों के पुनरआवंटन पर रोक को वर्ष 2026 के बाद होने वाली पहली जनगणना तक बढ़ा दिया गया था?",
+          "options": [
+            "42वां संविधान संशोधन अधिनियम, 1976",
+            "84वां संविधान संशोधन अधिनियम, 2001",
+            "87वां संविधान संशोधन अधिनियम, 2003",
+            "91वां संविधान संशोधन अधिनियम, 2003"
+          ],
+          "correct_index": 1,
+          "explanation": "84वें संविधान संशोधन अधिनियम, 2001 ने लोकसभा और विधानसभा सीटों के पुनर्समायोजन पर प्रतिबंध को 2026 के बाद होने वाली पहली जनगणना तक बढ़ा दिया।"
+        }
+      }
+    },
     {
       "serial_no": 160,
       "id": "n2n-2026-12-20-0160",
