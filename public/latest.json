@@ -4,6 +4,398 @@
   "total_cards": 150,
   "cards": [
     {
+      "serial_no": 169,
+      "id": "n2n-2026-12-22-0169",
+      "published_date": "2026-12-22",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Governor Chairs 34th Meeting of FSDC Sub-Committee",
+          "bullets": [
+            "RBI Governor Sanjay Malhotra chaired the 34th FSDC Sub-Committee meeting held at RBI headquarters in Mumbai.",
+            "The panel reviewed macroeconomic trends, financial sector developments, and emerging risks to domestic and global stability.",
+            "Discussions prioritized inter-regulatory coordination, simplifying KYC procedures, and monitoring emerging geopolitical and weather-related risks."
+          ],
+          "static_gk": "The Financial Stability and Development Council (FSDC) was set up in 2010 as a non-statutory apex body following the Raghuram Rajan Committee recommendations. While the Union Finance Minister heads the FSDC, its Sub-Committee is chaired by the RBI Governor."
+        },
+        "hi": {
+          "headline": "आरबीआई गवर्नर ने एफएसडीसी उप-समिति की 34वीं बैठक की अध्यक्षता की",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक के गवर्नर संजय मल्होत्रा ने मुंबई में वित्तीय स्थिरता और विकास परिषद की उप-समिति (FSDC-SC) की 34वीं बैठक की अध्यक्षता की।",
+            "उप-समिति ने वैश्विक और घरेलू व्यापक आर्थिक रुझानों तथा वित्तीय स्थिरता के लिए उभरते जोखिमों की समीक्षा की।",
+            "बैठक में अंतर-नियामक समन्वय, केवाईसी (KYC) प्रक्रियाओं को सरल बनाने और भू-राजनीतिक व मौसम संबंधी अनिश्चितताओं की निगरानी पर बल दिया गया।"
+          ],
+          "static_gk": "वित्तीय स्थिरता और विकास परिषद (FSDC) की स्थापना 2010 में रघुराम राजन समिति की सिफारिश पर एक गैर-सांविधिक निकाय के रूप में की गई थी। केंद्रीय वित्त मंत्री FSDC के प्रमुख होते हैं, जबकि इसकी उप-समिति की अध्यक्षता आरबीआई गवर्नर करते हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Financial Stability and Development Council (FSDC), consider the following statements:\n1. It is a statutory body established under the Reserve Bank of India Act, 1934.\n2. While the FSDC is chaired by the Union Finance Minister, the FSDC Sub-Committee is chaired by the Governor of the RBI.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 1,
+          "explanation": "FSDC is an apex-level non-statutory body constituted by an executive order in 2010, not under the RBI Act. The Council is chaired by the Union Finance Minister, whereas its Sub-Committee is headed by the RBI Governor."
+        },
+        "hi": {
+          "question": "वित्तीय स्थिरता और विकास परिषद (FSDC) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह भारतीय रिज़र्व बैंक अधिनियम, 1934 के तहत स्थापित एक सांविधिक निकाय है।\n2. FSDC की अध्यक्षता केंद्रीय वित्त मंत्री करते हैं, जबकि FSDC उप-समिति की अध्यक्षता आरबीआई के गवर्नर करते हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 1,
+          "explanation": "FSDC एक गैर-सांविधिक निकाय है जिसे 2010 में सरकार द्वारा गठित किया गया था। परिषद की अध्यक्षता केंद्रीय वित्त मंत्री करते हैं, जबकि इसकी उप-समिति की अध्यक्षता आरबीआई गवर्नर द्वारा की जाती है।"
+        }
+      }
+    },
+    {
+      "serial_no": 170,
+      "id": "n2n-2026-12-22-0170",
+      "published_date": "2026-12-22",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "BASIC",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "President Appoints Two New Judges to the Supreme Court",
+          "bullets": [
+            "The President of India appointed Justice J. Mishra and Justice Nataraj as judges of the Supreme Court.",
+            "Chief Justice of India Surya Kant is scheduled to administer the oath of office to them.",
+            "With these new appointments, the Supreme Court reaches its full sanctioned judicial strength of 38 judges."
+          ],
+          "static_gk": "Under Article 124(2) of the Indian Constitution, judges of the Supreme Court are appointed by the President. The Supreme Court of India was established on January 28, 1950, in New Delhi."
+        },
+        "hi": {
+          "headline": "राष्ट्रपति ने उच्चतम न्यायालय में दो नए न्यायाधीश नियुक्त किए",
+          "bullets": [
+            "राष्ट्रपति ने न्यायमूर्ति जे. मिश्रा और न्यायमूर्ति नटराज को उच्चतम न्यायालय के न्यायाधीश के रूप में नियुक्त किया।",
+            "भारत के मुख्य न्यायाधीश (CJI) सूर्यकांत उन्हें पद की शपथ दिलाएंगे।",
+            "इन नियुक्तियों के साथ उच्चतम न्यायालय अपनी स्वीकृत कुल 38 न्यायाधीशों की पूर्ण क्षमता तक पहुंच गया है।"
+          ],
+          "static_gk": "भारतीय संविधान के अनुच्छेद 124(2) के तहत उच्चतम न्यायालय के न्यायाधीशों की नियुक्ति राष्ट्रपति द्वारा की जाती है। भारत के उच्चतम न्यायालय की स्थापना 28 जनवरी 1950 को नई दिल्ली में हुई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "EASY",
+        "target_exam": "SSC",
+        "en": {
+          "question": "Under which Article of the Constitution of India are judges of the Supreme Court appointed by the President?",
+          "options": [
+            "Article 124(2)",
+            "Article 214",
+            "Article 76",
+            "Article 148"
+          ],
+          "correct_index": 0,
+          "explanation": "Article 124(2) of the Indian Constitution provides that every Judge of the Supreme Court shall be appointed by the President. Article 214 relates to High Courts, Article 76 to the Attorney General, and Article 148 to the CAG."
+        },
+        "hi": {
+          "question": "भारतीय संविधान के किस अनुच्छेद के तहत राष्ट्रपति द्वारा उच्चतम न्यायालय के न्यायाधीशों की नियुक्ति की जाती है?",
+          "options": [
+            "अनुच्छेद 124(2)",
+            "अनुच्छेद 214",
+            "अनुच्छेद 76",
+            "अनुच्छेद 148"
+          ],
+          "correct_index": 0,
+          "explanation": "भारतीय संविधान के अनुच्छेद 124(2) के तहत उच्चतम न्यायालय के प्रत्येक न्यायाधीश की नियुक्ति राष्ट्रपति द्वारा की जाती है। अनुच्छेद 214 उच्च न्यायालयों से, अनुच्छेद 76 महान्यायवादी से और अनुच्छेद 148 CAG से संबंधित है।"
+        }
+      }
+    },
+    {
+      "serial_no": 171,
+      "id": "n2n-2026-12-22-0171",
+      "published_date": "2026-12-22",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352515"
+      },
+      "content": {
+        "en": {
+          "headline": "MoSPI Partners with J-PAL to Strengthen Evidence-Based Policymaking",
+          "bullets": [
+            "The Ministry of Statistics and Programme Implementation has partnered with J-PAL South Asia to bolster national data systems.",
+            "The collaboration focuses on leveraging rigorous data analytics to drive informed, evidence-based policy formulation and decision-making.",
+            "It aims to improve institutional statistical capacity and harness administrative data systems across diverse governance and socio-economic sectors."
+          ],
+          "static_gk": "MoSPI was created as an independent ministry in 1999 by merging the Department of Statistics and Department of Programme Implementation. National Statistics Day is celebrated annually on June 29 to honor Prof. P.C. Mahalanobis."
+        },
+        "hi": {
+          "headline": "सांख्यिकी मंत्रालय और जे-पाल दक्षिण एशिया के बीच डेटा प्रणालियों के सुदृढ़ीकरण हेतु साझेदारी",
+          "bullets": [
+            "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) ने राष्ट्रीय डेटा प्रणालियों को सुदृढ़ करने के लिए जे-पाल दक्षिण एशिया के साथ साझेदारी की है।",
+            "इस सहयोग का प्राथमिक उद्देश्य साक्ष्य-आधारित नीति निर्माण को बढ़ावा देने हेतु उन्नत डेटा विश्लेषण और अनुसंधान का उपयोग करना है।",
+            "यह पहल प्रशासनिक डेटा प्रणालियों के प्रभावी उपयोग और विभिन्न सामाजिक-आर्थिक क्षेत्रों में संस्थागत क्षमता निर्माण पर केंद्रित है।"
+          ],
+          "static_gk": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) का गठन वर्ष 1999 में हुआ था। भारत में प्रत्येक वर्ष 29 जून को प्रो. पी. सी. महालनोबिस के योगदान के सम्मान में 'राष्ट्रीय सांख्यिकी दिवस' मनाया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Ministry of Statistics and Programme Implementation (MoSPI), consider the following statements:\n1. It serves as the nodal agency for the planned development of the official statistical system in India.\n2. The Periodic Labour Force Survey (PLFS) is released under its aegis by the National Sample Survey Office (NSSO).\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. MoSPI is India's apex statistical authority responsible for coordinating statistical standards, and NSSO under MoSPI conducts surveys including the Periodic Labour Force Survey (PLFS)."
+        },
+        "hi": {
+          "question": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. यह भारत में आधिकारिक सांख्यिकीय प्रणाली के नियोजित विकास के लिए नोडल एजेंसी है।\n2. आवधिक श्रम बल सर्वेक्षण (PLFS) इसके राष्ट्रीय प्रतिदर्श सर्वेक्षण कार्यालय (NSSO) द्वारा जारी किया जाता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। MoSPI सांख्यिकीय मानकों के समन्वय के लिए भारत की शीर्ष एजेंसी है तथा इसके अंतर्गत NSSO द्वारा आवधिक श्रम बल सर्वेक्षण (PLFS) संचालित किया जाता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 172,
+      "id": "n2n-2026-12-22-0172",
+      "published_date": "2026-12-22",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Environment & Ecology",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/only-1-of-degraded-forest-land-taken-up-for-restoration-under-centres-green-credit-programme/article71841388.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Only 1% Degraded Forest Land Taken Up Under Green Credit Programme",
+          "bullets": [
+            "Only 1% of degraded forest land identified under the Centre's Green Credit Programme has been taken up for ecological restoration.",
+            "Telangana identified the largest area of 3,897.65 hectares, but merely 597.54 hectares have been approved so far.",
+            "Private entities and other participating organisations have selected zero hectares from Telangana's identified land for compensatory tree plantation."
+          ],
+          "static_gk": "The Green Credit Programme was notified under the Environment (Protection) Act, 1986, by the Ministry of Environment, Forest and Climate Change to incentivize voluntary pro-planet actions."
+        },
+        "hi": {
+          "headline": "ग्रीन क्रेडिट कार्यक्रम: पुनर्स्थापन हेतु केवल 1% अवक्रमित वन भूमि का चयन",
+          "bullets": [
+            "केंद्र सरकार के ग्रीन क्रेडिट कार्यक्रम के तहत चिन्हित अवक्रमित वन भूमि में से केवल 1% भूमि ही पारिस्थितिक पुनर्स्थापन हेतु ली गई है।",
+            "तेलंगाना ने सर्वाधिक 3,897.65 हेक्टेयर भूमि की पहचान की, परंतु इसमें से केवल 597.54 हेक्टेयर को ही आधिकारिक स्वीकृति मिली है।",
+            "तेलंगाना की चिन्हित भूमि में से निजी संस्थाओं और अन्य प्रतिभागी संगठनों द्वारा वृक्षारोपण के लिए अब तक कोई क्षेत्र नहीं चुना गया है।"
+          ],
+          "static_gk": "ग्रीन क्रेडिट कार्यक्रम को पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय द्वारा पर्यावरण (संरक्षण) अधिनियम, 1986 के तहत स्वैच्छिक पर्यावरणीय गतिविधियों को प्रोत्साहित करने हेतु अधिसूचित किया गया था।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Green Credit Programme (GCP) in India, consider the following statements:\n1. It was notified under the provisions of the Environment (Protection) Act, 1986.\n2. It incentivizes voluntary environmental actions across multiple sectors, extending beyond carbon emission reductions.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. The GCP was notified under the Environment (Protection) Act, 1986, and aims to incentivize voluntary pro-planet actions such as tree plantation and water conservation, distinct from traditional carbon credit markets."
+        },
+        "hi": {
+          "question": "भारत में ग्रीन क्रेडिट कार्यक्रम (GCP) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे पर्यावरण (संरक्षण) अधिनियम, 1986 के प्रावधानों के तहत अधिसूचित किया गया था।\n2. यह केवल कार्बन उत्सर्जन में कमी के अलावा कई क्षेत्रों में स्वैच्छिक पर्यावरणीय गतिविधियों को प्रोत्साहित करता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। ग्रीन क्रेडिट कार्यक्रम को पर्यावरण (संरक्षण) अधिनियम, 1986 के तहत अधिसूचित किया गया है और यह पारंपरिक कार्बन क्रेडिट से इतर वृक्षारोपण एवं जल संरक्षण जैसे विभिन्न स्वैच्छिक पर्यावरणीय कार्यों को प्रोत्साहित करता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 173,
+      "id": "n2n-2026-12-22-0173",
+      "published_date": "2026-12-22",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "CUET"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "MEDIUM",
+      "level": "INTERMEDIATE",
+      "ai_score": 7.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352675"
+      },
+      "content": {
+        "en": {
+          "headline": "MoSJE Strengthens Nationwide Efforts Under Drug Demand Reduction Plan",
+          "bullets": [
+            "The Ministry of Social Justice and Empowerment (MoSJE) is actively strengthening nationwide initiatives to achieve a drug-free India.",
+            "Efforts are being spearheaded through the comprehensive National Action Plan for Drug Demand Reduction (NAPDDR).",
+            "The nationwide campaign focuses on enhancing awareness, prevention, and rehabilitation measures to combat substance abuse."
+          ],
+          "static_gk": "The Ministry of Social Justice and Empowerment is the nodal ministry in India responsible for welfare, social justice, and empowerment of disadvantaged and marginalized sections of society."
+        },
+        "hi": {
+          "headline": "सामाजिक न्याय मंत्रालय ने नशा मुक्त भारत अभियान को किया मजबूत",
+          "bullets": [
+            "सामाजिक न्याय और अधिकारिता मंत्रालय (MoSJE) ने नशा मुक्त भारत के लक्ष्य को प्राप्त करने के लिए राष्ट्रव्यापी प्रयासों को तेज कर दिया है।",
+            "इन पहलों को नशीली दवाओं की मांग में कमी के लिए राष्ट्रीय कार्य योजना (NAPDDR) के माध्यम से आगे बढ़ाया जा रहा है।",
+            "इस अभियान का मुख्य उद्देश्य मादक पदार्थों के सेवन से निपटने के लिए जागरूकता, रोकथाम और पुनर्वास उपायों को बढ़ाना है।"
+          ],
+          "static_gk": "सामाजिक न्याय और अधिकारिता मंत्रालय भारत में समाज के वंचित और हाशिया पर मौजूद वर्गों के कल्याण और सशक्तिकरण के लिए नोडल मंत्रालय है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Which ministry is responsible for implementing the National Action Plan for Drug Demand Reduction (NAPDDR) in India?",
+          "options": [
+            "Ministry of Social Justice and Empowerment",
+            "Ministry of Home Affairs",
+            "Ministry of Health and Family Welfare",
+            "Ministry of Women and Child Development"
+          ],
+          "correct_index": 0,
+          "explanation": "The National Action Plan for Drug Demand Reduction (NAPDDR) is implemented by the Ministry of Social Justice and Empowerment (MoSJE) to combat substance abuse."
+        },
+        "hi": {
+          "question": "भारत में नशीली दवाओं की मांग में कमी के लिए राष्ट्रीय कार्य योजना (NAPDDR) को लागू करने के लिए कौन सा मंत्रालय जिम्मेदार है?",
+          "options": [
+            "सामाजिक न्याय और अधिकारिता मंत्रालय",
+            "गृह मंत्रालय",
+            "स्वास्थ्य और परिवार कल्याण मंत्रालय",
+            "महिला और बाल विकास मंत्रालय"
+          ],
+          "correct_index": 0,
+          "explanation": "मादक पदार्थों के सेवन से निपटने के लिए नशीली दवाओं की मांग में कमी की राष्ट्रीय कार्य योजना (NAPDDR) सामाजिक न्याय और अधिकारिता मंत्रालय द्वारा कार्यान्वित की जाती है।"
+        }
+      }
+    },
+    {
+      "serial_no": 174,
+      "id": "n2n-2026-12-22-0174",
+      "published_date": "2026-12-22",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "National Affairs",
+      "importance": "MEDIUM",
+      "level": "INTERMEDIATE",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/pmuy-lpg-refills-rise-65-to-4921-crore-in-fy26/article71841919.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "PMUY LPG Refills Rise 6.5% to 49.21 Crore in FY26",
+          "bullets": [
+            "Pradhan Mantri Ujjwala Yojana (PMUY) recorded a 6.5% increase in LPG refills, reaching 49.21 crore during the financial year 2026.",
+            "The welfare scheme currently provides clean cooking fuel access to a total of 10.57 crore registered beneficiaries across the country.",
+            "The growth highlights the continuous adoption of LPG cylinders among economically weaker households under government support."
+          ],
+          "static_gk": "Pradhan Mantri Ujjwala Yojana (PMUY) was launched on May 1, 2016, by Prime Minister Narendra Modi from Ballia, Uttar Pradesh, under the Ministry of Petroleum and Natural Gas."
+        },
+        "hi": {
+          "headline": "वित्त वर्ष 2026 में पीएमयूवाई एलपीजी रिफिल 6.5% बढ़कर 49.21 करोड़ हुई",
+          "bullets": [
+            "प्रधानमंत्री उज्जवल योजना (PMUY) के तहत वित्तीय वर्ष 2026 में एलपीजी रिफिल में 6.5% की वृद्धि दर्ज की गई, जो बढ़कर 49.21 करोड़ हो गई।",
+            "इस कल्याणकारी योजना के वर्तमान में देश भर में कुल 10.57 करोड़ लाभार्थी हैं।",
+            "यह वृद्धि सरकारी सहायता के तहत आर्थिक रूप से कमजोर परिवारों के बीच एलपीजी सिलेंडरों के निरंतर उपयोग को दर्शाती है।"
+          ],
+          "static_gk": "प्रधानमंत्री उज्ज्वला योजना (PMUY) की शुरुआत 1 मई 2016 को प्रधानमंत्री नरेंद्र मोदी द्वारा उत्तर प्रदेश के बलिया से पेट्रोलियम और प्राकृतिक गैस मंत्रालय के तहत की गई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking & CUET",
+        "en": {
+          "question": "What was the total number of PMUY beneficiaries and LPG refills recorded in FY26 respectively according to recent data?",
+          "options": [
+            "10.57 crore beneficiaries and 49.21 crore refills",
+            "12.50 crore beneficiaries and 45.00 crore refills",
+            "10.57 crore beneficiaries and 55.21 crore refills",
+            "8.50 crore beneficiaries and 49.21 crore refills"
+          ],
+          "correct_index": 0,
+          "explanation": "As per the recent reports for FY26, the PMUY scheme has 10.57 crore beneficiaries and recorded 49.21 crore LPG refills."
+        },
+        "hi": {
+          "question": "हालिया आंकड़ों के अनुसार वित्त वर्ष 2026 में पीएमयूवाई लाभार्थियों और एलपीजी रिफिल की कुल संख्या क्रमशः कितनी दर्ज की गई?",
+          "options": [
+            "10.57 करोड़ लाभार्थी और 49.21 करोड़ रिफिल",
+            "12.50 करोड़ लाभार्थी और 45.00 करोड़ रिफिल",
+            "10.57 करोड़ लाभार्थी और 55.21 करोड़ रिफिल",
+            "8.50 करोड़ लाभार्थी और 49.21 करोड़ रिफिल"
+          ],
+          "correct_index": 0,
+          "explanation": "वित्त वर्ष 2026 की हालिया रिपोर्ट के अनुसार, पीएमयूवाई योजना के 10.57 करोड़ लाभार्थी हैं और 49.21 करोड़ एलपीजी रिफिल दर्ज किए गए।"
+        }
+      }
+    },
+    {
       "serial_no": 165,
       "id": "n2n-2026-12-21-0165",
       "published_date": "2026-12-21",
@@ -9251,387 +9643,6 @@
           ],
           "correct_index": 2,
           "explanation": "MoSPI के अनुसार स्थिर (2022–23) कीमतों पर Q2 FY27 में भारत की वास्तविक GDP वृद्धि दर 7.9% रही।"
-        }
-      }
-    },
-    {
-      "serial_no": 77,
-      "id": "2026-12-02-india-bangladesh-6th-jbc",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "SSC",
-        "DEFENCE"
-      ],
-      "subject": "International Relations",
-      "importance": "medium",
-      "source": {
-        "name": "GKToday",
-        "url": "https://www.gktoday.in/daily-current-affairs-quiz-december-3-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "6th India–Bangladesh Joint Boundary Conference Held in New Delhi",
-          "bullets": [
-            "India and Bangladesh held the 6th Joint Boundary Conference (JBC) from 2–4 December 2026 at Sushma Swaraj Bhawan, New Delhi.",
-            "A 15-member Bangladeshi delegation led by A.R.M. Khalequzzaman participated in the talks.",
-            "The conference reviews land boundary surveys, demarcation, and shared-border coordination."
-          ],
-          "static_gk": "India shares its longest international land border (4,096.7 km) with Bangladesh across five states: WB, Assam, Meghalaya, Tripura, and Mizoram."
-        },
-        "hi": {
-          "headline": "6वां भारत-बांग्लादेश संयुक्त सीमा सम्मेलन नई दिल्ली में आयोजित",
-          "bullets": [
-            "भारत और बांग्लादेश ने 2–4 दिसंबर 2026 को सुषमा स्वराज भवन, नई दिल्ली में 6वां संयुक्त सीमा सम्मेलन (JBC) आयोजित किया।",
-            "ए.आर.एम. खलेकुज्जमां के नेतृत्व में 15-सदस्यीय बांग्लादेशी प्रतिनिधिमंडल ने भाग लिया।",
-            "सम्मेलन में भूमि सीमा सर्वेक्षण और साझा सीमा समन्वय मुद्दों पर चर्चा हुई।"
-          ],
-          "static_gk": "भारत अपनी सबसे लंबी अंतर्राष्ट्रीय स्थलीय सीमा (4,096.7 किमी) बांग्लादेश के साथ पांच राज्यों (प. बंगाल, असम, मेघालय, त्रिपुरा, मिजोरम) में साझा करता है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "Where was the 6th India–Bangladesh Joint Boundary Conference held in December 2026?",
-          "options": [
-            "Dhaka",
-            "Kolkata",
-            "New Delhi",
-            "Agartala"
-          ],
-          "correct_index": 2,
-          "explanation": "The 6th India–Bangladesh Joint Boundary Conference was held at Sushma Swaraj Bhawan in New Delhi from 2–4 December 2026."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में 6वां भारत-बांग्लादेश संयुक्त सीमा सम्मेलन कहाँ आयोजित किया गया?",
-          "options": [
-            "ढाका",
-            "कोलकाता",
-            "नई दिल्ली",
-            "अगरतला"
-          ],
-          "correct_index": 2,
-          "explanation": "6वां भारत-बांग्लादेश संयुक्त सीमा सम्मेलन 2–4 दिसंबर 2026 को सुषमा स्वराज भवन, नई दिल्ली में आयोजित हुआ।"
-        }
-      }
-    },
-    {
-      "serial_no": 78,
-      "id": "2026-12-02-deepor-beel-esz-assam",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "STATE_PCS",
-        "SSC",
-        "RAILWAYS"
-      ],
-      "subject": "Environment",
-      "importance": "high",
-      "source": {
-        "name": "NDTV / MoEFCC",
-        "url": "https://www.ndtv.com/india-news/assams-deepor-beel-wildlife-sanctuary-gets-eco-sensitive-zone-mining-construction-to-be-curbed-12416695"
-      },
-      "content": {
-        "en": {
-          "headline": "Centre Notifies 38.9 sq km Eco-Sensitive Zone Around Assam's Deepor Beel",
-          "bullets": [
-            "MoEFCC notified a 38.9 sq km Eco-Sensitive Zone (ESZ) around Deepor Beel Wildlife Sanctuary near Guwahati, Assam.",
-            "Deepor Beel is Assam's only Ramsar wetland site, occupying a former southern channel of the Brahmaputra.",
-            "The notification prohibits commercial mining, quarrying, and new hotels/resorts within 1 km, while Assam must prepare a Zonal Master Plan within 2 years."
-          ],
-          "static_gk": "Eco-Sensitive Zones (ESZs) are notified by MoEFCC under the Environment (Protection) Act, 1986 to act as shock absorbers around protected areas."
-        },
-        "hi": {
-          "headline": "केंद्र ने असम के दीपोर बील के चारों ओर 38.9 वर्ग किमी का इको-सेंसिटिव ज़ोन अधिसूचित किया",
-          "bullets": [
-            "MoEFCC ने गुवाहाटी (असम) के दीपोर बील वन्यजीव अभयारण्य के चारों ओर 38.9 वर्ग किमी क्षेत्र को इको-सेंसिटिव ज़ोन (ESZ) घोषित किया।",
-            "दीपोर बील असम की एकमात्र रामसर आर्द्रभूमि है।",
-            "इसके तहत वाणिज्यिक खनन और 1 किमी के भीतर नए होटल/रिसॉर्ट पर रोक रहेगी और असम को 2 साल में ज़ोनल मास्टर प्लान बनाना होगा।"
-          ],
-          "static_gk": "इको-सेंसिटिव ज़ोन (ESZ) पर्यावरण (संरक्षण) अधिनियम, 1986 के तहत संरक्षित क्षेत्रों के चारों ओर बफर ज़ोन के रूप में अधिसूचित किए जाते हैं।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "UPSC",
-        "en": {
-          "question": "Deepor Beel, around which a 38.9 sq km Eco-Sensitive Zone was notified in December 2026, is the only Ramsar site of which Indian state?",
-          "options": [
-            "Manipur",
-            "Assam",
-            "Tripura",
-            "Meghalaya"
-          ],
-          "correct_index": 1,
-          "explanation": "Deepor Beel Wildlife Sanctuary near Guwahati is Assam's only Ramsar wetland site."
-        },
-        "hi": {
-          "question": "दीपोर बील, जिसके चारों ओर दिसंबर 2026 में 38.9 वर्ग किमी का इको-सेंसिटिव ज़ोन अधिसूचित किया गया, किस राज्य की एकमात्र रामसर साइट है?",
-          "options": [
-            "मणिपुर",
-            "असम",
-            "त्रिपुरा",
-            "मेघालय"
-          ],
-          "correct_index": 1,
-          "explanation": "गुवाहाटी के पास स्थित दीपोर बील वन्यजीव अभयारण्य असम की एकमात्र रामसर आर्द्रभूमि है।"
-        }
-      }
-    },
-    {
-      "serial_no": 79,
-      "id": "2026-12-02-crisil-india-fy27-gdp",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "BANKING",
-        "SSC"
-      ],
-      "subject": "Economy",
-      "importance": "medium",
-      "source": {
-        "name": "AffairsCloud / InsightsIAS",
-        "url": "https://affairscloud.com/current-affairs-3-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "CRISIL Upgrades India's FY27 GDP Growth Forecast to 7.3%",
-          "bullets": [
-            "CRISIL Ratings raised India's FY27 real GDP growth estimate by 30 bps from 7.0% to 7.3%.",
-            "It projected India's nominal GDP growth at around 13.5% in FY27 compared with 8.6% in FY26.",
-            "CRISIL noted that strong first-half momentum may moderate slightly due to inflation and weather risks."
-          ],
-          "static_gk": "CRISIL (established 1987, HQ Mumbai) was India's first credit rating agency; it is majority-owned by S&P Global."
-        },
-        "hi": {
-          "headline": "क्रिसिल (CRISIL) ने FY27 के लिए भारत की GDP वृद्धि का अनुमान बढ़ाकर 7.3% किया",
-          "bullets": [
-            "क्रिसिल रेटिंग्स ने FY27 के लिए भारत की वास्तविक GDP वृद्धि का अनुमान 30 bps बढ़ाकर 7.0% से 7.3% कर दिया।",
-            "FY27 में भारत की नॉमिनल GDP वृद्धि लगभग 13.5% रहने का अनुमान लगाया गया है।",
-            "पहली छमाही के मजबूत प्रदर्शन के बाद दूसरी छमाही में महंगाई और मौसम के जोखिमों पर सतर्कता जताई गई।"
-          ],
-          "static_gk": "क्रिसिल (स्थापना 1987, मुख्यालय मुंबई) भारत की पहली क्रेडिट रेटिंग एजेंसी थी।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "BANKING",
-        "en": {
-          "question": "What is CRISIL's revised FY27 real GDP growth forecast for India announced in December 2026?",
-          "options": [
-            "7.0%",
-            "7.1%",
-            "7.3%",
-            "7.6%"
-          ],
-          "correct_index": 2,
-          "explanation": "CRISIL raised India's FY27 real GDP growth forecast by 30 basis points from 7.0% to 7.3%."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में क्रिसिल (CRISIL) द्वारा घोषित FY27 के लिए भारत की संशोधित वास्तविक GDP वृद्धि दर क्या है?",
-          "options": [
-            "7.0%",
-            "7.1%",
-            "7.3%",
-            "7.6%"
-          ],
-          "correct_index": 2,
-          "explanation": "क्रिसिल ने FY27 के लिए भारत की वास्तविक GDP वृद्धि का अनुमान 30 bps बढ़ाकर 7.3% कर दिया।"
-        }
-      }
-    },
-    {
-      "serial_no": 80,
-      "id": "2026-12-02-anini-astro-tourism-observatory",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "SSC",
-        "RAILWAYS",
-        "UPSC",
-        "STATE_PCS"
-      ],
-      "subject": "Science & Tourism",
-      "importance": "medium",
-      "source": {
-        "name": "InsightsIAS / AffairsCloud",
-        "url": "https://www.insightsonindia.com/2026/12/02/upsc-current-affairs-2-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "Northeast India's First Public Astro-Tourism Observatory Opens at Anini, Arunachal Pradesh",
-          "bullets": [
-            "Northeast India's first dedicated public astro-tourism observatory was inaugurated at Anini in Arunachal Pradesh's Dibang Valley district.",
-            "Its pristine dark skies and low light pollution make Dibang Valley ideal for stargazing and astronomy education.",
-            "It promotes eco-tourism and local livelihoods in India's frontier Himalayan region."
-          ],
-          "static_gk": "Hanle Dark Sky Reserve in Ladakh (notified 2022) was India's first Dark Sky Reserve; Dibang Valley is India's least densely populated district."
-        },
-        "hi": {
-          "headline": "पूर्वोत्तर भारत की पहली सार्वजनिक एस्ट्रो-टूरिज्म वेधशाला अरुणाचल प्रदेश के अनिनी में शुरू",
-          "bullets": [
-            "अरुणाचल प्रदेश के दिबांग वैली जिले के अनिनी में पूर्वोत्तर भारत की पहली सार्वजनिक एस्ट्रो-टूरिज्म वेधशाला का उद्घाटन हुआ।",
-            "न्यूनतम प्रकाश प्रदूषण के कारण यह क्षेत्र खगोल विज्ञान शिक्षा और स्टारगेजिंग के लिए आदर्श है।",
-            "यह सीमावर्ती हिमालयी क्षेत्र में सतत इको-टूरिज्म को बढ़ावा देगी।"
-          ],
-          "static_gk": "लद्दाख स्थित हानले डार्क स्काई रिजर्व (2022) भारत का पहला डार्क स्काई रिजर्व था; दिबांग वैली भारत का सबसे कम जनसंख्या घनत्व वाला जिला है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "In which state was Northeast India's first public astro-tourism observatory inaugurated at Anini (Dibang Valley) in December 2026?",
-          "options": [
-            "Sikkim",
-            "Arunachal Pradesh",
-            "Meghalaya",
-            "Nagaland"
-          ],
-          "correct_index": 1,
-          "explanation": "Northeast India's first public astro-tourism observatory was inaugurated at Anini in Dibang Valley, Arunachal Pradesh."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में पूर्वोत्तर भारत की पहली सार्वजनिक एस्ट्रो-टूरिज्म वेधशाला अनिनी (दिबांग वैली) में किस राज्य में खोली गई?",
-          "options": [
-            "सिक्किम",
-            "अरुणाचल प्रदेश",
-            "मेघालय",
-            "नागालैंड"
-          ],
-          "correct_index": 1,
-          "explanation": "यह वेधशाला अरुणाचल प्रदेश के दिबांग वैली जिले के अनिनी में उद्घाटित की गई।"
-        }
-      }
-    },
-    {
-      "serial_no": 81,
-      "id": "2026-12-02-27th-hornbill-festival-nagaland",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "SSC",
-        "RAILWAYS",
-        "CUET",
-        "UPSC"
-      ],
-      "subject": "Art & Culture",
-      "importance": "medium",
-      "source": {
-        "name": "SelectionWay",
-        "url": "https://selectionway.com/daily-affairs/2026-12-02/"
-      },
-      "content": {
-        "en": {
-          "headline": "27th Hornbill Festival Celebrated in Nagaland; President Murmu Attends",
-          "bullets": [
-            "The 27th edition of the Hornbill Festival ('Festival of Festivals') was celebrated at Kisama Heritage Village near Kohima, Nagaland (1–10 Dec 2026).",
-            "President Droupadi Murmu inaugurated the celebrations showcasing the heritage of Nagaland's 17 major Naga tribes.",
-            "It coincides with Nagaland Statehood Day (1 December 1963)."
-          ],
-          "static_gk": "Nagaland became India's 16th state on 1 December 1963 via the 13th Constitutional Amendment Act, 1962 (Article 371A)."
-        },
-        "hi": {
-          "headline": "नागालैंड में 27वां हॉर्नबिल महोत्सव आयोजित; राष्ट्रपति द्रौपदी मुर्मू ने किया उद्घाटन",
-          "bullets": [
-            "कोहिमा (नागालैंड) के पास किसामा हेरिटेज विलेज में 1–10 दिसंबर 2026 तक 27वां हॉर्नबिल महोत्सव ('त्योहारों का त्योहार') मनाया गया।",
-            "राष्ट्रपति द्रौपदी मुर्मू ने नागा जनजातियों की सांस्कृतिक विरासत को दर्शाने वाले इस उत्सव का उद्घाटन किया।",
-            "यह 1 दिसंबर को नागालैंड राज्य स्थापना दिवस के साथ शुरू होता है।"
-          ],
-          "static_gk": "1 दिसंबर 1963 को 13वें संविधान संशोधन (अनुच्छेद 371A) के तहत नागालैंड भारत का 16वां राज्य बना था।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "At which heritage village near Kohima is Nagaland's annual Hornbill Festival (27th edition in Dec 2026) held?",
-          "options": [
-            "Mawlynnong",
-            "Kisama",
-            "Ziro",
-            "Majuli"
-          ],
-          "correct_index": 1,
-          "explanation": "The Hornbill Festival is held annually from 1–10 December at Kisama Heritage Village near Kohima, Nagaland."
-        },
-        "hi": {
-          "question": "नागालैंड का वार्षिक हॉर्नबिल महोत्सव (27वां संस्करण, दिसंबर 2026) कोहिमा के पास किस हेरिटेज विलेज में आयोजित होता है?",
-          "options": [
-            "मावलिननॉन्ग",
-            "किसामा",
-            "ज़ीरो",
-            "माजुली"
-          ],
-          "correct_index": 1,
-          "explanation": "हॉर्नबिल महोत्सव प्रतिवर्ष 1–10 दिसंबर को कोहिमा के पास किसामा हेरिटेज विलेज में आयोजित होता है।"
-        }
-      }
-    },
-    {
-      "serial_no": 82,
-      "id": "2026-12-01-world-aids-day-62nd-bsf-day",
-      "published_date": "2026-12-01",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "SSC",
-        "RAILWAYS",
-        "DEFENCE",
-        "BANKING"
-      ],
-      "subject": "Important Days",
-      "importance": "high",
-      "source": {
-        "name": "AffairsCloud / InsightsIAS",
-        "url": "https://affairscloud.com/current-affairs-1-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "December 1: World AIDS Day 2026 & 62nd BSF Raising Day Observed",
-          "bullets": [
-            "World AIDS Day 2026 (Dec 1) marked 40 years since India detected its first HIV cases in Chennai (1986), anchored on 'Ending AIDS Starts with Access'.",
-            "India's adult HIV prevalence has fallen from 0.55% (2000) to 0.20%.",
-            "1 December 2026 also marked the 62nd Raising Day of the Border Security Force (BSF, est. 1 Dec 1965), the world's largest border-guarding force (6,386 km)."
-          ],
-          "static_gk": "BSF guards India's borders with Pakistan and Bangladesh under the Ministry of Home Affairs; its motto is 'Jeevan Paryant Kartavya' (Duty Unto Death)."
-        },
-        "hi": {
-          "headline": "1 दिसंबर: विश्व एड्स दिवस 2026 और 62वां BSF स्थापना दिवस मनाया गया",
-          "bullets": [
-            "विश्व एड्स दिवस 2026 (1 दिसंबर) भारत में 1986 (चेन्नई) में पहले HIV मामले की पहचान के 40 वर्ष पूरे होने का प्रतीक है (भारत थीम: 'एंडिंग एड्स स्टार्ट्स विद एक्सेस')।",
-            "भारत में वयस्क HIV प्रसार 0.55% (2000) से घटकर 0.20% रह गया है।",
-            "1 दिसंबर 2026 को सीमा सुरक्षा बल (BSF, स्थापना 1 दिसंबर 1965) का 62वां स्थापना दिवस भी मनाया गया।"
-          ],
-          "static_gk": "BSF गृह मंत्रालय के अधीन पाकिस्तान और बांग्लादेश सीमा की रक्षा करता है; इसका आदर्श वाक्य 'जीवन पर्यन्त कर्तव्य' है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "Which edition of the Border Security Force (BSF) Raising Day was observed on 1 December 2026?",
-          "options": [
-            "59th",
-            "60th",
-            "62nd",
-            "65th"
-          ],
-          "correct_index": 2,
-          "explanation": "Established on 1 December 1965, the Border Security Force observed its 62nd Raising Day on 1 December 2026."
-        },
-        "hi": {
-          "question": "1 दिसंबर 2026 को सीमा सुरक्षा बल (BSF) का कौन-सा स्थापना दिवस मनाया गया?",
-          "options": [
-            "59वां",
-            "60वां",
-            "62वां",
-            "65वां"
-          ],
-          "correct_index": 2,
-          "explanation": "1 दिसंबर 1965 को स्थापित सीमा सुरक्षा बल (BSF) ने 1 दिसंबर 2026 को अपना 62वां स्थापना दिवस मनाया।"
         }
       }
     }
