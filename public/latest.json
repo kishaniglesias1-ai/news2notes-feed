@@ -4,6 +4,203 @@
   "total_cards": 150,
   "cards": [
     {
+      "serial_no": 175,
+      "id": "n2n-2026-12-23-0175",
+      "published_date": "2026-12-23",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/former-mea-spokesperson-permanent-representative-of-india-in-un-arindam-bagchi-named-next-high-commissioner-to-sri-lanka/article71846584.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Arindam Bagchi Appointed as India's Next High Commissioner to Sri Lanka",
+          "bullets": [
+            "Arindam Bagchi has been appointed as India's next High Commissioner to Sri Lanka.",
+            "He previously served as the spokesperson for the Ministry of External Affairs and India's envoy to the UN in Geneva.",
+            "The appointment follows India's diplomatic practice of deploying senior officers to neighbouring capitals such as Dhaka and Nepal."
+          ],
+          "static_gk": "Diplomatic representatives exchanged between Commonwealth member nations are designated as 'High Commissioners' rather than 'Ambassadors'. The United Nations Office at Geneva (UNOG) was established in 1946 in Switzerland."
+        },
+        "hi": {
+          "headline": "अरिंदम बागची श्रीलंका में भारत के अगले उच्चायुक्त नियुक्त",
+          "bullets": [
+            "अरिंदम बागची को श्रीलंका में भारत का अगला उच्चायुक्त नियुक्त किया गया है।",
+            "वह इससे पहले विदेश मंत्रालय के प्रवक्ता और जिनेवा में संयुक्त राष्ट्र में भारत के स्थायी प्रतिनिधि रह चुके हैं।",
+            "यह नियुक्ति ढाका और नेपाल जैसे पड़ोसी देशों में वरिष्ठ राजनयिक अधिकारियों को भेजने की भारत की नीति के अनुरूप है।"
+          ],
+          "static_gk": "राष्ट्रमंडल (Commonwealth) देशों के बीच आदान-प्रदान किए जाने वाले राजनयिक प्रतिनिधियों को 'राजदूत' के बजाय 'उच्चायुक्त' कहा जाता है। जिनेवा स्थित संयुक्त राष्ट्र कार्यालय स्विट्जरलैंड में स्थित है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking & CUET",
+        "en": {
+          "question": "Who among the following has been appointed as India's next High Commissioner to Sri Lanka?",
+          "options": [
+            "Arindam Bagchi",
+            "Randhir Jaiswal",
+            "Vikas Swarup",
+            "Indra Mani Pandey"
+          ],
+          "correct_index": 0,
+          "explanation": "Former MEA spokesperson and India's envoy to the UN in Geneva, Arindam Bagchi, has been appointed as India's next High Commissioner to Sri Lanka."
+        },
+        "hi": {
+          "question": "निम्नलिखित में से किसे श्रीलंका में भारत के अगले उच्चायुक्त के रूप में नियुक्त किया गया है?",
+          "options": [
+            "अरिंदम बागची",
+            "रणधीर जायसवाल",
+            "विकास स्वरूप",
+            "इंद्र मणि पांडे"
+          ],
+          "correct_index": 0,
+          "explanation": "विदेश मंत्रालय के पूर्व प्रवक्ता और जिनेवा में संयुक्त राष्ट्र में भारत के प्रतिनिधि रहे अरिंदम बागची को श्रीलंका में भारत का नया उच्चायुक्त नियुक्त किया गया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 176,
+      "id": "n2n-2026-12-23-0176",
+      "published_date": "2026-12-23",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "DEFENCE"
+      ],
+      "subject": "Defence & Security",
+      "importance": "HIGH",
+      "level": "BASIC",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/defence-ministry-signs-contract-with-bel-for-two-shakti-electronic-warfare-systems-for-navy/article71845923.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Defence Ministry Signs Contract with BEL for Shakti Electronic Warfare Systems",
+          "bullets": [
+            "The Ministry of Defence signed a contract with Bharat Electronics Limited (BEL) to procure two Shakti electronic warfare systems.",
+            "These advanced Shakti systems will be integrated into Indian Navy warships to boost combat effectiveness and operational readiness.",
+            "The Shakti electronic warfare systems have been indigenously designed, developed, and manufactured to strengthen self-reliance in defence production."
+          ],
+          "static_gk": "Bharat Electronics Limited (BEL) is a Navratna Public Sector Enterprise established in 1954, headquartered in Bengaluru, Karnataka. Indian Navy Day is celebrated annually on December 4."
+        },
+        "hi": {
+          "headline": "रक्षा मंत्रालय ने शक्ति इलेक्ट्रॉनिक वॉरफेयर सिस्टम के लिए BEL के साथ समझौता किया",
+          "bullets": [
+            "रक्षा मंत्रालय ने भारतीय नौसेना के लिए दो शक्ति इलेक्ट्रॉनिक वॉरफेयर सिस्टम खरीदने हेतु भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL) के साथ एक अनुबंध पर हस्ताक्षर किए।",
+            "ये उन्नत शक्ति प्रणालियाँ युद्धपोतों की रक्षात्मक क्षमताओं और युद्ध प्रभावशीलता को बढ़ाने के लिए भारतीय नौसेना के जहाजों पर तैनात की जाएंगी।",
+            "यह शक्ति इलेक्ट्रॉनिक वॉरफेयर प्रणाली रक्षा उत्पादन में आत्मनिर्भरता को बढ़ावा देने के लिए स्वदेशी रूप से डिजाइन, विकसित और निर्मित की गई है।"
+          ],
+          "static_gk": "भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL) एक नवरत्न सार्वजनिक क्षेत्र का उपक्रम है जिसकी स्थापना 1954 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है। भारतीय नौसेना दिवस प्रतिवर्ष 4 दिसंबर को मनाया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "EASY",
+        "target_exam": "SSC / Defence",
+        "en": {
+          "question": "Which public sector enterprise signed a contract with the Ministry of Defence to supply the 'Shakti' Electronic Warfare systems for the Indian Navy?",
+          "options": [
+            "Bharat Electronics Limited (BEL)",
+            "Hindustan Aeronautics Limited (HAL)",
+            "Bharat Dynamics Limited (BDL)",
+            "Mazagon Dock Shipbuilders Limited (MDL)"
+          ],
+          "correct_index": 0,
+          "explanation": "The Ministry of Defence signed a contract with Bharat Electronics Limited (BEL) for the procurement of two indigenously developed Shakti electronic warfare systems for Indian Navy warships."
+        },
+        "hi": {
+          "question": "भारतीय नौसेना के लिए 'शक्ति' इलेक्ट्रॉनिक वॉरफेयर सिस्टम की आपूर्ति हेतु रक्षा मंत्रालय ने किस सार्वजनिक क्षेत्र के उपक्रम के साथ अनुबंध पर हस्ताक्षर किए?",
+          "options": [
+            "भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL)",
+            "हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL)",
+            "भारत डायनामिक्स लिमिटेड (BDL)",
+            "मझगांव डॉक शिपबिल्डर्स लिमिटेड (MDL)"
+          ],
+          "correct_index": 0,
+          "explanation": "रक्षा मंत्रालय ने भारतीय नौसेना के युद्धपोतों के लिए दो स्वदेशी रूप से विकसित शक्ति इलेक्ट्रॉनिक वॉरफेयर सिस्टम प्राप्त करने के लिए भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL) के साथ एक समझौते पर हस्ताक्षर किए।"
+        }
+      }
+    },
+    {
+      "serial_no": 177,
+      "id": "n2n-2026-12-23-0177",
+      "published_date": "2026-12-23",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/bank-loan-write-offs-fell-to-five-year-low-of-136-lakh-crore-in-2025-26-even-as-recoveries-rose/article71844204.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Bank Loan Write-offs Fall to Five-Year Low in 2025-26",
+          "bullets": [
+            "Scheduled commercial bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in the 2025-26 financial year.",
+            "Data presented in Parliament indicates that public sector banks are leading the improvement with declining write-offs.",
+            "The overall recovery of bad loans by banks also witnessed a significant increase during the same financial period."
+          ],
+          "static_gk": "Public sector banks in India are regulated by the Reserve Bank of India under the Banking Regulation Act, 1949."
+        },
+        "hi": {
+          "headline": "वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने की राशि पांच साल के निचले स्तर पर",
+          "bullets": [
+            "वित्त वर्ष 2025-26 में अनुसूचित वाणिज्यिक बैंकों के ऋण बट्टे खाते (write-offs) में डालने की राशि घटकर ₹1.36 लाख करोड़ के पांच साल के निचले स्तर पर आ गई।",
+            "संसद में प्रस्तुत आंकड़ों से पता चलता है कि सार्वजनिक क्षेत्र के बैंक बट्टे खाते में कम राशि डालने के मामले में सुधार का नेतृत्व कर रहे हैं।",
+            "समान वित्तीय अवधि के दौरान बैंकों द्वारा डूबे हुए कर्ज (bad loans) की कुल वसूली में भी उल्लेखनीय वृद्धि दर्ज की गई।"
+          ],
+          "static_gk": "भारत में सार्वजनिक क्षेत्र के बैंकों को बैंकिंग विनियमन अधिनियम, 1949 के तहत भारतीय रिजर्व बैंक द्वारा नियंत्रित किया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking & CUET",
+        "en": {
+          "question": "What was the approximate amount of bank loan write-offs in 2025-26, as per data presented in Parliament?",
+          "options": [
+            "₹1.36 lakh crore",
+            "₹2.50 lakh crore",
+            "₹0.95 lakh crore",
+            "₹3.10 lakh crore"
+          ],
+          "correct_index": 0,
+          "explanation": "Data presented to Parliament showed that bank loan write-offs fell to a five-year low of ₹1.36 lakh crore in the 2025-26 financial year."
+        },
+        "hi": {
+          "question": "संसद में प्रस्तुत आंकड़ों के अनुसार, वर्ष 2025-26 में बैंक ऋण बट्टे खाते (write-offs) में डालने की लगभग राशि कितनी थी?",
+          "options": [
+            "₹1.36 लाख करोड़",
+            "₹2.50 लाख करोड़",
+            "₹0.95 लाख करोड़",
+            "₹3.10 लाख करोड़"
+          ],
+          "correct_index": 0,
+          "explanation": "संसद में प्रस्तुत आंकड़ों से पता चला कि वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने की राशि घटकर ₹1.36 लाख करोड़ के पांच साल के निचले स्तर पर आ गई।"
+        }
+      }
+    },
+    {
       "serial_no": 169,
       "id": "n2n-2026-12-22-0169",
       "published_date": "2026-12-22",
@@ -9453,196 +9650,6 @@
           ],
           "correct_index": 2,
           "explanation": "केंद्रीय मंत्रिमंडल ने 50 GWh BESS और 135 GW नवीकरणीय ऊर्जा निकासी के लिए ₹1,86,405 करोड़ के साथ PM-DHARA को मंजूरी दी।"
-        }
-      }
-    },
-    {
-      "serial_no": 74,
-      "id": "2026-12-02-national-pollution-control-asom-divas",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "SSC",
-        "RAILWAYS",
-        "STATE_PCS"
-      ],
-      "subject": "Important Days",
-      "importance": "medium",
-      "source": {
-        "name": "BankersAdda",
-        "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-2nd-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "December 2: National Pollution Control Day, World Computer Literacy Day & Asom Divas",
-          "bullets": [
-            "National Pollution Control Day (2 Dec) commemorates victims of the 1984 Bhopal Gas Tragedy caused by Methyl Isocyanate (MIC) leak.",
-            "World Computer Literacy Day (2 Dec) was initiated by NIIT in 2001 to bridge the digital divide.",
-            "Asom Divas (Sukapha Divas) honours Chaolung Sukapha, who founded the Ahom Kingdom in Assam in 1228 AD."
-          ],
-          "static_gk": "The Bhopal Gas Tragedy occurred on the night of 2–3 December 1984 at the Union Carbide India Limited pesticide plant; the Environment Protection Act was enacted in 1986 in its aftermath."
-        },
-        "hi": {
-          "headline": "2 दिसंबर: राष्ट्रीय प्रदूषण नियंत्रण दिवस, विश्व कंप्यूटर साक्षरता दिवस और असम दिवस",
-          "bullets": [
-            "राष्ट्रीय प्रदूषण नियंत्रण दिवस (2 दिसंबर) 1984 की भोपाल गैस त्रासदी (मिथाइल आइसोसाइनेट रिसाव) के पीड़ितों की स्मृति में मनाया जाता है।",
-            "विश्व कंप्यूटर साक्षरता दिवस (2 दिसंबर) 2001 में NIIT द्वारा शुरू किया गया था।",
-            "असम दिवस (सुकाफा दिवस) 1228 ई. में अहोम साम्राज्य के संस्थापक चाओलुंग सुकाफा को सम्मानित करता है।"
-          ],
-          "static_gk": "भोपाल गैस त्रासदी 2–3 दिसंबर 1984 की रात यूनियन कार्बाइड संयंत्र में हुई थी, जिसके बाद पर्यावरण संरक्षण अधिनियम, 1986 लागू हुआ।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "RAILWAYS",
-        "en": {
-          "question": "Asom Divas (Sukapha Divas), observed on 2 December, honours Chaolung Sukapha, the founder of which historic dynasty?",
-          "options": [
-            "Chola Dynasty",
-            "Ahom Kingdom",
-            "Pala Dynasty",
-            "Kamarupa Kingdom"
-          ],
-          "correct_index": 1,
-          "explanation": "Asom Divas honours Chaolung Sukapha, who arrived in the Brahmaputra Valley in 1228 AD and founded the Ahom Kingdom."
-        },
-        "hi": {
-          "question": "2 दिसंबर को मनाया जाने वाला असम दिवस (सुकाफा दिवस) किस ऐतिहासिक राजवंश के संस्थापक चाओलुंग सुकाफा को समर्पित है?",
-          "options": [
-            "चोल वंश",
-            "अहोम साम्राज्य",
-            "पाल वंश",
-            "कामरूप साम्राज्य"
-          ],
-          "correct_index": 1,
-          "explanation": "असम दिवस 1228 ई. में अहोम साम्राज्य की स्थापना करने वाले चाओलुंग सुकाफा के सम्मान में मनाया जाता है।"
-        }
-      }
-    },
-    {
-      "serial_no": 75,
-      "id": "2026-12-02-india-uae-200bn-un-water-conf",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "BANKING",
-        "SSC"
-      ],
-      "subject": "International Relations",
-      "importance": "medium",
-      "source": {
-        "name": "InsightsIAS",
-        "url": "https://www.insightsonindia.com/2026/12/02/upsc-current-affairs-2-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "India & UAE Reaffirm $200 Bn Trade Goal by 2032; Abu Dhabi Hosts UN Water Conference",
-          "bullets": [
-            "Marking UAE's 55th Eid Al Etihad (Union Day), India and UAE reaffirmed their target of $200 billion bilateral trade by 2032.",
-            "Both nations expanded cooperation in clean energy, startups, and food-processing logistics.",
-            "UAE and Senegal co-hosted the 2026 UN Water Conference in Abu Dhabi from 8–10 December 2026."
-          ],
-          "static_gk": "India and the UAE signed the Comprehensive Economic Partnership Agreement (CEPA) in February 2022; UAE is India's third-largest trading partner."
-        },
-        "hi": {
-          "headline": "भारत-UAE ने 2032 तक $200 बिलियन व्यापार लक्ष्य दोहराया; अबू धाबी में UN जल सम्मेलन",
-          "bullets": [
-            "UAE के 55वें राष्ट्रीय दिवस पर भारत और UAE ने 2032 तक $200 बिलियन द्विपक्षीय व्यापार लक्ष्य दोहराया।",
-            "दोनों देशों ने स्वच्छ ऊर्जा, स्टार्टअप और खाद्य प्रसंस्करण लॉजिस्टिक्स में सहयोग बढ़ाया।",
-            "UAE और सेनेगल ने 8–10 दिसंबर 2026 को अबू धाबी में 2026 UN जल सम्मेलन की सह-मेजबानी की।"
-          ],
-          "static_gk": "भारत और UAE ने फरवरी 2022 में व्यापक आर्थिक साझेदारी समझौते (CEPA) पर हस्ताक्षर किए थे।"
-        }
-      },
-      "mcq": {
-        "difficulty": "medium",
-        "target_exam": "UPSC",
-        "en": {
-          "question": "Which two countries co-hosted the 2026 UN Water Conference in Abu Dhabi from 8–10 December 2026?",
-          "options": [
-            "India and UAE",
-            "UAE and Senegal",
-            "UAE and Egypt",
-            "Saudi Arabia and Kenya"
-          ],
-          "correct_index": 1,
-          "explanation": "The 2026 UN Water Conference in Abu Dhabi (8–10 December 2026) was co-hosted by the UAE and Senegal."
-        },
-        "hi": {
-          "question": "8–10 दिसंबर 2026 को अबू धाबी में 2026 UN जल सम्मेलन की सह-मेजबानी किन दो देशों ने की?",
-          "options": [
-            "भारत और UAE",
-            "UAE और सेनेगल",
-            "UAE और मिस्र",
-            "सऊदी अरब और केन्या"
-          ],
-          "correct_index": 1,
-          "explanation": "अबू धाबी में 8–10 दिसंबर 2026 को आयोजित 2026 UN जल सम्मेलन की सह-मेजबानी UAE और सेनेगल ने की।"
-        }
-      }
-    },
-    {
-      "serial_no": 76,
-      "id": "2026-12-02-india-q2-fy27-gdp-7-9",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "BANKING",
-        "SSC",
-        "UPSC",
-        "RAILWAYS"
-      ],
-      "subject": "Economy",
-      "importance": "high",
-      "source": {
-        "name": "PIB / MoSPI",
-        "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346202&reg=48&lang=1"
-      },
-      "content": {
-        "en": {
-          "headline": "India's Real GDP Grows 7.9% in Q2 FY27",
-          "bullets": [
-            "MoSPI data confirmed India's real GDP grew by 7.9% in Q2 FY27 (July–September 2026) at constant (2022–23) prices.",
-            "Strong expansion in services, manufacturing, and domestic demand drove the outperformance.",
-            "Following the print, RBI, OECD, CRISIL, and S&P all upgraded India's growth projections."
-          ],
-          "static_gk": "Real GDP adjusts nominal GDP for inflation using a constant base year; MoSPI's National Statistical Office (NSO) compiles quarterly GDP."
-        },
-        "hi": {
-          "headline": "Q2 FY27 में भारत की वास्तविक GDP में 7.9% की वृद्धि दर्ज",
-          "bullets": [
-            "MoSPI के आंकड़ों के अनुसार स्थिर (2022–23) कीमतों पर Q2 FY27 में भारत की वास्तविक GDP 7.9% बढ़ी।",
-            "सेवा क्षेत्र, विनिर्माण और मजबूत घरेलू मांग ने इस वृद्धि को गति दी।",
-            "इन आंकड़ों के बाद RBI, OECD, क्रिसिल और S&P ने भारत के विकास अनुमान बढ़ा दिए।"
-          ],
-          "static_gk": "वास्तविक GDP स्थिर आधार वर्ष पर मुद्रास्फीति को समायोजित करके मापी जाती है; NSO (MoSPI) तिमाही GDP आंकड़े जारी करता है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "BANKING",
-        "en": {
-          "question": "What was India's real GDP growth rate in Q2 FY27 as released by MoSPI?",
-          "options": [
-            "6.8%",
-            "7.3%",
-            "7.9%",
-            "8.4%"
-          ],
-          "correct_index": 2,
-          "explanation": "India's real GDP grew by 7.9% in Q2 FY27 at constant (2022–23) prices according to MoSPI."
-        },
-        "hi": {
-          "question": "MoSPI द्वारा जारी आंकड़ों के अनुसार Q2 FY27 में भारत की वास्तविक GDP वृद्धि दर कितनी रही?",
-          "options": [
-            "6.8%",
-            "7.3%",
-            "7.9%",
-            "8.4%"
-          ],
-          "correct_index": 2,
-          "explanation": "MoSPI के अनुसार स्थिर (2022–23) कीमतों पर Q2 FY27 में भारत की वास्तविक GDP वृद्धि दर 7.9% रही।"
         }
       }
     }

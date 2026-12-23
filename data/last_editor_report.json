@@ -1,207 +1,236 @@
 {
-  "run_at": "2026-12-22T07:44:34+05:30",
-  "candidates": 86,
-  "picked": 9,
-  "published": 6,
-  "gemini_calls": 44,
+  "run_at": "2026-12-23T07:49:04+05:30",
+  "candidates": 150,
+  "picked": 10,
+  "published": 3,
+  "gemini_calls": 49,
   "top_scored": [
     {
       "score": 9.0,
       "level": "ADVANCED",
-      "source": "RBI Press Releases",
-      "title": "34 th Meeting of the FSDC Sub-Committee",
-      "why": "RBI Governor chairs 34th Financial Stability and Development Council sub-committee meeting."
+      "source": "PIB India",
+      "title": "MoSJE Strengthens Educational Empowerment of Scheduled Caste Students through SHRESHTA Scheme",
+      "why": "Key central scheme empowering SC students through education."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
+      "why": "PM launches CM Kamal Yojana during Nari Samman Karyakram."
+    },
+    {
+      "score": 9.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Former MEA spokesperson, India’s envoy to UN in Geneva Arindam Bagchi named next High Commissioner to Sri Lanka",
+      "why": "Senior diplomat Arindam Bagchi appointed India's High Commissioner to Sri Lanka."
     },
     {
       "score": 9.0,
       "level": "BASIC",
       "source": "The Hindu National",
-      "title": "President appoints J. Mishra, Nataraj as Supreme Court judges",
-      "why": "Constitutional appointment bringing Supreme Court to full sanctioned strength."
+      "title": "Defence Ministry signs contract with BEL for two Shakti electronic warfare systems for Navy",
+      "why": "Indigenous defence acquisition contract for Navy electronic warfare system."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
-      "why": "Significant legislative GST reform bills changing arrest powers and prosecution thresholds."
+      "source": "Indian Express India",
+      "title": "Bills to amend GST laws, strengthen anti-doping law among 5 introduced in Parliament",
+      "why": "Introduction of key legislative amendment bills in Parliament."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+      "why": "ISRO tests Gaganyaan splashdown systems for human spaceflight mission"
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "A Daughter's Victory can Transform Society’s Outlook, President Droupadi Murmu says at Khelo India Youth Games 2026 Closing Ceremony",
+      "why": "President addresses Khelo India Youth Games 2026 closing ceremony."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "PRESIDENT OF INDIA GRACES THE CLOSING CEREMONY OF KHELO INDIA YOUTH GAMES",
+      "why": "Closing ceremony of Khelo India Youth Games 2026."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "PROGRESS OF NAMAMI GANGE AND TREATMENT OF POLLUTED RIVER STRETCHES",
-      "why": "Status report on Namami Gange and polluted river stretch treatment."
+      "title": "MoSJE Reinforces Educational Empowerment of Scheduled Caste Students through Post-Matric Scholarship Scheme",
+      "why": "Educational empowerment initiatives under SC Post-Matric Scholarship Scheme."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Ministry of Statistics and Programme Implementation, Government of India, partners with Abdul Latif Jameel Poverty Action Lab South Asia (J-PAL) to Strengthen Data Systems for Evidence-based Policymaking",
-      "why": "MoSPI partners with J-PAL South Asia for evidence-based policymaking."
+      "title": "Advanced manufacturing breakthrough can increase energy density and storage capacity of Lithium-Ion batteries",
+      "why": "Manufacturing breakthrough enhancing Li-ion battery energy density and storage."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "RBI Press Releases",
-      "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-      "why": "RBI issues Directions for secondary market transactions in Government Securities."
+      "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+      "why": "RBI issues consolidated amendment directions on Control Functions for REs."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Only 1% of ‘degraded’ forest land taken up for restoration under Centre’s Green Credit Programme",
-      "why": "Implementation status and low private uptake under Green Credit Programme."
+      "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+      "why": "Jharkhand Assembly rejects proposed 132nd Constitution Amendment Bill."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Home Ministry bars foreigners/OCIs from taking part in anti-government protests",
-      "why": "Major Home Ministry policy regulation governing foreigner and OCI protest participation."
+      "title": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
+      "why": "Karnataka Assembly passes resolution rejecting 132nd Constitution Amendment Bill."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Government seeks Lok Sabha nod to spend additional ₹1.1 lakh crore, mostly on subsidies",
-      "why": "Constitutional process of Supplementary Demands for Grants and major subsidy spending."
+      "title": "Centre and Wildlife Board gives green signal to 2,000 MW Sharavathi Pumped Storage Project",
+      "why": "Wildlife Board approves 2,000 MW Sharavathi Pumped Storage Project."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Parliament Winter Session highlights: Lok Sabha passes the Appropriation Bill before it adjourns for the day",
+      "why": "Key legislative passage of Appropriation Bill and NCT Bill."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Madras High Court strikes down BC reservation for Christian converts",
+      "why": "High Court ruling on constitutionality of BC reservation provision."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu Business/Economy",
-      "title": "Four projects approved under ₹37,500-crore coal gasification scheme",
-      "why": "Major government scheme outlay for national coal gasification projects."
+      "title": "Bank loan write-offs fell to five-year low of ₹1.36 lakh crore in 2025-26 even as recoveries rose",
+      "why": "Parliament data on bank loan write-offs and recoveries."
     },
     {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "MoSJE Strengthens Nationwide Efforts Towards a Drug-Free India through National Action Plan for Drug Demand Reduction",
-      "why": "National Action Plan for Drug Demand Reduction implementation details."
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "280 mobile towers get wildlife panel’s nod in India’s protected areas",
+      "why": "Wildlife clearance for telecom infrastructure in protected ecological zones."
     },
     {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Raksha Mantri holds bilateral talks with his Egyptian counterpart to further bolster multifaceted defence partnership",
-      "why": "Bilateral defence talks held between India and Egypt."
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Centre bars foreigners from protests against govt, curbs OCI activities",
+      "why": "Government policy restricting political activities and protest participation for foreigners/OCI."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Foreigners barred from protests, strikes and marches against government",
+      "why": "Immigration policy revisions barring foreign nationals from political demonstrations."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Trade deals open access to $1 trillion market in labour-intensive sectors: Piyush Goyal in RS",
+      "why": "Impact of Free Trade Agreements on Indian exports and labor sectors."
+    },
+    {
+      "score": 8.0,
       "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "IWAI Reviews Progress of Narmada River Cruise Circuit Connecting Statue of Oneness with Statue of Unity",
-      "why": "IWAI cruise circuit connecting Statue of Oneness and Statue of Unity."
+      "source": "Indian Express India",
+      "title": "Two human skeletons, estimated to be 3,000 years old, found during dig in Tamil Nadu’s Tenkasi",
+      "why": "Significant archaeological excavation revealing 3000-year-old human remains in Tamil Nadu."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Trade deals open access to $1 trillion market in labour-intensive sectors: Piyush Goyal in Rajya Sabha",
+      "why": "Trade deals unlocking market potential for labour-intensive export sectors"
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
-      "why": "Union Home Secretary chairs meeting on Mahanadi water dispute."
+      "source": "PIB India",
+      "title": "POWERS OF PUBLIC REPRESENTATIVES TO REVIEW CENTRALLY SPONSORED SCHEMES",
+      "why": "Oversight powers of public representatives over Centrally Sponsored Schemes."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Karnataka gives statutory recognition to official State flag and emblem",
-      "why": "Statutory recognition of state flag involves key constitutional and federal questions."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Bombay High Court restrains AI platforms from using Shreya Ghoshal’s voice",
-      "why": "Significant judicial ruling on AI misuse, personality rights, and intellectual property."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu Business/Economy",
-      "title": "PMUY LPG refills rise 6.5% to 49.21 crore in FY26",
-      "why": "Official data and performance metrics of flagship Pradhan Mantri Ujjwala Yojana."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Department of Administrative Reforms and Public Grievances- Year End Review 2026",
-      "why": "DARPG year-end review detailing administrative and governance initiatives."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Secretary, Ministry of Tourism, Shri Bhuvnesh Kumar releases report on ‘AI for Tourism: Supporting India’s Inbound Travel Economy’",
-      "why": "Report on AI's impact on India's inbound travel economy."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Year Ender 2026 - Ministry of Cooperation: “Sahkar se Samriddhi”",
-      "why": "Year-end review of key initiatives under Sahkar se Samriddhi."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Shri Jyotiraditya M. Scindia Addresses Press Conference on Telecom Manufacturing Zone at Sanchar Bhawan ahead of the Bhoomi Poojan Ceremony on 24th December in Gwalior",
-      "why": "Announcement of new Telecom Manufacturing Zone in Gwalior."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Madras High Court launches e-services through Arattai mobile app",
-      "why": "High Court e-governance initiative utilizing an indigenous messaging application."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Recent trade deals protect farmer interests and provide new opportunities, says Piyush Goyal",
-      "why": "Protection of sensitive agricultural goods in foreign trade agreements."
-    },
-    {
-      "score": 5.0,
-      "level": "BASIC",
-      "source": "PIB India",
-      "title": "PRESIDENT OF INDIA inaugurates the third edition of Udyan Utsav 2027 at Rashtrapati Nilayam",
-      "why": "Inauguration of Udyan Utsav at Rashtrapati Nilayam."
-    },
-    {
-      "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "2026 Witnessed the Modi Government's 'Reform Express' covering New Milestones, Transforming Governance Through Technology, Citizen-Centric Reforms and Social Empowerment, says Dr Jitendra Singh in a year-end press briefing on achievements of Ministry of Personnel",
-      "why": "Year-end achievements and governance reforms by Ministry of Personnel."
+      "title": "EMPLOYMENT UNDER MGNREGS",
+      "why": "Data and updates on employment generation under MGNREGS."
     }
   ],
   "rejected": [
     {
-      "title": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
+      "title": "MoSJE Strengthens Educational Empowerment of Scheduled Caste Students through SHRESHTA Scheme",
       "reason": "fact check",
       "problems": [
-        "The headline mentions 'Lok Sabha', which is not specified in the source (the source only states 'Parliament').",
-        "Bullet 1 names 'Union Finance Minister Nirmala Sitharaman', but this name/person is not mentioned in the source."
+        "The source does not support the details about CBSE-affiliated private residential schools, admissions into classes 9th and 11th, or the National Entrance Test conducted by NTA (CBSE and NTA are organisations not mentioned in the source)."
       ]
     },
     {
-      "title": "PROGRESS OF NAMAMI GANGE AND TREATMENT OF POLLUTED RIVER STRETCHES",
+      "title": "PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
       "reason": "fact check",
       "problems": [
-        "The source text contains only a title and identical summary ('PROGRESS OF NAMAMI GANGE AND TREATMENT OF POLLUTED RIVER STRETCHES') and does not mention the Ministry of Jal Shakti, project review details, municipal sewage treatment capacity, or state-central coordination mechanisms."
+        "The source does not explicitly mention the name 'Narendra Modi', the state 'Uttar Pradesh', or the specific aims/details of the CM Kamal Yojana (e.g., 'aimed at women's empowerment')."
       ]
     },
     {
-      "title": "Home Ministry bars foreigners/OCIs from taking part in anti-government protests",
+      "title": "Bills to amend GST laws, strengthen anti-doping law among 5 introduced in Parliament",
       "reason": "fact check",
       "problems": [
-        "The headline and bullets contain details about employing, sheltering, and accommodating illegal migrants (and OCIs) which are not mentioned in the source summary. The source only mentions the Ministry barring foreigners/OCIs from anti-government protests and stringent provisions prohibiting individuals from knowingly employing or providing accommodation to illegal migrants, but the card introduces specific expansions such as 'Overseas Citizens of India (OCIs)' in bullet 1 (though present in title) and specific phrasing regarding 'Providing shelter or accommodation' not fully backed or potentially hallucinated beyond the exact source text constraints."
+        "Headline and bullet 1 mention the 'Winter Session', which is not present in the source.",
+        "Bullet 3 mentions 'amending specific Delhi laws', which is not present in the source."
+      ]
+    },
+    {
+      "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+      "reason": "fact check",
+      "problems": [
+        "The headline and bullets introduce specific details about the 'Crew Module Uprighting System (CMUS)', 'post-landing stability', and automatic uprighting that are completely absent from the source, which only mentions that 'ISRO successfully tests Gaganyaan’s splashdown systems'."
+      ]
+    },
+    {
+      "title": "A Daughter's Victory can Transform Society’s Outlook, President Droupadi Murmu says at Khelo India Youth Games 2026 Closing Ceremony",
+      "reason": "fact check",
+      "problems": [
+        "The source title and summary only mention the Khelo India Youth Games 2026 Closing Ceremony and President Droupadi Murmu's statement. The details in bullet 3 about highlighting the achievements of young athletes on a national platform are not mentioned in the source."
+      ]
+    },
+    {
+      "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+      "reason": "fact check",
+      "problems": [
+        "The date 'December 23, 2026' in the bullets is not present in the SOURCE (which only mentions June 10, 2026, and 'today')."
+      ]
+    },
+    {
+      "title": "Centre and Wildlife Board gives green signal to 2,000 MW Sharavathi Pumped Storage Project",
+      "reason": "fact check",
+      "problems": [
+        "The bullet points and static GK mention 'Karnataka', but 'Karnataka' is not explicitly present in the source text.",
+        "The bullets and static GK introduce specific details about grid stability, peak load management, and the Wildlife (Protection) Act, 1972 that are absent from the source."
       ]
     }
   ]
