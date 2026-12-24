@@ -4,6 +4,337 @@
   "total_cards": 150,
   "cards": [
     {
+      "serial_no": 178,
+      "id": "n2n-2026-12-24-0178",
+      "published_date": "2026-12-24",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "RAILWAYS"
+      ],
+      "subject": "Science & Tech",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354311"
+      },
+      "content": {
+        "en": {
+          "headline": "India Deploys 43 Indigenous Supercomputers Under National Supercomputing Mission",
+          "bullets": [
+            "India has successfully deployed 43 indigenous supercomputers across various premier academic and research institutions nationwide.",
+            "The total combined processing capacity of these deployed supercomputing systems has officially reached the 100 Petaflops milestone.",
+            "This landmark development was accomplished under the flagship National Supercomputing Mission to significantly enhance national computing infrastructure."
+          ],
+          "static_gk": "The National Supercomputing Mission (NSM) was launched in 2015 to build a robust grid of supercomputers across India. It is jointly steered by the Department of Science and Technology (DST) and the Ministry of Electronics and Information Technology (MeitY)."
+        },
+        "hi": {
+          "headline": "राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत भारत ने 43 स्वदेशी सुपरकंप्यूटर तैनात किए",
+          "bullets": [
+            "भारत ने देश भर के प्रमुख शैक्षणिक और अनुसंधान संस्थानों में 43 स्वदेशी सुपरकंप्यूटर सफलतापूर्वक तैनात किए हैं।",
+            "इन तैनात सुपरकंप्यूटिंग प्रणालियों की कुल संयुक्त प्रसंस्करण क्षमता आधिकारिक तौर पर 100 पेटालॉप्स के आंकड़े तक पहुंच गई है।",
+            "यह उपलब्धि राष्ट्रीय कम्प्यूटेशनल बुनियादी ढांचे को मजबूत करने के लिए स्थापित राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत हासिल की गई है।"
+          ],
+          "static_gk": "राष्ट्रीय सुपरकंप्यूटिंग मिशन (NSM) की शुरुआत 2015 में देश में सुपरकंप्यूटरों का एक मजबूत ग्रिड बनाने के लिए की गई थी। यह विज्ञान एवं प्रौद्योगिकी विभाग (DST) और इलेक्ट्रॉनिक्स एवं सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा संयुक्त रूप से संचालित है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the National Supercomputing Mission (NSM) in India, consider the following statements:\n1. It is jointly implemented by the Centre for Development of Advanced Computing (C-DAC) and Indian Institute of Science (IISc).\n2. It aims to develop and deploy indigenous supercomputing infrastructure across academic and R&D institutions.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. The National Supercomputing Mission (NSM) is jointly implemented by C-DAC and IISc Bangalore to establish indigenous supercomputing capabilities across academic and R&D institutions in India."
+        },
+        "hi": {
+          "question": "भारत में राष्ट्रीय सुपरकंप्यूटिंग मिशन (NSM) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे प्रगत संगणन विकास केंद्र (C-DAC) और भारतीय विज्ञान संस्थान (IISc) द्वारा संयुक्त रूप से कार्यान्वित किया जाता है।\n2. इसका उद्देश्य शैक्षणिक और अनुसंधान एवं विकास संस्थानों में स्वदेशी सुपरकंप्यूटिंग बुनियादी ढांचे का विकास और तैनाती करना है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। राष्ट्रीय सुपरकंप्यूटिंग मिशन (NSM) को भारत के शैक्षणिक और R&D संस्थानों में स्वदेशी सुपरकंप्यूटिंग क्षमताएं स्थापित करने के लिए C-DAC और IISc बैंगलोर द्वारा संयुक्त रूप से लागू किया गया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 179,
+      "id": "n2n-2026-12-24-0179",
+      "published_date": "2026-12-24",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "GST Bills Proposed to Decriminalise Offences and Ease Compliance Costs",
+          "bullets": [
+            "Finance Minister Nirmala Sitharaman announced new GST Bills aimed at lowering compliance costs and boosting the ease of doing business.",
+            "Key provisions include removing GST officers' powers to arrest tax offenders to reduce harassment.",
+            "The Bills propose raising the prosecution threshold to ₹5 crore and abolishing notices for tax sums below ₹10,000 crore."
+          ],
+          "static_gk": "GST was introduced in India via the 101st Constitutional Amendment Act, 2016, introducing Article 246A. Article 279A governs the constitution and functioning of the GST Council."
+        },
+        "hi": {
+          "headline": "जीएसटी विधेयकों में अनुपालन लागत घटाने और कारोबारी सुगमता बढ़ाने के प्रस्ताव",
+          "bullets": [
+            "केंद्रीय वित्त मंत्री निर्मला सीतारमण ने जीएसटी विधेयकों के तहत कर अनुपालन लागत में कमी और कारोबारी सुगमता का वादा किया है।",
+            "प्रस्तावित प्रावधानों के अनुसार, कर उत्पीड़न रोकने के लिए जीएसटी अधिकारियों से गिरफ्तारी की शक्ति वापस लेने का फैसला किया गया है।",
+            "मुकदमों (अभियोजन) के लिए न्यूनतम कर सीमा बढ़ाकर ₹5 करोड़ की गई है और ₹10,000 करोड़ से कम के कर नोटिस समाप्त किए जाएंगे।"
+          ],
+          "static_gk": "भारत में जीएसटी को 101वें संविधान संशोधन अधिनियम, 2016 द्वारा लागू किया गया था, जिसने अनुच्छेद 246A जोड़ा। संविधान का अनुच्छेद 279A जीएसटी परिषद के गठन का प्रावधान करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Consider the following statements regarding the proposed Goods and Services Tax (GST) reform measures:\n1. The threshold limit for initiating prosecution for tax offences under GST is proposed to be raised to ₹5 crore.\n2. The proposed reforms seek to remove the powers of arrest previously vested with GST officers.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "Both 1 and 2",
+            "1 only",
+            "2 only",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Both statements are correct. The proposed GST amendments aim to boost ease of doing business by removing officers' powers of arrest and raising the prosecution threshold to ₹5 crore."
+        },
+        "hi": {
+          "question": "वस्तु एवं सेवा कर (जीएसटी) सुधार उपायों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. जीएसटी के तहत कर अपराधों के लिए अभियोजन (मुकदमा) शुरू करने की सीमा को बढ़ाकर ₹5 करोड़ करने का प्रस्ताव है।\n2. प्रस्तावित सुधारों के तहत जीएसटी अधिकारियों को दी गई गिरफ्तारी की शक्तियों को समाप्त करने का प्रयास किया गया है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "1 और 2 दोनों",
+            "केवल 1",
+            "केवल 2",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "दोनों कथन सही हैं। प्रस्तावित जीएसटी संशोधनों का उद्देश्य अधिकारियों की गिरफ्तारी शक्तियों को समाप्त करके तथा अभियोजन की सीमा ₹5 करोड़ तक बढ़ाकर कारोबारी सुगमता को बढ़ावा देना है।"
+        }
+      }
+    },
+    {
+      "serial_no": 180,
+      "id": "n2n-2026-12-24-0180",
+      "published_date": "2026-12-24",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "CUET"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-amendments-to-anti-doping-bill/article71850150.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Rajya Sabha Passes Amendments to Anti-Doping Bill",
+          "bullets": [
+            "The Rajya Sabha cleared amendments to the Anti-Doping Bill to strengthen India's sports governance framework.",
+            "Union Sports Minister Mansukh Mandaviya noted that the legislation has been amended three times since 2022.",
+            "These frequent updates reflect changing global paradigms and evolving standards in addressing anti-doping challenges over recent years."
+          ],
+          "static_gk": "India established the National Anti-Doping Agency (NADA) in 2005 as an autonomous body under the Ministry of Youth Affairs and Sports to enforce anti-doping rules in line with World Anti-Doping Agency (WADA) standards."
+        },
+        "hi": {
+          "headline": "राज्य सभा ने डोपिंग रोधी विधेयक के संशोधनों को मंजूरी दी",
+          "bullets": [
+            "राज्य सभा ने भारत के खेल प्रशासन ढांचे को मजबूत करने के लिए राष्ट्रीय डोपिंग रोधी विधेयक में संशोधनों को पारित किया।",
+            "केंद्रीय खेल मंत्री मनसुख मंडाविया के अनुसार, वर्ष 2022 के बाद से इस कानून में तीन बार संशोधन किया जा चुका है।",
+            "ये बदलाव पिछले चार वर्षों में डोपिंग के मुद्दों से निपटने के बदलते वैश्विक दृष्टिकोण और मानकों को दर्शाते हैं।"
+          ],
+          "static_gk": "भारत ने वाडा (WADA) कोड के अनुरूप नियमों को लागू करने के लिए 2005 में युवा कार्यक्रम और खेल मंत्रालय के तहत एक स्वायत्त निकाय के रूप में राष्ट्रीय डोपिंग रोधी एजेंसी (NADA) की स्थापना की थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to anti-doping regulations in India, consider the following statements:\n1. The National Anti-Doping Agency (NADA) functions as an autonomous body under the Ministry of Youth Affairs and Sports.\n2. India is a signatory to the UNESCO International Convention Against Doping in Sport.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "NADA was set up in 2005 under the Ministry of Youth Affairs and Sports. India ratified the UNESCO International Convention Against Doping in Sport, binding the country to align its legal frameworks with WADA regulations."
+        },
+        "hi": {
+          "question": "भारत में डोपिंग रोधी नियमों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. राष्ट्रीय डोपिंग रोधी एजेंसी (NADA) युवा कार्यक्रम और खेल मंत्रालय के तहत एक स्वायत्त निकाय के रूप में कार्य करती है।\n2. भारत खेल में डोपिंग के खिलाफ यूनेस्को (UNESCO) के अंतर्राष्ट्रीय सम्मेलन का हस्ताक्षरकर्ता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "NADA 2005 में खेल मंत्रालय के अंतर्गत स्थापित स्वायत्त संस्था है। भारत यूनेस्को के डोपिंग रोधी अंतर्राष्ट्रीय सम्मेलन का भी हस्ताक्षरकर्ता है, जो राष्ट्रीय नियमों को वाडा कोड के अनुरूप बनाने के लिए बाध्य करता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 181,
+      "id": "n2n-2026-12-24-0181",
+      "published_date": "2026-12-24",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC",
+        "CUET"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "PM Surya Ghar Scheme Covers 75 Lakh Households, Subsidies Cross ₹39,522 Crore",
+          "bullets": [
+            "The PM Surya Ghar scheme has officially reached a major milestone by covering over 75 lakh households nationwide.",
+            "Financial assistance in the form of direct subsidy payouts has surpassed ₹39,522 crore to promote rooftop solar adoption.",
+            "The Ministry of New and Renewable Energy (MNRE) minister announced that one lakh solar installations are now facilitated every five days."
+          ],
+          "static_gk": "India targets 500 GW of non-fossil fuel-based energy capacity by 2030 under its Paris Agreement Climate NDCs. The Ministry of New and Renewable Energy (MNRE) was established as a separate ministry in 2006."
+        },
+        "hi": {
+          "headline": "PM सूर्य घर योजना ने 75 लाख परिवारों को कवर किया, सब्सिडी ₹39,522 करोड़ के पार",
+          "bullets": [
+            "पीएम सूर्य घर योजना के तहत देशभर में 75 लाख से अधिक घरों को कवर करने का महत्वपूर्ण लक्ष्य हासिल किया गया है।",
+            "छत पर सौर प्रणाली को बढ़ावा देने के लिए प्रत्यक्ष सब्सिडी भुगतान का आंकड़ा ₹39,522 करोड़ से अधिक हो गया है।",
+            "नवीन एवं नवीकरणीय ऊर्जा मंत्रालय (MNRE) के अनुसार, वर्तमान में प्रत्येक पांच दिनों में 1 लाख सौर पैनल स्थापनाएं की जा रही हैं।"
+          ],
+          "static_gk": "भारत ने पेरिस समझौते के तहत अपने जलवायु एनडीसी के हिस्से के रूप में 2030 तक 500 गीगावाट गैर-जीवाश्म ऊर्जा क्षमता प्राप्त करने का लक्ष्य रखा है। नवीन एवं नवीकरणीय ऊर्जा मंत्रालय की स्थापना वर्ष 2006 में की गई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Consider the following statements regarding solar energy initiatives in India:\n1. The PM Surya Ghar scheme is implemented by the Ministry of New and Renewable Energy (MNRE).\n2. India aims to achieve 500 GW of non-fossil fuel-based energy capacity by the year 2030.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. The PM Surya Ghar scheme is administered by the Ministry of New and Renewable Energy (MNRE), and India has set a target under its updated NDCs to achieve 500 GW of non-fossil energy capacity by 2030."
+        },
+        "hi": {
+          "question": "भारत में सौर ऊर्जा पहलों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पीएम सूर्य घर योजना का कार्यान्वयन नवीन एवं नवीकरणीय ऊर्जा मंत्रालय (MNRE) द्वारा किया जाता है।\n2. भारत का लक्ष्य वर्ष 2030 तक 500 गीगावाट गैर-जीवाश्म ईंधन आधारित ऊर्जा क्षमता प्राप्त करना है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। पीएम सूर्य घर योजना नवीन एवं नवीकरणीय ऊर्जा मंत्रालय द्वारा कार्यान्वित की जाती है, और भारत ने पेरिस समझौते के तहत 2030 तक 500 गीगावाट गैर-जीवाश्म ऊर्जा क्षमता का लक्ष्य रखा है।"
+        }
+      }
+    },
+    {
+      "serial_no": 182,
+      "id": "n2n-2026-12-24-0182",
+      "published_date": "2026-12-24",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "CUET"
+      ],
+      "subject": "Environment & Ecology",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/data/water-storage-in-major-reservoirs-across-india-nearly-22-below-normal-levels-data/article71846436.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Reservoir Water Storage Across India Drops 22% Below Normal Levels",
+          "bullets": [
+            "Official data reveals that water storage in major reservoirs across India is nearly 22% below normal levels.",
+            "Reservoirs in the Southern states are severely impacted, recording water levels nearly 50% below their normal capacity.",
+            "The significant shortfall highlights critical regional disparities in water availability across different parts of the country."
+          ],
+          "static_gk": "Under Entry 17 of the State List in the Seventh Schedule, water is primarily a state subject, while Entry 56 of the Union List empowers the Union Government to regulate inter-State rivers. The Central Water Commission (CWC), established in 1945, monitors reservoir storage across India."
+        },
+        "hi": {
+          "headline": "भारत भर के प्रमुख जलाशयों में जल भंडारण सामान्य से 22% नीचे गिरा",
+          "bullets": [
+            "आधिकारिक आंकड़ों के अनुसार, भारत के प्रमुख जलाशयों में जल भंडारण का स्तर सामान्य से लगभग 22% कम हो गया है।",
+            "दक्षिण भारतीय राज्यों के जलाशय गंभीर रूप से प्रभावित हुए हैं, जहाँ जल स्तर सामान्य क्षमता से लगभग 50% कम दर्ज किया गया है।",
+            "जल भंडारण में यह भारी गिरावट देश के विभिन्न हिस्सों में जल उपलब्धता की क्षेत्रीय विषमता को उजागर करती है।"
+          ],
+          "static_gk": "सातवीं अनुसूची की राज्य सूची की प्रविष्टि 17 के तहत जल मुख्य रूप से राज्य का विषय है, जबकि संघ सूची की प्रविष्टि 56 केंद्र सरकार को अंतर-राज्यीय नदियों के नियमन का अधिकार देती है। 1945 में स्थापित केंद्रीय जल आयोग (CWC) भारत में जलाशयों के भंडारण की निगरानी करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "ADVANCED",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to constitutional provisions on water governance in India, consider the following statements:\n1. 'Water supplies, irrigation, and canals' falls under Entry 17 of the State List (Seventh Schedule).\n2. 'Regulation and development of inter-State rivers and river valleys' falls under Entry 56 of the Union List.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. Entry 17 of the State List gives states control over water supplies and irrigation, whereas Entry 56 of the Union List empowers Parliament to regulate inter-State rivers and river valleys in the public interest."
+        },
+        "hi": {
+          "question": "भारत में जल शासन से संबंधित संवैधानिक प्रावधानों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. 'जल आपूर्ति, सिंचाई और नहरें' सातवीं अनुसूची की राज्य सूची की प्रविष्टि 17 के अंतर्गत आती हैं।\n2. 'अंतर-राज्यीय नदियों और नदी घाटियों का विनियमन और विकास' संघ सूची की प्रविष्टि 56 के अंतर्गत आता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। राज्य सूची की प्रविष्टि 17 राज्यों को जल आपूर्ति और सिंचाई पर नियंत्रण देती है, जबकि संघ सूची की प्रविष्टि 56 संसद को जनहित में अंतर-राज्यीय नदियों और नदी घाटियों को विनियमित करने का अधिकार देती है।"
+        }
+      }
+    },
+    {
       "serial_no": 175,
       "id": "n2n-2026-12-23-0175",
       "published_date": "2026-12-23",
@@ -9333,323 +9664,6 @@
           ],
           "correct_index": 1,
           "explanation": "मझगांव डॉक शिपबिल्डर्स लिमिटेड (MDL) ने जर्मनी के TKMS के साथ प्रोजेक्ट-75(I) के तहत साझेदारी की है।"
-        }
-      }
-    },
-    {
-      "serial_no": 69,
-      "id": "2026-12-03-global-tech-summit-2026-bhashini",
-      "published_date": "2026-12-03",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "SSC",
-        "CUET"
-      ],
-      "subject": "Summits & Tech",
-      "importance": "medium",
-      "source": {
-        "name": "PIB Delhi",
-        "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345227&reg=6&lang=1"
-      },
-      "content": {
-        "en": {
-          "headline": "10th Global Technology Summit 2026 Held in New Delhi; BHASHINI Highlights Language AI",
-          "bullets": [
-            "The 10th Global Technology Summit (GTS), co-hosted by MEA and Carnegie India, was held from 2–4 December 2026.",
-            "EAM Dr. S. Jaishankar addressed digital sovereignty, AI for the global majority, and online child safety.",
-            "BHASHINI CEO Amitabh Nag emphasised citizen-contributed datasets for building low-resource Indian language AI."
-          ],
-          "static_gk": "BHASHINI (BHASHa INterface for India) is India's National Language Translation Mission under MeitY's Digital India Corporation."
-        },
-        "hi": {
-          "headline": "10वां ग्लोबल टेक्नोलॉजी समिट 2026 नई दिल्ली में आयोजित; BHASHINI ने भाषा AI पर जोर दिया",
-          "bullets": [
-            "विदेश मंत्रालय (MEA) और कार्नेगी इंडिया द्वारा सह-आयोजित 10वां ग्लोबल टेक्नोलॉजी समिट 2–4 दिसंबर 2026 को आयोजित हुआ।",
-            "विदेश मंत्री डॉ. एस. जयशंकर ने डिजिटल संप्रभुता और ग्लोबल साउथ के लिए AI पर विचार रखे।",
-            "BHASHINI के CEO अमिताभ नाग ने भारतीय भाषाओं के AI मॉडल हेतु नागरिक डेटा योगदान पर जोर दिया।"
-          ],
-          "static_gk": "BHASHINI (भाषिणी) MeitY के डिजिटल इंडिया कॉर्पोरेशन के तहत भारत का राष्ट्रीय भाषा अनुवाद मिशन है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "Which organisation co-hosts the annual Global Technology Summit alongside India's Ministry of External Affairs?",
-          "options": [
-            "ORF",
-            "Carnegie India",
-            "NITI Aayog",
-            "NASSCOM"
-          ],
-          "correct_index": 1,
-          "explanation": "The 10th Global Technology Summit (2–4 December 2026) is Carnegie India's flagship event co-hosted with MEA."
-        },
-        "hi": {
-          "question": "भारत के विदेश मंत्रालय के साथ मिलकर वार्षिक ग्लोबल टेक्नोलॉजी समिट की सह-मेजबानी कौन करता है?",
-          "options": [
-            "ORF",
-            "कार्नेगी इंडिया",
-            "नीति आयोग",
-            "NASSCOM"
-          ],
-          "correct_index": 1,
-          "explanation": "10वां ग्लोबल टेक्नोलॉजी समिट (2–4 दिसंबर 2026) विदेश मंत्रालय और कार्नेगी इंडिया द्वारा सह-आयोजित किया गया।"
-        }
-      }
-    },
-    {
-      "serial_no": 70,
-      "id": "2026-12-03-cyberex-2026-hq-ids",
-      "published_date": "2026-12-03",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "DEFENCE",
-        "UPSC",
-        "SSC"
-      ],
-      "subject": "Defence & Cyber",
-      "importance": "medium",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-3-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "Joint National Cyber Exercise 'CyberEx-2026' Held in New Delhi",
-          "bullets": [
-            "Ministry of Defence organised CyberEx-2026 from 30 November to 11 December 2026 in New Delhi under HQ Integrated Defence Staff (HQ IDS).",
-            "It strengthens preparedness against state-sponsored cyberattacks, ransomware, and hybrid threats to defence networks.",
-            "General N. S. Raja Subramani serves as CDS and Air Marshal Tejinder Singh as CISC."
-          ],
-          "static_gk": "HQ Integrated Defence Staff (IDS) was formed in 2001 on Kargil Review Committee recommendations; India also operates the Defence Cyber Agency (DCyA)."
-        },
-        "hi": {
-          "headline": "नई दिल्ली में संयुक्त राष्ट्रीय साइबर अभ्यास 'CyberEx-2026' आयोजित",
-          "bullets": [
-            "रक्षा मंत्रालय ने HQ इंटीग्रेटेड डिफेंस स्टाफ (HQ IDS) के तत्वावधान में नई दिल्ली में 30 नवंबर से 11 दिसंबर 2026 तक CyberEx-2026 आयोजित किया।",
-            "यह रक्षा नेटवर्क के खिलाफ साइबर हमलों, रैंसमवेयर और हाइब्रिड खतरों से निपटने की तैयारी मजबूत करता है।",
-            "जनरल एन. एस. राजा सुब्रमणि वर्तमान में CDS हैं।"
-          ],
-          "static_gk": "HQ इंटीग्रेटेड डिफेंस स्टाफ की स्थापना 2001 में कारगिल समीक्षा समिति की सिफारिश पर हुई थी।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "DEFENCE",
-        "en": {
-          "question": "Under whose aegis was the national-level joint cyber exercise 'CyberEx-2026' conducted in New Delhi?",
-          "options": [
-            "CERT-In",
-            "HQ Integrated Defence Staff (HQ IDS)",
-            "NSCS",
-            "DRDO"
-          ],
-          "correct_index": 1,
-          "explanation": "CyberEx-2026 was organised under the aegis of Headquarters Integrated Defence Staff (HQ IDS) in New Delhi."
-        },
-        "hi": {
-          "question": "नई दिल्ली में राष्ट्रीय स्तर का संयुक्त साइबर अभ्यास 'CyberEx-2026' किसके तत्वावधान में आयोजित किया गया?",
-          "options": [
-            "CERT-In",
-            "HQ इंटीग्रेटेड डिफेंस स्टाफ (HQ IDS)",
-            "NSCS",
-            "DRDO"
-          ],
-          "correct_index": 1,
-          "explanation": "CyberEx-2026 का आयोजन नई दिल्ली में मुख्यालय इंटीग्रेटेड डिफेंस स्टाफ (HQ IDS) के तत्वावधान में किया गया।"
-        }
-      }
-    },
-    {
-      "serial_no": 71,
-      "id": "2026-12-02-toda-embroidery-cluster-nilgiris",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "SSC",
-        "STATE_PCS"
-      ],
-      "subject": "Art & Culture",
-      "importance": "medium",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-5-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "First Toda Embroidery Cluster Inaugurated in The Nilgiris, Tamil Nadu",
-          "bullets": [
-            "On 2 December 2026, Ministry of Tribal Affairs Secretary Ranjana Chopra inaugurated the first Toda Embroidery Cluster in The Nilgiris, Tamil Nadu.",
-            "It preserves the GI-tagged traditional 'Pukhoor' geometric embroidery crafted by Toda tribal women.",
-            "Meanwhile, Pochampally Ikat Cooperative (Telangana) signed an MoU with NEHHDC (Guwahati) on 7 Dec to blend Northeastern Eri silk."
-          ],
-          "static_gk": "The Toda tribe is a Particularly Vulnerable Tribal Group (PVTG) residing in the Nilgiri Hills of Tamil Nadu; Toda embroidery received GI tag in 2013."
-        },
-        "hi": {
-          "headline": "तमिलनाडु के नीलगिरी में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन",
-          "bullets": [
-            "2 दिसंबर 2026 को जनजातीय कार्य मंत्रालय की सचिव रंजना चोपड़ा ने तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया।",
-            "यह टोडा जनजातीय महिलाओं द्वारा की जाने वाली GI-टैग प्राप्त पारंपरिक 'पुखूर' कढ़ाई को संरक्षित करेगा।",
-            "वहीं 7 दिसंबर को पोचमपल्ली इकत ने पूर्वोत्तर के एरी सिल्क के उपयोग हेतु NEHHDC गुवाहाटी से MoU किया।"
-          ],
-          "static_gk": "टोडा जनजाति तमिलनाडु की नीलगिरी पहाड़ियों में निवास करने वाला एक PVTG समुदाय है; टोडा कढ़ाई को 2013 में GI टैग मिला था।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "UPSC",
-        "en": {
-          "question": "In which district of Tamil Nadu was India's first Toda Embroidery Cluster inaugurated on 2 December 2026?",
-          "options": [
-            "Coimbatore",
-            "The Nilgiris",
-            "Madurai",
-            "Thanjavur"
-          ],
-          "correct_index": 1,
-          "explanation": "India's first Toda Embroidery Cluster was inaugurated in The Nilgiris district of Tamil Nadu on 2 December 2026."
-        },
-        "hi": {
-          "question": "2 दिसंबर 2026 को भारत के पहले टोडा कढ़ाई क्लस्टर का उद्घाटन तमिलनाडु के किस जिले में किया गया?",
-          "options": [
-            "कोयंबटूर",
-            "नीलगिरी",
-            "मदुरै",
-            "तंजावुर"
-          ],
-          "correct_index": 1,
-          "explanation": "भारत के पहले टोडा कढ़ाई क्लस्टर का उद्घाटन तमिलनाडु के नीलगिरी जिले में किया गया।"
-        }
-      }
-    },
-    {
-      "serial_no": 72,
-      "id": "2026-12-02-rapp8-700mw-criticality",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "SSC",
-        "RAILWAYS",
-        "STATE_PCS"
-      ],
-      "subject": "Science & Energy",
-      "importance": "high",
-      "source": {
-        "name": "SelectionWay / Jobsme",
-        "url": "https://selectionway.com/daily-affairs/2026-12-02/"
-      },
-      "content": {
-        "en": {
-          "headline": "RAPP-8 Achieves First Criticality — India's 4th Indigenous 700 MW PHWR",
-          "bullets": [
-            "Controlled nuclear fission chain reaction (first criticality) began in RAPP-8 at Rawatbhata, Rajasthan in December 2026.",
-            "It is India's fourth indigenous 700 MW Pressurised Heavy Water Reactor (PHWR), operated by NPCIL.",
-            "The previous three 700 MW units are KAPP-3, KAPP-4 (Kakrapar, Gujarat), and RAPP-7 (Rawatbhata)."
-          ],
-          "static_gk": "PHWRs use natural uranium as fuel and heavy water (D2O) as both moderator and coolant; NPCIL operates under the Department of Atomic Energy."
-        },
-        "hi": {
-          "headline": "रावतभाटा के RAPP-8 ने पहली क्रिटिकैलिटी हासिल की — भारत का चौथा स्वदेशी 700 MW रिएक्टर",
-          "bullets": [
-            "दिसंबर 2026 में राजस्थान के रावतभाटा स्थित RAPP-8 में नियंत्रित परमाणु विखंडन श्रृंखला अभिक्रिया (पहली क्रिटिकैलिटी) शुरू हुई।",
-            "यह NPCIL द्वारा संचालित भारत का चौथा स्वदेशी 700 MW प्रेशराइज्ड हेवी वाटर रिएक्टर (PHWR) है।",
-            "इससे पहले काकरापार (KAPP-3, 4) और रावतभाटा (RAPP-7) में तीन 700 MW इकाइयां चालू हो चुकी हैं।"
-          ],
-          "static_gk": "PHWR में प्राकृतिक यूरेनियम ईंधन के रूप में और भारी जल (D2O) मंदक एवं शीतलक दोनों के रूप में उपयोग होता है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "In which state is RAPP-8, India's fourth indigenous 700 MW Pressurised Heavy Water Reactor that achieved criticality in December 2026, located?",
-          "options": [
-            "Gujarat",
-            "Rajasthan",
-            "Tamil Nadu",
-            "Maharashtra"
-          ],
-          "correct_index": 1,
-          "explanation": "RAPP-8 (Rajasthan Atomic Power Project Unit 8) is located at Rawatbhata in Rajasthan."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में क्रिटिकैलिटी हासिल करने वाला भारत का चौथा स्वदेशी 700 MW रिएक्टर RAPP-8 किस राज्य में स्थित है?",
-          "options": [
-            "गुजरात",
-            "राजस्थान",
-            "तमिलनाडु",
-            "महाराष्ट्र"
-          ],
-          "correct_index": 1,
-          "explanation": "RAPP-8 (राजस्थान परमाणु ऊर्जा परियोजना इकाई-8) राजस्थान के रावतभाटा में स्थित है।"
-        }
-      }
-    },
-    {
-      "serial_no": 73,
-      "id": "2026-12-02-pm-dhara-scheme-cabinet",
-      "published_date": "2026-12-02",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "BANKING",
-        "SSC",
-        "STATE_PCS"
-      ],
-      "subject": "Government Schemes",
-      "importance": "high",
-      "source": {
-        "name": "InsightsIAS / DD News",
-        "url": "https://www.insightsonindia.com/2026/12/02/upsc-current-affairs-2-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "Union Cabinet Approves ₹1,86,405 Crore PM-DHARA Clean Energy Scheme",
-          "bullets": [
-            "The Cabinet approved PM-Developing Harmonized and Accelerated Renewable-energy Access (PM-DHARA) with ₹1,86,405 crore outlay.",
-            "It integrates Green Energy Corridor Phase-III with grid-scale Battery Energy Storage Systems (BESS).",
-            "Target is to deploy 50 GWh of battery storage and enable 135 GW of renewable energy evacuation by FY 2032–33."
-          ],
-          "static_gk": "India's Panchamrit climate pledge targets 500 GW of non-fossil fuel power capacity by 2030 and Net Zero emissions by 2070."
-        },
-        "hi": {
-          "headline": "केंद्रीय मंत्रिमंडल ने ₹1,86,405 करोड़ की PM-DHARA स्वच्छ ऊर्जा योजना को मंजूरी दी",
-          "bullets": [
-            "कैबिनेट ने ₹1,86,405 करोड़ के परिव्यय के साथ PM-DHARA (डेवलपिंग हार्मोनाइज्ड एंड एक्सेलरेटेड रिन्यूएबल-एनर्जी एक्सेस) को मंजूरी दी।",
-            "यह ग्रीन एनर्जी कॉरिडोर फेज-III को ग्रिड-स्केल बैटरी एनर्जी स्टोरेज सिस्टम (BESS) से जोड़ती है।",
-            "इसका लक्ष्य FY 2032–33 तक 50 GWh बैटरी स्टोरेज और 135 GW नवीकरणीय ऊर्जा निकासी सक्षम करना है।"
-          ],
-          "static_gk": "भारत के पंचामृत लक्ष्य में 2030 तक 500 GW गैर-जीवाश्म ऊर्जा क्षमता और 2070 तक नेट-जीरो उत्सर्जन शामिल है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "medium",
-        "target_exam": "BANKING",
-        "en": {
-          "question": "What is the total outlay of the PM-DHARA scheme approved by the Union Cabinet in December 2026?",
-          "options": [
-            "₹1,10,000 crore",
-            "₹1,45,200 crore",
-            "₹1,86,405 crore",
-            "₹2,15,000 crore"
-          ],
-          "correct_index": 2,
-          "explanation": "The Union Cabinet approved PM-DHARA with an outlay of ₹1,86,405 crore to deploy 50 GWh BESS and 135 GW RE evacuation by FY33."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में केंद्रीय मंत्रिमंडल द्वारा स्वीकृत PM-DHARA योजना का कुल परिव्यय कितना है?",
-          "options": [
-            "₹1,10,000 करोड़",
-            "₹1,45,200 करोड़",
-            "₹1,86,405 करोड़",
-            "₹2,15,000 करोड़"
-          ],
-          "correct_index": 2,
-          "explanation": "केंद्रीय मंत्रिमंडल ने 50 GWh BESS और 135 GW नवीकरणीय ऊर्जा निकासी के लिए ₹1,86,405 करोड़ के साथ PM-DHARA को मंजूरी दी।"
         }
       }
     }
