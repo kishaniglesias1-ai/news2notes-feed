@@ -1,8 +1,338 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 182,
+  "total_cards": 187,
   "cards": [
+    {
+      "serial_no": 183,
+      "id": "n2n-2026-12-25-0183",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 10.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Lok Sabha Passes Three GST Amendment Bills to Simplify Tax Rules",
+          "bullets": [
+            "The Lok Sabha cleared three GST Bills to remove tax officials' powers to arrest and raise the prosecution threshold.",
+            "Union Finance Minister Nirmala Sitharaman stated that these amendments alongside GST 2.0 rate cuts completely simplified tax processes.",
+            "The Minister highlighted that the revamped GST regime successfully averted cascading or overlapping taxes on consumers."
+          ],
+          "static_gk": "The Goods and Services Tax (GST) was introduced via the 101st Constitutional Amendment Act, 2016, which inserted Article 279A creating the constitutional body, the GST Council."
+        },
+        "hi": {
+          "headline": "लोकसभा ने कर नियमों को सरल बनाने हेतु तीन जीएसटी संशोधन विधेयक पारित किए",
+          "bullets": [
+            "लोकसभा ने कर अधिकारियों की गिरफ्तारी की शक्तियों को समाप्त करने और अभियोजन की सीमा बढ़ाने के लिए तीन जीएसटी विधेयक पारित किए।",
+            "केंद्रीय वित्त मंत्री निर्मला सीतारमण ने कहा कि ये संशोधन और जीएसटी 2.0 दरों में कटौती कर प्रक्रियाओं को पूरी तरह से सरल बनाते हैं।",
+            "वित्त मंत्री ने कहा कि पुनर्गठित जीएसटी व्यवस्था ने उपभोक्ताओं पर पड़ने वाले करों के कैस्केडिंग (कराधान पर कराधान) प्रभाव को सफलतापूर्वक रोका है।"
+          ],
+          "static_gk": "वस्तु एवं सेवा कर (GST) को 101वें संविधान संशोधन अधिनियम, 2016 के माध्यम से लागू किया गया था, जिसने अनुच्छेद 279A को जोड़कर संवैधानिक निकाय 'जीएसटी परिषद' की स्थापना की।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Goods and Services Tax (GST) regime in India, consider the following statements:\n1. The GST Council is a statutory body established under the Central Goods and Services Tax Act, 2017.\n2. One of the primary objectives of GST is to eliminate the cascading effect of indirect taxation.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 1,
+          "explanation": "Statement 1 is incorrect because the GST Council is a constitutional body created under Article 279A (inserted by the 101st Constitutional Amendment Act), not a statutory body. Statement 2 is correct as eliminating the cascading (tax-on-tax) effect is a primary objective of GST."
+        },
+        "hi": {
+          "question": "भारत में वस्तु एवं सेवा कर (GST) व्यवस्था के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. जीएसटी परिषद केंद्रीय वस्तु एवं सेवा कर अधिनियम, 2017 के तहत स्थापित एक वैधानिक निकाय है।\n2. जीएसटी का एक प्राथमिक उद्देश्य अप्रत्यक्ष कराधान के कैस्केडिंग (कर पर कर) प्रभाव को समाप्त करना है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 1,
+          "explanation": "कथन 1 गलत है क्योंकि जीएसटी परिषद 101वें संविधान संशोधन अधिनियम द्वारा जोड़े गए अनुच्छेद 279A के तहत एक संवैधानिक निकाय है, न कि वैधानिक। कथन 2 सही है क्योंकि कैस्केडिंग प्रभाव को दूर करना जीएसटी का मुख्य उद्देश्य है।"
+        }
+      }
+    },
+    {
+      "serial_no": 184,
+      "id": "n2n-2026-12-25-0184",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "National Affairs",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354942"
+      },
+      "content": {
+        "en": {
+          "headline": "Asia's First Telecom Manufacturing Zone Founded in Gwalior, Madhya Pradesh",
+          "bullets": [
+            "Union Home Minister Amit Shah performed the Bhoomi Poojan for Asia’s first Telecom Manufacturing Zone in Gwalior, Madhya Pradesh.",
+            "The initiative highlights India's rapid digital growth, with total broadband connections expanding to 106 crore across the country.",
+            "The expansion of digital infrastructure and manufacturing capabilities has significantly reduced mobile data tariffs in India to ₹7 per GB."
+          ],
+          "static_gk": "Telecommunications falls under Entry 31 of the Union List in the Seventh Schedule of the Indian Constitution. Regulatory oversight of the sector is provided by the Telecom Regulatory Authority of India (TRAI), established under the TRAI Act, 1997."
+        },
+        "hi": {
+          "headline": "ग्वालियर में एशिया के पहले टेलीकॉम मैन्युफैक्चरिंग जोन का शिलान्यास",
+          "bullets": [
+            "केंद्रीय गृह मंत्री अमित शाह ने मध्य प्रदेश के ग्वालियर में एशिया के पहले टेलीकॉम मैन्युफैक्चरिंग जोन का भूमि पूजन किया।",
+            "यह पहल भारत के तेजी से होते डिजिटल परिवर्तन को रेखांकित करती है, जिसके तहत देश में ब्रॉडबैंड कनेक्शन बढ़कर 106 करोड़ हो गए हैं।",
+            "डिजिटल बुनियादी ढांचे के विस्तार के कारण भारत में मोबाइल डेटा दरें घटकर ₹7 प्रति जीबी के स्तर पर आ गई हैं।"
+          ],
+          "static_gk": "दूरसंचार (Telecommunications) भारतीय संविधान की सातवीं अनुसूची के तहत संघ सूची (प्रविष्टि 31) का विषय है। भारत में दूरसंचार क्षेत्र का विनियमन भारतीय दूरसंचार विनियामक प्राधिकरण (TRAI) द्वारा किया जाता है, जिसकी स्थापना TRAI अधिनियम, 1997 के तहत हुई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Where was Asia’s first Telecom Manufacturing Zone recently established in India?",
+          "options": [
+            "Gwalior, Madhya Pradesh",
+            "Bengaluru, Karnataka",
+            "Hyderabad, Telangana",
+            "Sriperumbudur, Tamil Nadu"
+          ],
+          "correct_index": 0,
+          "explanation": "Union Home Minister Amit Shah performed the Bhoomi Poojan for Asia’s first Telecom Manufacturing Zone in Gwalior, Madhya Pradesh, to strengthen domestic telecom equipment production."
+        },
+        "hi": {
+          "question": "हाल ही में भारत में एशिया के पहले टेलीकॉम मैन्युफैक्चरिंग जोन का शिलान्यास किस स्थान पर किया गया?",
+          "options": [
+            "ग्वालियर, मध्य प्रदेश",
+            "बेंगलुरु, कर्नाटक",
+            "हैदराबाद, तेलंगाना",
+            "श्रीपेरंबदूर, तमिलनाडु"
+          ],
+          "correct_index": 0,
+          "explanation": "केंद्रीय गृह मंत्री अमित शाह ने घरेलू टेलीकॉम उपकरण निर्माण को बढ़ावा देने के उद्देश्य से मध्य प्रदेश के ग्वालियर में एशिया के पहले टेलीकॉम मैन्युफैक्चरिंग जोन का भूमि पूजन किया।"
+        }
+      }
+    },
+    {
+      "serial_no": 185,
+      "id": "n2n-2026-12-25-0185",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-sets-up-indias-first-directorate-of-consumer-affairs/article71852318.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Karnataka Establishes India's First Directorate of Consumer Affairs",
+          "bullets": [
+            "Karnataka has established India’s first dedicated Directorate of Consumer Affairs to strengthen enforcement of consumer rights across the state.",
+            "The newly formed directorate will actively monitor misleading advertisements, hidden charges, dark patterns, and unfair trade practices.",
+            "Along with setting up the directorate, the state government adopted the 'Nambike' resolution to promote trust and business transparency."
+          ],
+          "static_gk": "In India, consumer rights are protected under the Consumer Protection Act, 2019, which established the statutory Central Consumer Protection Authority (CCPA)."
+        },
+        "hi": {
+          "headline": "कर्नाटक ने भारत का पहला उपभोक्ता मामला निदेशालय स्थापित किया",
+          "bullets": [
+            "कर्नाटक ने राज्य भर में उपभोक्ता अधिकारों के प्रवर्तन को मजबूत करने के लिए भारत का पहला समर्पित 'उपभोक्ता मामला निदेशालय' स्थापित किया है।",
+            "यह नया निदेशालय भ्रामक विज्ञापनों, छिपे हुए शुल्कों, 'डार्क पैटर्न' और अनुचित व्यापार प्रथाओं की सक्रिय रूप से निगरानी करेगा।",
+            "निदेशालय की स्थापना के साथ, राज्य सरकार ने उपभोक्ता विश्वास और व्यापारिक पारदर्शिता को बढ़ावा देने के लिए 'नंबिके' (Nambike) संकल्प को अपनाया।"
+          ],
+          "static_gk": "भारत में उपभोक्ता अधिकारों को 'उपभोक्ता संरक्षण अधिनियम, 2019' के तहत संरक्षित किया जाता है, जिसके माध्यम से वैधानिक 'केंद्रीय उपभोक्ता संरक्षण प्राधिकरण' (CCPA) की स्थापना की गई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to consumer protection initiatives in India, consider the following statements:\n1. Karnataka is the first Indian state to set up a dedicated Directorate of Consumer Affairs.\n2. The Central Consumer Protection Authority (CCPA) is a statutory body established under the Consumer Protection Act, 2019.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "Both 1 and 2",
+            "1 only",
+            "2 only",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Karnataka became the first state in India to set up a dedicated Directorate of Consumer Affairs to curb dark patterns and misleading ads. Additionally, the CCPA was established at the national level under the Consumer Protection Act, 2019."
+        },
+        "hi": {
+          "question": "भारत में उपभोक्ता संरक्षण पहलों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. कर्नाटक उपभोक्ता मामलों के लिए एक समर्पित निदेशालय स्थापित करने वाला भारत का पहला राज्य है।\n2. केंद्रीय उपभोक्ता संरक्षण प्राधिकरण (CCPA) उपभोक्ता संरक्षण अधिनियम, 2019 के तहत स्थापित एक वैधानिक निकाय है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "1 और 2 दोनों",
+            "केवल 1",
+            "केवल 2",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "कर्नाटक डार्क पैटर्न और भ्रामक विज्ञापनों पर रोक लगाने के लिए उपभोक्ता मामलों का पहला निदेशालय स्थापित करने वाला राज्य बन गया है। इसके अलावा, राष्ट्रीय स्तर पर CCPA की स्थापना उपभोक्ता संरक्षण अधिनियम, 2019 के तहत की गई थी।"
+        }
+      }
+    },
+    {
+      "serial_no": 186,
+      "id": "n2n-2026-12-25-0186",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "Science & Tech",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "MeitY Releases Consultation Paper on Artificial Intelligence Regulation",
+          "bullets": [
+            "The Union Ministry of Electronics and Information Technology released a consultation paper on Artificial Intelligence regulation.",
+            "Promised earlier by IT Minister Ashwini Vaishnaw, the paper seeks public inputs on open-ended issues regarding AI risks.",
+            "The consultation specifically focuses on mitigating potential risks and challenges posed by large language models (LLMs)."
+          ],
+          "static_gk": "The Information Technology Act, 2000 serves as the primary legislation governing cyber laws and e-commerce in India, administered by the Ministry of Electronics and Information Technology."
+        },
+        "hi": {
+          "headline": "इलेक्ट्रॉनिक्स एवं आईटी मंत्रालय ने एआई नियमन पर परामर्श पत्र जारी किया",
+          "bullets": [
+            "केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय ने आर्टिफिशियल इंटेलिजेंस (AI) नियमन पर एक परामर्श पत्र जारी किया है।",
+            "आईटी मंत्री अश्विनी वैष्णव द्वारा घोषित इस पत्र का उद्देश्य एआई से जुड़े जोखिमों पर सार्वजनिक सुझाव आमंत्रित करना है।",
+            "यह परामर्श पत्र विशेष रूप से लार्ज लैंग्वेज मॉडल्स (LLMs) द्वारा उत्पन्न उभरती चुनौतियों और खतरों पर केंद्रित है।"
+          ],
+          "static_gk": "सूचना प्रौद्योगिकी अधिनियम, 2000 भारत में साइबर कानून और डिजिटल प्रशासन का प्राथमिक वैधानिक ढांचा है, जिसे इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय द्वारा लागू किया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Which nodal ministry in India is primarily responsible for formulating digital governance frameworks, cyber laws, and policies related to Artificial Intelligence regulation?",
+          "options": [
+            "Ministry of Science and Technology",
+            "Ministry of Electronics and Information Technology",
+            "NITI Aayog",
+            "Ministry of Home Affairs"
+          ],
+          "correct_index": 1,
+          "explanation": "The Ministry of Electronics and Information Technology (MeitY) is the executive agency responsible for IT policy, cyber laws (including the IT Act 2000), and developing AI governance frameworks in India."
+        },
+        "hi": {
+          "question": "भारत में डिजिटल प्रशासन ढांचे, साइबर कानूनों और आर्टिफिशियल इंटेलिजेंस नियमन से जुड़ी नीतियां बनाने के लिए मुख्य रूप से कौन सा नोडल मंत्रालय जिम्मेदार है?",
+          "options": [
+            "विज्ञान और प्रौद्योगिकी मंत्रालय",
+            "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय",
+            "नीति आयोग",
+            "गृह मंत्रालय"
+          ],
+          "correct_index": 1,
+          "explanation": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) भारत में आईटी नीति, साइबर कानूनों (सूचना प्रौद्योगिकी अधिनियम 2000 सहित) और एआई शासन ढांचे के निर्माण के लिए जिम्मेदार नोडल मंत्रालय है।"
+        }
+      }
+    },
+    {
+      "serial_no": 187,
+      "id": "n2n-2026-12-25-0187",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India's Net FDI Reaches $9.6 Billion in April-October Period",
+          "bullets": [
+            "India's net Foreign Direct Investment (FDI) inflows rose to $9.6 billion during the April-October period.",
+            "Foreign Portfolio Investment (FPI) inflows gathered momentum during the same timeframe, signaling stronger capital inflows.",
+            "India's Current Account Deficit (CAD) widened to $19.2 billion (2.0% of GDP) in Q2:2026-27 from $18.8 billion in Q2:2025-26."
+          ],
+          "static_gk": "The Balance of Payments (BoP) records all economic transactions between country residents and the rest of the world, split into Current and Capital Accounts. The Reserve Bank of India compiles and releases India's BoP statistics quarterly."
+        },
+        "hi": {
+          "headline": "अप्रैल-अक्टूबर अवधि में भारत का शुद्ध एफडीआई 9.6 अरब डॉलर पहुंचा",
+          "bullets": [
+            "अप्रैल-अक्टूबर अवधि के दौरान भारत का शुद्ध प्रत्यक्ष विदेशी निवेश (FDI) प्रवाह बढ़कर 9.6 अरब डॉलर हो गया।",
+            "इसी अवधि में विदेशी पोर्टफोलियो निवेश (FPI) के प्रवाह ने भी तेजी पकड़ी, जिससे पूंजी प्रवाह मजबूत हुआ।",
+            "वित्त वर्ष 2026-27 की दूसरी तिमाही में भारत का चालू खाता घाटा (CAD) बढ़कर 19.2 अरब डॉलर (जीडीपी का 2.0%) हो गया।"
+          ],
+          "static_gk": "भुगतान संतुलन (BoP) देश के निवासियों और शेष विश्व के बीच सभी आर्थिक लेन-देन का विवरण है, जिसे चालू और पूंजी खाते में विभाजित किया जाता है। भारतीय रिजर्व बैंक (RBI) त्रैमासिक आधार पर BoP आंकड़े जारी करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to India's Balance of Payments (BoP), which of the following transactions are included under the Capital Account?",
+          "options": [
+            "Foreign Direct Investment (FDI) and Foreign Portfolio Investment (FPI)",
+            "Merchandise exports and imports",
+            "Investment income payments and receipts",
+            "Private remittances from non-resident Indians"
+          ],
+          "correct_index": 0,
+          "explanation": "Foreign Direct Investment (FDI) and Foreign Portfolio Investment (FPI) are financial flows categorized under the Capital Account of BoP. Trade in goods, investment income, and remittances belong to the Current Account."
+        },
+        "hi": {
+          "question": "भारत के भुगतान संतुलन (BoP) के संदर्भ में, निम्नलिखित में से किस लेन-देन को पूंजी खाते (Capital Account) में शामिल किया जाता है?",
+          "options": [
+            "प्रत्यक्ष विदेशी निवेश (FDI) और विदेशी पोर्टफोलियो निवेश (FPI)",
+            "वस्तुओं का आयात और निर्यात",
+            "निवेश आय का भुगतान और प्राप्तियां",
+            "अनिवासी भारतीयों द्वारा भेजे गए निजी प्रेषण (Remittances)"
+          ],
+          "correct_index": 0,
+          "explanation": "प्रत्यक्ष विदेशी निवेश (FDI) और विदेशी पोर्टफोलियो निवेश (FPI) भुगतान संतुलन के पूंजी खाते के घटक हैं। वस्तुओं का व्यापार, निवेश आय और प्रेषण चालू खाते के अंतर्गत आते हैं।"
+        }
+      }
+    },
     {
       "serial_no": 178,
       "id": "n2n-2026-12-24-0178",

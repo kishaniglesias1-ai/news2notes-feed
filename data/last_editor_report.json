@@ -1,199 +1,207 @@
 {
-  "run_at": "2026-12-24T07:23:58+05:30",
-  "candidates": 84,
-  "picked": 7,
+  "run_at": "2026-12-25T07:21:04+05:30",
+  "candidates": 88,
+  "picked": 8,
   "published": 5,
   "gemini_calls": 20,
   "top_scored": [
     {
-      "score": 9.0,
+      "score": 10.0,
       "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "India Deploys 43 Indigenous Supercomputers with Computing Capacity of 100 Petaflops Under National Supercomputing Mission",
-      "why": "Major indigenous supercomputing milestone under National Supercomputing Mission."
+      "source": "The Hindu National",
+      "title": "Lok Sabha clears three GST Bills removing officials’ power to arrest, increasing prosecution ceiling",
+      "why": "Major tax reform decriminalizing GST offenses passed in Parliament."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "30 Years of PESA: National PESA Day to be Commemorated on 24th December 2026",
-      "why": "Landmark 30th anniversary commemoration of the PESA Act."
+      "title": "Union Home Minister Shri Amit Shah Performs Bhoomi Poojan for Asia’s First Telecom Manufacturing Zone in Gwalior, Highlights India’s Digital Transformation as Broadband Connections Surge to 106 Crore and Data Costs Drop to ₹7 per GB",
+      "why": "Groundbreaking for Asia's first Telecom Manufacturing Zone in Gwalior."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "ENUMERATION OF DISABILITIES IN CENSUS 2027",
-      "why": "Landmark inclusion of disability enumeration in upcoming Census 2027."
+      "title": "30 Years of PESA Act Marked with Release of Commemorative Postage Stamp & Launch of PESA App",
+      "why": "30th anniversary of landmark PESA Act marked with app launch."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "IMPLEMENTATION OF THE DISASTER MANAGEMENT (AMENDMENT) ACT, 2025",
-      "why": "Implementation of Disaster Management (Amendment) Act 2025."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "NITI Aayog Releases Institutional Research Translation Score (IRTS) Report to Strengthen Research Translation and Innovation Ecosystem in India",
-      "why": "NITI Aayog releases Institutional Research Translation Score (IRTS) Report."
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah performs ground-breaking ceremony of the country’s first Telecom Manufacturing Zone (TMZ) in Gwalior, Madhya Pradesh",
+      "why": "Bhoomi Poojan performed for India's first Telecom Manufacturing Zone."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
-      "why": "Major GST reforms decriminalizing offences and removing arrest powers introduced."
+      "title": "Karnataka sets up India’s first Directorate of Consumer Affairs",
+      "why": "India's first state Directorate of Consumer Affairs established in Karnataka."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Rajya Sabha clears amendments to Anti-Doping Bill",
-      "why": "Parliamentary bill amendment on anti-doping regulatory framework."
+      "title": "IT Ministry puts out AI regulation consultation paper",
+      "why": "IT Ministry issues crucial consultation paper on governing AI models."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+      "why": "Major policy decision expanding MGNREGA job days in drought areas."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Bill to raise FDI limit in PSU banks sent to Standing Committee",
+      "why": "Key banking reform bill seeking to increase FDI in PSBs."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu Business/Economy",
-      "title": "PM Surya Ghar covers 75 lakh households; subsidy payout tops ₹39,522 crore",
-      "why": "Milestone achievements and subsidy figures of PM Surya Ghar scheme."
+      "title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+      "why": "Key macro economic data on Net FDI and Current Account Deficit."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "DPDP Act, 2023 Mandates Verifiable Parental Consent Before Processing Children's Personal Data",
-      "why": "DPDP Act mandate on verifiable parental consent for children's data."
+      "title": "PARLIAMENT QUESTION: STATUS OF ADVANCES MADE UNDER NATIONAL QUANTUM MISSION",
+      "why": "Parliamentary status report on advances under National Quantum Mission."
     },
     {
       "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Delimitation and the risk of erasing a political voice",
+      "why": "Analysis of constitutional delimitation laws and SC/ST political representation."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "PM Modi hails Cabinet's approval of railway projects in Odisha, highways expansion in Andhra Pradesh, Telangana",
+      "why": "Union Cabinet approval for major railway and highway infrastructure projects."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "CSIR-NIIST in Keralam bags honours in national-level assessment",
+      "why": "National R&D institute translation score ranking by NITI Aayog."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu Business/Economy",
+      "title": "Food inflation broadens as price pressures spread across states: RBI",
+      "why": "RBI report detailing food inflation trends and CPI target breach."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "INDIA LAUNCHES BRICS ARTISTS’ REGISTRY PILOT INITIATIVE TO STRENGTHEN CULTURAL COOPERATION",
+      "why": "India launches BRICS Artists' Registry pilot for cultural cooperation."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Gujarat Advances Sustainable Road Infrastructure Through Tripartite Agreement on ECOFIX® Technology",
+      "why": "Gujarat signs agreement for sustainable road infrastructure using ECOFIX technology."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "India, Nepal committed to taking ties to new heights: Modi",
+      "why": "High-level bilateral talk between Indian PM and Nepal Prime Minister."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
+      "why": "Heritage concern involving Virupaksha Temple at UNESCO site Hampi."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Ahom General Lachit’s statue to be unveiled at CRPF centre in Madhya Pradesh",
+      "why": "Unveiling of General Lachit Borphukan's statue at CRPF center."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "BJP MP Baijayant Panda introduces Bills on AI deepfakes, children’s online safety",
+      "why": "Private member's bill addressing AI deepfakes and consent."
+    },
+    {
+      "score": 7.0,
       "level": "BASIC",
-      "source": "PIB India",
-      "title": "VICE ADMIRAL ANIL JAGGI,AVSM, ASSUMES CHARGE AS CHIEF OF STAFF, WESTERN NAVAL COMMAND",
-      "why": "Appointment of Vice Admiral Anil Jaggi as Chief of Staff, WNC."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "As Centre puts PESA onus on States, House panel urges Panchayati Raj Ministry to be proactive",
-      "why": "Parliamentary panel recommendations on PESA Act implementation in tribal areas."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Water storage in major reservoirs across India nearly 22% below normal levels | Data",
-      "why": "Major deficit in reservoir water storage levels across India."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "NATIONAL DRUG CONTROL VISION",
-      "why": "National Drug Control Vision framework for drug prevention."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Telangana ranks fourth in use of AI tool to document gram panchayat meetings",
-      "why": "Use of AI tool 'SabhaSaar' for documenting Gram Panchayat minutes."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "How AI is reshaping poll campaigns",
-      "why": "Analytical piece on AI deepfakes impact on election campaigns."
+      "title": "‘Veer Baal Diwas’ to be observed across A.P. schools on December 26",
+      "why": "Observance of Veer Baal Diwas honoring martyrdom of Sahibzadas."
     },
     {
       "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "MoSJE Strengthens Entrepreneurship and Economic Empowerment of Scheduled Castes through Venture Capital Fund",
-      "why": "Economic empowerment scheme for SCs through Venture Capital Fund."
+      "title": "‘A Major Effort to Bring Indian Heritage to the Fore,’ Says West Bengal CM Suvendu Adhikari at Inaugural World Girmitiya Games Launch in Kolkata",
+      "why": "Inaugural World Girmitiya Games launched in Kolkata highlighting heritage."
     },
     {
       "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Ministry of Social Justice and Empowerment Strengthens Educational and Economic Empowerment of Scheduled Castes and Other Backward Classes through Comprehensive Welfare Schemes",
-      "why": "Government welfare schemes for SC and OBC educational empowerment."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Ministry of Social Justice and Empowerment Strengthens Educational Empowerment of Scheduled Caste Students through Post-Matric Scholarship Scheme",
-      "why": "Updates on Post-Matric Scholarship Scheme for Scheduled Caste students."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "FAST TRACK IMMIGRATION FOR TRAVELLERS",
-      "why": "Fast Track Immigration Programme initiative for international travellers."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "PREVENTION OF CYBERCRIME AND ONLINE HARASSMENT AGAINST WOMEN",
-      "why": "Measures for prevention of cybercrime and online harassment against women."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "JUSTICE CENTRIC APPROACH IN BNS",
-      "why": "Justice-centric provisions and legal philosophy under Bharatiya Nyaya Sanhita."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
-      "why": "Analysis of cybersecurity vulnerabilities and standards in banking systems."
+      "title": "MoSJE to Expand Partnership with Spiritual Organisations under Nasha Mukt Bharat Abhiyaan",
+      "why": "Nasha Mukt Bharat Abhiyaan expands partnerships with spiritual bodies."
     },
     {
       "score": 6.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Apple growers foresee a bitter future under India-U.S. trade deal",
-      "why": "Impact of foreign trade agreements on domestic agriculture and fruit growers."
+      "title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+      "why": "Private Member Bill introduced in Parliament seeking legal guarantee for MSP."
     },
     {
       "score": 6.0,
-      "level": "ADVANCED",
+      "level": "BASIC",
       "source": "The Hindu National",
-      "title": "Once burnt, now sold: Paddy stubble acquires market value in Haryana",
-      "why": "Commercial fodder market creation as eco-friendly alternative to paddy stubble burning."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
-      "why": "Transfer of strategic defence land for civilian airport in border region."
+      "title": "Paris Viswanadhan passes away",
+      "why": "Obituary of prominent Indian visual artist Paris Viswanadhan."
     }
   ],
   "rejected": [
     {
-      "title": "30 Years of PESA: National PESA Day to be Commemorated on 24th December 2026",
+      "title": "30 Years of PESA Act Marked with Release of Commemorative Postage Stamp & Launch of PESA App",
       "reason": "fact check",
       "problems": [
-        "Bullet 2 mentions the 'Ministry of Panchayati Raj', an organisation not supported by the source."
+        "Bullet 2 contains details not supported by the source ('to honor the evolution of tribal self-governance across Fifth Schedule areas').",
+        "Bullet 3 contains details not supported by the source ('to enhance digital monitoring, capacity building, and effective local implementation')."
       ]
     },
     {
-      "title": "ENUMERATION OF DISABILITIES IN CENSUS 2027",
+      "title": "PARLIAMENT QUESTION: STATUS OF ADVANCES MADE UNDER NATIONAL QUANTUM MISSION",
       "reason": "fact check",
       "problems": [
-        "Bullet 2 mentions 'PIB India', an organisation that is not mentioned in or supported by the provided source."
+        "Bullets include specific details about the response highlights, mission aims, and country ('India') that are absent from the provided source."
+      ]
+    },
+    {
+      "title": "Food inflation broadens as price pressures spread across states: RBI",
+      "reason": "fact check",
+      "problems": [
+        "Bullet 3 mentions 'persistent surges in food prices continue to drive overall retail inflation', which contains details not supported by the source text."
       ]
     }
   ]

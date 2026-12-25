@@ -4,6 +4,336 @@
   "total_cards": 150,
   "cards": [
     {
+      "serial_no": 183,
+      "id": "n2n-2026-12-25-0183",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 10.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Lok Sabha Passes Three GST Amendment Bills to Simplify Tax Rules",
+          "bullets": [
+            "The Lok Sabha cleared three GST Bills to remove tax officials' powers to arrest and raise the prosecution threshold.",
+            "Union Finance Minister Nirmala Sitharaman stated that these amendments alongside GST 2.0 rate cuts completely simplified tax processes.",
+            "The Minister highlighted that the revamped GST regime successfully averted cascading or overlapping taxes on consumers."
+          ],
+          "static_gk": "The Goods and Services Tax (GST) was introduced via the 101st Constitutional Amendment Act, 2016, which inserted Article 279A creating the constitutional body, the GST Council."
+        },
+        "hi": {
+          "headline": "लोकसभा ने कर नियमों को सरल बनाने हेतु तीन जीएसटी संशोधन विधेयक पारित किए",
+          "bullets": [
+            "लोकसभा ने कर अधिकारियों की गिरफ्तारी की शक्तियों को समाप्त करने और अभियोजन की सीमा बढ़ाने के लिए तीन जीएसटी विधेयक पारित किए।",
+            "केंद्रीय वित्त मंत्री निर्मला सीतारमण ने कहा कि ये संशोधन और जीएसटी 2.0 दरों में कटौती कर प्रक्रियाओं को पूरी तरह से सरल बनाते हैं।",
+            "वित्त मंत्री ने कहा कि पुनर्गठित जीएसटी व्यवस्था ने उपभोक्ताओं पर पड़ने वाले करों के कैस्केडिंग (कराधान पर कराधान) प्रभाव को सफलतापूर्वक रोका है।"
+          ],
+          "static_gk": "वस्तु एवं सेवा कर (GST) को 101वें संविधान संशोधन अधिनियम, 2016 के माध्यम से लागू किया गया था, जिसने अनुच्छेद 279A को जोड़कर संवैधानिक निकाय 'जीएसटी परिषद' की स्थापना की।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Goods and Services Tax (GST) regime in India, consider the following statements:\n1. The GST Council is a statutory body established under the Central Goods and Services Tax Act, 2017.\n2. One of the primary objectives of GST is to eliminate the cascading effect of indirect taxation.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 1,
+          "explanation": "Statement 1 is incorrect because the GST Council is a constitutional body created under Article 279A (inserted by the 101st Constitutional Amendment Act), not a statutory body. Statement 2 is correct as eliminating the cascading (tax-on-tax) effect is a primary objective of GST."
+        },
+        "hi": {
+          "question": "भारत में वस्तु एवं सेवा कर (GST) व्यवस्था के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. जीएसटी परिषद केंद्रीय वस्तु एवं सेवा कर अधिनियम, 2017 के तहत स्थापित एक वैधानिक निकाय है।\n2. जीएसटी का एक प्राथमिक उद्देश्य अप्रत्यक्ष कराधान के कैस्केडिंग (कर पर कर) प्रभाव को समाप्त करना है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 1,
+          "explanation": "कथन 1 गलत है क्योंकि जीएसटी परिषद 101वें संविधान संशोधन अधिनियम द्वारा जोड़े गए अनुच्छेद 279A के तहत एक संवैधानिक निकाय है, न कि वैधानिक। कथन 2 सही है क्योंकि कैस्केडिंग प्रभाव को दूर करना जीएसटी का मुख्य उद्देश्य है।"
+        }
+      }
+    },
+    {
+      "serial_no": 184,
+      "id": "n2n-2026-12-25-0184",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "National Affairs",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354942"
+      },
+      "content": {
+        "en": {
+          "headline": "Asia's First Telecom Manufacturing Zone Founded in Gwalior, Madhya Pradesh",
+          "bullets": [
+            "Union Home Minister Amit Shah performed the Bhoomi Poojan for Asia’s first Telecom Manufacturing Zone in Gwalior, Madhya Pradesh.",
+            "The initiative highlights India's rapid digital growth, with total broadband connections expanding to 106 crore across the country.",
+            "The expansion of digital infrastructure and manufacturing capabilities has significantly reduced mobile data tariffs in India to ₹7 per GB."
+          ],
+          "static_gk": "Telecommunications falls under Entry 31 of the Union List in the Seventh Schedule of the Indian Constitution. Regulatory oversight of the sector is provided by the Telecom Regulatory Authority of India (TRAI), established under the TRAI Act, 1997."
+        },
+        "hi": {
+          "headline": "ग्वालियर में एशिया के पहले टेलीकॉम मैन्युफैक्चरिंग जोन का शिलान्यास",
+          "bullets": [
+            "केंद्रीय गृह मंत्री अमित शाह ने मध्य प्रदेश के ग्वालियर में एशिया के पहले टेलीकॉम मैन्युफैक्चरिंग जोन का भूमि पूजन किया।",
+            "यह पहल भारत के तेजी से होते डिजिटल परिवर्तन को रेखांकित करती है, जिसके तहत देश में ब्रॉडबैंड कनेक्शन बढ़कर 106 करोड़ हो गए हैं।",
+            "डिजिटल बुनियादी ढांचे के विस्तार के कारण भारत में मोबाइल डेटा दरें घटकर ₹7 प्रति जीबी के स्तर पर आ गई हैं।"
+          ],
+          "static_gk": "दूरसंचार (Telecommunications) भारतीय संविधान की सातवीं अनुसूची के तहत संघ सूची (प्रविष्टि 31) का विषय है। भारत में दूरसंचार क्षेत्र का विनियमन भारतीय दूरसंचार विनियामक प्राधिकरण (TRAI) द्वारा किया जाता है, जिसकी स्थापना TRAI अधिनियम, 1997 के तहत हुई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Where was Asia’s first Telecom Manufacturing Zone recently established in India?",
+          "options": [
+            "Gwalior, Madhya Pradesh",
+            "Bengaluru, Karnataka",
+            "Hyderabad, Telangana",
+            "Sriperumbudur, Tamil Nadu"
+          ],
+          "correct_index": 0,
+          "explanation": "Union Home Minister Amit Shah performed the Bhoomi Poojan for Asia’s first Telecom Manufacturing Zone in Gwalior, Madhya Pradesh, to strengthen domestic telecom equipment production."
+        },
+        "hi": {
+          "question": "हाल ही में भारत में एशिया के पहले टेलीकॉम मैन्युफैक्चरिंग जोन का शिलान्यास किस स्थान पर किया गया?",
+          "options": [
+            "ग्वालियर, मध्य प्रदेश",
+            "बेंगलुरु, कर्नाटक",
+            "हैदराबाद, तेलंगाना",
+            "श्रीपेरंबदूर, तमिलनाडु"
+          ],
+          "correct_index": 0,
+          "explanation": "केंद्रीय गृह मंत्री अमित शाह ने घरेलू टेलीकॉम उपकरण निर्माण को बढ़ावा देने के उद्देश्य से मध्य प्रदेश के ग्वालियर में एशिया के पहले टेलीकॉम मैन्युफैक्चरिंग जोन का भूमि पूजन किया।"
+        }
+      }
+    },
+    {
+      "serial_no": 185,
+      "id": "n2n-2026-12-25-0185",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-sets-up-indias-first-directorate-of-consumer-affairs/article71852318.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Karnataka Establishes India's First Directorate of Consumer Affairs",
+          "bullets": [
+            "Karnataka has established India’s first dedicated Directorate of Consumer Affairs to strengthen enforcement of consumer rights across the state.",
+            "The newly formed directorate will actively monitor misleading advertisements, hidden charges, dark patterns, and unfair trade practices.",
+            "Along with setting up the directorate, the state government adopted the 'Nambike' resolution to promote trust and business transparency."
+          ],
+          "static_gk": "In India, consumer rights are protected under the Consumer Protection Act, 2019, which established the statutory Central Consumer Protection Authority (CCPA)."
+        },
+        "hi": {
+          "headline": "कर्नाटक ने भारत का पहला उपभोक्ता मामला निदेशालय स्थापित किया",
+          "bullets": [
+            "कर्नाटक ने राज्य भर में उपभोक्ता अधिकारों के प्रवर्तन को मजबूत करने के लिए भारत का पहला समर्पित 'उपभोक्ता मामला निदेशालय' स्थापित किया है।",
+            "यह नया निदेशालय भ्रामक विज्ञापनों, छिपे हुए शुल्कों, 'डार्क पैटर्न' और अनुचित व्यापार प्रथाओं की सक्रिय रूप से निगरानी करेगा।",
+            "निदेशालय की स्थापना के साथ, राज्य सरकार ने उपभोक्ता विश्वास और व्यापारिक पारदर्शिता को बढ़ावा देने के लिए 'नंबिके' (Nambike) संकल्प को अपनाया।"
+          ],
+          "static_gk": "भारत में उपभोक्ता अधिकारों को 'उपभोक्ता संरक्षण अधिनियम, 2019' के तहत संरक्षित किया जाता है, जिसके माध्यम से वैधानिक 'केंद्रीय उपभोक्ता संरक्षण प्राधिकरण' (CCPA) की स्थापना की गई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to consumer protection initiatives in India, consider the following statements:\n1. Karnataka is the first Indian state to set up a dedicated Directorate of Consumer Affairs.\n2. The Central Consumer Protection Authority (CCPA) is a statutory body established under the Consumer Protection Act, 2019.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "Both 1 and 2",
+            "1 only",
+            "2 only",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Karnataka became the first state in India to set up a dedicated Directorate of Consumer Affairs to curb dark patterns and misleading ads. Additionally, the CCPA was established at the national level under the Consumer Protection Act, 2019."
+        },
+        "hi": {
+          "question": "भारत में उपभोक्ता संरक्षण पहलों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. कर्नाटक उपभोक्ता मामलों के लिए एक समर्पित निदेशालय स्थापित करने वाला भारत का पहला राज्य है।\n2. केंद्रीय उपभोक्ता संरक्षण प्राधिकरण (CCPA) उपभोक्ता संरक्षण अधिनियम, 2019 के तहत स्थापित एक वैधानिक निकाय है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "1 और 2 दोनों",
+            "केवल 1",
+            "केवल 2",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "कर्नाटक डार्क पैटर्न और भ्रामक विज्ञापनों पर रोक लगाने के लिए उपभोक्ता मामलों का पहला निदेशालय स्थापित करने वाला राज्य बन गया है। इसके अलावा, राष्ट्रीय स्तर पर CCPA की स्थापना उपभोक्ता संरक्षण अधिनियम, 2019 के तहत की गई थी।"
+        }
+      }
+    },
+    {
+      "serial_no": 186,
+      "id": "n2n-2026-12-25-0186",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "Science & Tech",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "MeitY Releases Consultation Paper on Artificial Intelligence Regulation",
+          "bullets": [
+            "The Union Ministry of Electronics and Information Technology released a consultation paper on Artificial Intelligence regulation.",
+            "Promised earlier by IT Minister Ashwini Vaishnaw, the paper seeks public inputs on open-ended issues regarding AI risks.",
+            "The consultation specifically focuses on mitigating potential risks and challenges posed by large language models (LLMs)."
+          ],
+          "static_gk": "The Information Technology Act, 2000 serves as the primary legislation governing cyber laws and e-commerce in India, administered by the Ministry of Electronics and Information Technology."
+        },
+        "hi": {
+          "headline": "इलेक्ट्रॉनिक्स एवं आईटी मंत्रालय ने एआई नियमन पर परामर्श पत्र जारी किया",
+          "bullets": [
+            "केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय ने आर्टिफिशियल इंटेलिजेंस (AI) नियमन पर एक परामर्श पत्र जारी किया है।",
+            "आईटी मंत्री अश्विनी वैष्णव द्वारा घोषित इस पत्र का उद्देश्य एआई से जुड़े जोखिमों पर सार्वजनिक सुझाव आमंत्रित करना है।",
+            "यह परामर्श पत्र विशेष रूप से लार्ज लैंग्वेज मॉडल्स (LLMs) द्वारा उत्पन्न उभरती चुनौतियों और खतरों पर केंद्रित है।"
+          ],
+          "static_gk": "सूचना प्रौद्योगिकी अधिनियम, 2000 भारत में साइबर कानून और डिजिटल प्रशासन का प्राथमिक वैधानिक ढांचा है, जिसे इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय द्वारा लागू किया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Which nodal ministry in India is primarily responsible for formulating digital governance frameworks, cyber laws, and policies related to Artificial Intelligence regulation?",
+          "options": [
+            "Ministry of Science and Technology",
+            "Ministry of Electronics and Information Technology",
+            "NITI Aayog",
+            "Ministry of Home Affairs"
+          ],
+          "correct_index": 1,
+          "explanation": "The Ministry of Electronics and Information Technology (MeitY) is the executive agency responsible for IT policy, cyber laws (including the IT Act 2000), and developing AI governance frameworks in India."
+        },
+        "hi": {
+          "question": "भारत में डिजिटल प्रशासन ढांचे, साइबर कानूनों और आर्टिफिशियल इंटेलिजेंस नियमन से जुड़ी नीतियां बनाने के लिए मुख्य रूप से कौन सा नोडल मंत्रालय जिम्मेदार है?",
+          "options": [
+            "विज्ञान और प्रौद्योगिकी मंत्रालय",
+            "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय",
+            "नीति आयोग",
+            "गृह मंत्रालय"
+          ],
+          "correct_index": 1,
+          "explanation": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) भारत में आईटी नीति, साइबर कानूनों (सूचना प्रौद्योगिकी अधिनियम 2000 सहित) और एआई शासन ढांचे के निर्माण के लिए जिम्मेदार नोडल मंत्रालय है।"
+        }
+      }
+    },
+    {
+      "serial_no": 187,
+      "id": "n2n-2026-12-25-0187",
+      "published_date": "2026-12-25",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India's Net FDI Reaches $9.6 Billion in April-October Period",
+          "bullets": [
+            "India's net Foreign Direct Investment (FDI) inflows rose to $9.6 billion during the April-October period.",
+            "Foreign Portfolio Investment (FPI) inflows gathered momentum during the same timeframe, signaling stronger capital inflows.",
+            "India's Current Account Deficit (CAD) widened to $19.2 billion (2.0% of GDP) in Q2:2026-27 from $18.8 billion in Q2:2025-26."
+          ],
+          "static_gk": "The Balance of Payments (BoP) records all economic transactions between country residents and the rest of the world, split into Current and Capital Accounts. The Reserve Bank of India compiles and releases India's BoP statistics quarterly."
+        },
+        "hi": {
+          "headline": "अप्रैल-अक्टूबर अवधि में भारत का शुद्ध एफडीआई 9.6 अरब डॉलर पहुंचा",
+          "bullets": [
+            "अप्रैल-अक्टूबर अवधि के दौरान भारत का शुद्ध प्रत्यक्ष विदेशी निवेश (FDI) प्रवाह बढ़कर 9.6 अरब डॉलर हो गया।",
+            "इसी अवधि में विदेशी पोर्टफोलियो निवेश (FPI) के प्रवाह ने भी तेजी पकड़ी, जिससे पूंजी प्रवाह मजबूत हुआ।",
+            "वित्त वर्ष 2026-27 की दूसरी तिमाही में भारत का चालू खाता घाटा (CAD) बढ़कर 19.2 अरब डॉलर (जीडीपी का 2.0%) हो गया।"
+          ],
+          "static_gk": "भुगतान संतुलन (BoP) देश के निवासियों और शेष विश्व के बीच सभी आर्थिक लेन-देन का विवरण है, जिसे चालू और पूंजी खाते में विभाजित किया जाता है। भारतीय रिजर्व बैंक (RBI) त्रैमासिक आधार पर BoP आंकड़े जारी करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to India's Balance of Payments (BoP), which of the following transactions are included under the Capital Account?",
+          "options": [
+            "Foreign Direct Investment (FDI) and Foreign Portfolio Investment (FPI)",
+            "Merchandise exports and imports",
+            "Investment income payments and receipts",
+            "Private remittances from non-resident Indians"
+          ],
+          "correct_index": 0,
+          "explanation": "Foreign Direct Investment (FDI) and Foreign Portfolio Investment (FPI) are financial flows categorized under the Capital Account of BoP. Trade in goods, investment income, and remittances belong to the Current Account."
+        },
+        "hi": {
+          "question": "भारत के भुगतान संतुलन (BoP) के संदर्भ में, निम्नलिखित में से किस लेन-देन को पूंजी खाते (Capital Account) में शामिल किया जाता है?",
+          "options": [
+            "प्रत्यक्ष विदेशी निवेश (FDI) और विदेशी पोर्टफोलियो निवेश (FPI)",
+            "वस्तुओं का आयात और निर्यात",
+            "निवेश आय का भुगतान और प्राप्तियां",
+            "अनिवासी भारतीयों द्वारा भेजे गए निजी प्रेषण (Remittances)"
+          ],
+          "correct_index": 0,
+          "explanation": "प्रत्यक्ष विदेशी निवेश (FDI) और विदेशी पोर्टफोलियो निवेश (FPI) भुगतान संतुलन के पूंजी खाते के घटक हैं। वस्तुओं का व्यापार, निवेश आय और प्रेषण चालू खाते के अंतर्गत आते हैं।"
+        }
+      }
+    },
+    {
       "serial_no": 178,
       "id": "n2n-2026-12-24-0178",
       "published_date": "2026-12-24",
@@ -9347,323 +9677,6 @@
           ],
           "correct_index": 2,
           "explanation": "Q2 FY27 (जुलाई–सितंबर 2026) में भारत का चालू खाता घाटा $19.2 बिलियन यानी GDP का 2.0% रहा।"
-        }
-      }
-    },
-    {
-      "serial_no": 64,
-      "id": "2026-12-03-italy-davis-cup-2026",
-      "published_date": "2026-12-03",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "SSC",
-        "RAILWAYS",
-        "BANKING"
-      ],
-      "subject": "Sports",
-      "importance": "medium",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-3-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "Italy Wins Davis Cup 2026 for Fourth Consecutive Time",
-          "bullets": [
-            "Italy clinched the Davis Cup 2026 men's international team tennis championship in December 2026.",
-            "It marks Italy's fourth consecutive Davis Cup title (2023, 2024, 2025, 2026) and fifth overall.",
-            "Davis Cup is widely known as the 'World Cup of Tennis'."
-          ],
-          "static_gk": "Founded in 1900 by Dwight F. Davis, the Davis Cup is governed by the International Tennis Federation (ITF); USA holds the most titles (32)."
-        },
-        "hi": {
-          "headline": "इटली ने लगातार चौथी बार डेविस कप 2026 का खिताब जीता",
-          "bullets": [
-            "इटली ने दिसंबर 2026 में पुरुष अंतर्राष्ट्रीय टीम टेनिस टूर्नामेंट डेविस कप 2026 जीत लिया।",
-            "यह इटली का लगातार चौथा (2023, 2024, 2025, 2026) और कुल पांचवां डेविस कप खिताब है।",
-            "डेविस कप को 'टेनिस का विश्व कप' कहा जाता है।"
-          ],
-          "static_gk": "1900 में स्थापित डेविस कप का आयोजन अंतर्राष्ट्रीय टेनिस महासंघ (ITF) द्वारा किया जाता है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "Which country won the Davis Cup 2026 to claim its fourth consecutive title?",
-          "options": [
-            "Spain",
-            "Italy",
-            "Australia",
-            "United States"
-          ],
-          "correct_index": 1,
-          "explanation": "Italy won the Davis Cup 2026, securing its fourth straight title and fifth overall."
-        },
-        "hi": {
-          "question": "लगातार चौथी बार डेविस कप 2026 का खिताब किस देश ने जीता?",
-          "options": [
-            "स्पेन",
-            "इटली",
-            "ऑस्ट्रेलिया",
-            "संयुक्त राज्य अमेरिका"
-          ],
-          "correct_index": 1,
-          "explanation": "इटली ने लगातार चौथा और कुल पांचवां डेविस कप खिताब जीता।"
-        }
-      }
-    },
-    {
-      "serial_no": 65,
-      "id": "2026-12-03-isro-nvs03-navic-operational",
-      "published_date": "2026-12-03",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "SSC",
-        "RAILWAYS",
-        "DEFENCE",
-        "CUET"
-      ],
-      "subject": "Science & Space",
-      "importance": "high",
-      "source": {
-        "name": "ISRO Official",
-        "url": "https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html"
-      },
-      "content": {
-        "en": {
-          "headline": "ISRO Operationalises NVS-03 Satellite; Restores NavIC PNT Services",
-          "bullets": [
-            "ISRO operationalised the NVS-03 navigation satellite on 3 December 2026, restoring NavIC Positioning, Navigation, and Timing (PNT) services.",
-            "Launched by GSLV-F18, NVS-03 is the third second-generation NavIC satellite carrying an indigenous Rubidium atomic clock.",
-            "It broadcasts L1 band signals alongside L5 and S bands, covering India plus 1,500 km beyond its borders."
-          ],
-          "static_gk": "NavIC (Navigation with Indian Constellation / IRNSS) is India's regional navigation satellite system designed with 7 satellites in GEO/GSO orbits."
-        },
-        "hi": {
-          "headline": "ISRO ने NVS-03 उपग्रह को सक्रिय किया; NavIC नेविगेशन सेवाएं बहाल",
-          "bullets": [
-            "ISRO ने 3 दिसंबर 2026 को NVS-03 नेविगेशन उपग्रह को परिचालित किया, जिससे NavIC की PNT सेवाएं बहाल हो गईं।",
-            "GSLV-F18 द्वारा प्रक्षेपित NVS-03 दूसरी पीढ़ी का तीसरा उपग्रह है जिसमें स्वदेशी परमाणु घड़ी लगी है।",
-            "यह L5 और S बैंड के साथ नागरिक उपयोग के लिए L1 सिग्नल भी प्रदान करता है और भारत के चारों ओर 1,500 किमी तक कवरेज देता है।"
-          ],
-          "static_gk": "NavIC (IRNSS) भारत की स्वदेशी क्षेत्रीय नेविगेशन उपग्रह प्रणाली है; ISRO के वर्तमान अध्यक्ष डॉ. वी. नारायणन हैं।"
-        }
-      },
-      "mcq": {
-        "difficulty": "medium",
-        "target_exam": "UPSC",
-        "en": {
-          "question": "Which civilian frequency band is newly included in ISRO's second-generation NavIC satellite NVS-03 alongside L5 and S bands?",
-          "options": [
-            "L1 band",
-            "Ka band",
-            "Ku band",
-            "X band"
-          ],
-          "correct_index": 0,
-          "explanation": "NVS-03 carries an indigenous atomic clock and adds the L1 civilian band alongside L5 and S bands for wider smartphone/civilian NavIC adoption."
-        },
-        "hi": {
-          "question": "ISRO के दूसरी पीढ़ी के NavIC उपग्रह NVS-03 में L5 और S बैंड के साथ कौन-सा नया बैंड शामिल है?",
-          "options": [
-            "L1 बैंड",
-            "Ka बैंड",
-            "Ku बैंड",
-            "X बैंड"
-          ],
-          "correct_index": 0,
-          "explanation": "NVS-03 में स्वदेशी परमाणु घड़ी के साथ L5 और S बैंड के अलावा नागरिक उपयोग हेतु L1 बैंड जोड़ा गया है।"
-        }
-      }
-    },
-    {
-      "serial_no": 66,
-      "id": "2026-12-03-isro-lox-methane-nglv-test",
-      "published_date": "2026-12-03",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "SSC",
-        "DEFENCE"
-      ],
-      "subject": "Science & Space",
-      "importance": "high",
-      "source": {
-        "name": "AffairsCloud / Jobsme",
-        "url": "https://affairscloud.com/current-affairs-3-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "ISRO Successfully Tests Gas Generator of High-Thrust LOX-Methane Engine for NGLV",
-          "bullets": [
-            "ISRO successfully tested the gas generator of its high-thrust Liquid Oxygen (LOX)–Methane engine in December 2026.",
-            "The engine will power India's reusable Next Generation Launch Vehicle (NGLV), also named 'Soorya'.",
-            "LOX-Methane burns cleaner with less soot than kerosene, making it ideal for reusable rocket boosters."
-          ],
-          "static_gk": "ISRO was founded on 15 August 1969 with headquarters in Bengaluru; NGLV aims to deliver up to 30 tonnes to Low Earth Orbit (LEO)."
-        },
-        "hi": {
-          "headline": "ISRO ने NGLV के लिए हाई-थ्रस्ट LOX-मीथेन इंजन के गैस जनरेटर का सफल परीक्षण किया",
-          "bullets": [
-            "ISRO ने दिसंबर 2026 में अपने हाई-थ्रस्ट लिक्विड ऑक्सीजन (LOX)-मीथेन इंजन के गैस जनरेटर का सफल परीक्षण किया।",
-            "यह इंजन भारत के पुन: प्रयोज्य नेक्स्ट जनरेशन लॉन्च व्हीकल (NGLV / 'सूर्य') को शक्ति प्रदान करेगा।",
-            "LOX-मीथेन ईंधन स्वच्छ दहन करता है, जो पुन: प्रयोज्य रॉकेट बूस्टर के लिए आदर्श है।"
-          ],
-          "static_gk": "ISRO की स्थापना 15 अगस्त 1969 को हुई थी; NGLV की लो अर्थ ऑर्बिट (LEO) में 30 टन तक पेलोड ले जाने की क्षमता प्रस्तावित है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "medium",
-        "target_exam": "UPSC",
-        "en": {
-          "question": "ISRO's high-thrust LOX-Methane engine, whose gas generator was tested in December 2026, is being developed for which launch vehicle?",
-          "options": [
-            "PSLV-XL",
-            "SSLV",
-            "Next Generation Launch Vehicle (NGLV)",
-            "GSLV Mk-II"
-          ],
-          "correct_index": 2,
-          "explanation": "The LOX-Methane engine is being developed to power ISRO's reusable Next Generation Launch Vehicle (NGLV)."
-        },
-        "hi": {
-          "question": "ISRO का हाई-थ्रस्ट LOX-मीथेन इंजन, जिसके गैस जनरेटर का परीक्षण दिसंबर 2026 में हुआ, किस प्रक्षेपण यान के लिए विकसित किया जा रहा है?",
-          "options": [
-            "PSLV-XL",
-            "SSLV",
-            "नेक्स्ट जनरेशन लॉन्च व्हीकल (NGLV)",
-            "GSLV Mk-II"
-          ],
-          "correct_index": 2,
-          "explanation": "LOX-मीथेन इंजन ISRO के पुन: प्रयोज्य नेक्स्ट जनरेशन लॉन्च व्हीकल (NGLV) के लिए विकसित किया जा रहा है।"
-        }
-      }
-    },
-    {
-      "serial_no": 67,
-      "id": "2026-12-03-international-idea-chairship-sa",
-      "published_date": "2026-12-03",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "SSC",
-        "STATE_PCS"
-      ],
-      "subject": "International Relations",
-      "importance": "medium",
-      "source": {
-        "name": "BankersAdda / ECI",
-        "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-4th-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "India Hands Over International IDEA Chairship to South Africa",
-          "bullets": [
-            "On 3 December 2026, CEC Gyanesh Kumar handed over the International IDEA Council Chairship to South Africa's Mosotho Mopeya in New Delhi.",
-            "India held the chairship for one year (Dec 2025–Dec 2026), with Mauritius and Mexico as vice-chairs.",
-            "During its tenure, India organised 45+ events across 59 election management bodies and produced 36 thematic reports."
-          ],
-          "static_gk": "International IDEA (International Institute for Democracy and Electoral Assistance) is an intergovernmental body founded in 1995 and headquartered in Stockholm, Sweden."
-        },
-        "hi": {
-          "headline": "भारत ने इंटरनेशनल IDEA की अध्यक्षता दक्षिण अफ्रीका को सौंपी",
-          "bullets": [
-            "3 दिसंबर 2026 को मुख्य चुनाव आयुक्त ज्ञानेश कुमार ने नई दिल्ली में दक्षिण अफ्रीका के मोसोथो मोपेया को इंटरनेशनल IDEA की अध्यक्षता सौंपी।",
-            "भारत ने दिसंबर 2025 से दिसंबर 2026 तक एक वर्ष के लिए यह अध्यक्षता संभाली।",
-            "अपने कार्यकाल में भारत ने 59 चुनाव प्रबंधन निकायों के साथ 45+ कार्यक्रम आयोजित किए और 36 रिपोर्ट जारी कीं।"
-          ],
-          "static_gk": "इंटरनेशनल IDEA (स्थापना 1995) एक अंतर-सरकारी संगठन है जिसका मुख्यालय स्टॉकहोम, स्वीडन में है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "To which country did India formally hand over the Chairship of the International IDEA Council on 3 December 2026?",
-          "options": [
-            "Brazil",
-            "South Africa",
-            "Mauritius",
-            "Mexico"
-          ],
-          "correct_index": 1,
-          "explanation": "CEC Gyanesh Kumar handed over the International IDEA Council Chairship to South Africa on 3 December 2026."
-        },
-        "hi": {
-          "question": "भारत ने 3 दिसंबर 2026 को इंटरनेशनल IDEA परिषद की अध्यक्षता किस देश को सौंपी?",
-          "options": [
-            "ब्राजील",
-            "दक्षिण अफ्रीका",
-            "मॉरीशस",
-            "मेक्सिको"
-          ],
-          "correct_index": 1,
-          "explanation": "मुख्य चुनाव आयुक्त ज्ञानेश कुमार ने 3 दिसंबर 2026 को इंटरनेशनल IDEA की अध्यक्षता दक्षिण अफ्रीका को सौंपी।"
-        }
-      }
-    },
-    {
-      "serial_no": 68,
-      "id": "2026-12-03-india-germany-p75i-submarines",
-      "published_date": "2026-12-03",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "DEFENCE",
-        "UPSC",
-        "SSC"
-      ],
-      "subject": "Defence",
-      "importance": "high",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-3-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "India & Germany Finalise Terms for $8 Billion Project-75(I) Submarine Deal",
-          "bullets": [
-            "India and Germany finalised commercial terms for an ~$8 billion (~₹70,000 crore) Project-75(I) deal for 6 Type 214 AIP submarines.",
-            "Executed under DAP 2020's Strategic Partnership model between Mazagon Dock Shipbuilders (MDL) and Germany's TKMS.",
-            "MDL will build the submarines in India with 45% to 60% indigenous content, pending final CCS approval."
-          ],
-          "static_gk": "Air-Independent Propulsion (AIP) allows conventional diesel-electric submarines to remain submerged for weeks without surfacing to snorkel."
-        },
-        "hi": {
-          "headline": "भारत और जर्मनी ने $8 बिलियन के प्रोजेक्ट-75(I) पनडुब्बी सौदे की शर्तों को अंतिम रूप दिया",
-          "bullets": [
-            "भारत और जर्मनी ने प्रोजेक्ट-75(I) के तहत 6 टाइप-214 AIP पनडुब्बियों के ~$8 बिलियन (~₹70,000 करोड़) सौदे की वाणिज्यिक शर्तों को अंतिम रूप दिया।",
-            "यह परियोजना मझगांव डॉक शिपबिल्डर्स (MDL) और जर्मनी के TKMS के बीच रणनीतिक साझेदारी मॉडल के तहत लागू होगी।",
-            "इनमें 45% से 60% स्वदेशी सामग्री होगी।"
-          ],
-          "static_gk": "एयर-इंडिपेंडेंट प्रोपल्शन (AIP) पारंपरिक पनडुब्बियों को सतह पर आए बिना लंबे समय तक पानी के भीतर रहने में सक्षम बनाता है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "medium",
-        "target_exam": "DEFENCE",
-        "en": {
-          "question": "Which Indian shipyard partnered with Germany's ThyssenKrupp Marine Systems (TKMS) under Project-75(I) to build six AIP submarines?",
-          "options": [
-            "Garden Reach Shipbuilders",
-            "Mazagon Dock Shipbuilders (MDL)",
-            "Cochin Shipyard",
-            "Hindustan Shipyard"
-          ],
-          "correct_index": 1,
-          "explanation": "Mazagon Dock Shipbuilders Limited (MDL) partnered with Germany's TKMS as the sole technically compliant bidder under Project-75(I)."
-        },
-        "hi": {
-          "question": "प्रोजेक्ट-75(I) के तहत छह AIP पनडुब्बियां बनाने के लिए किस भारतीय शिपयार्ड ने जर्मनी के TKMS के साथ साझेदारी की है?",
-          "options": [
-            "गार्डन रीच शिपबिल्डर्स",
-            "मझगांव डॉक शिपबिल्डर्स (MDL)",
-            "कोचीन शिपयार्ड",
-            "हिंदुस्तान शिपयार्ड"
-          ],
-          "correct_index": 1,
-          "explanation": "मझगांव डॉक शिपबिल्डर्स लिमिटेड (MDL) ने जर्मनी के TKMS के साथ प्रोजेक्ट-75(I) के तहत साझेदारी की है।"
         }
       }
     }
