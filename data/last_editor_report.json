@@ -1,207 +1,206 @@
 {
-  "run_at": "2026-12-25T07:21:04+05:30",
-  "candidates": 88,
-  "picked": 8,
-  "published": 5,
-  "gemini_calls": 20,
+  "run_at": "2026-12-26T07:36:30+05:30",
+  "candidates": 82,
+  "picked": 7,
+  "published": 4,
+  "gemini_calls": 32,
   "top_scored": [
     {
-      "score": 10.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Lok Sabha clears three GST Bills removing officials’ power to arrest, increasing prosecution ceiling",
-      "why": "Major tax reform decriminalizing GST offenses passed in Parliament."
-    },
-    {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Union Home Minister Shri Amit Shah Performs Bhoomi Poojan for Asia’s First Telecom Manufacturing Zone in Gwalior, Highlights India’s Digital Transformation as Broadband Connections Surge to 106 Crore and Data Costs Drop to ₹7 per GB",
-      "why": "Groundbreaking for Asia's first Telecom Manufacturing Zone in Gwalior."
+      "title": "India Takes Major Leap in Pension Reforms; ‘One Pensioner, One Portal’ to Bring Multiple Pension Services Under One Digital Platform: Dr. Jitendra Singh",
+      "why": "Major digital governance initiative unifying multiple pension services onto one platform."
     },
     {
       "score": 9.0,
-      "level": "ADVANCED",
+      "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "30 Years of PESA Act Marked with Release of Commemorative Postage Stamp & Launch of PESA App",
-      "why": "30th anniversary of landmark PESA Act marked with app launch."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah performs ground-breaking ceremony of the country’s first Telecom Manufacturing Zone (TMZ) in Gwalior, Madhya Pradesh",
-      "why": "Bhoomi Poojan performed for India's first Telecom Manufacturing Zone."
+      "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
+      "why": "DRDO achieves key milestone with successful deep dive trials of HE-AUV."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Karnataka sets up India’s first Directorate of Consumer Affairs",
-      "why": "India's first state Directorate of Consumer Affairs established in Karnataka."
+      "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
+      "why": "Policy framework revamp for Model Bilateral Investment Treaty by Cabinet."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "IT Ministry puts out AI regulation consultation paper",
-      "why": "IT Ministry issues crucial consultation paper on governing AI models."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
-      "why": "Major policy decision expanding MGNREGA job days in drought areas."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Bill to raise FDI limit in PSU banks sent to Standing Committee",
-      "why": "Key banking reform bill seeking to increase FDI in PSBs."
+      "title": "For first time in decades, no CRPF personnel was killed this year, says Union Minister Amit Shah",
+      "why": "Significant security milestone and tribute to historical commander Lachit Borphukan."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu Business/Economy",
-      "title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
-      "why": "Key macro economic data on Net FDI and Current Account Deficit."
+      "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+      "why": "Major SEBI regulatory decision scrapping FPI additional disclosure framework."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Ministry of Women and Child Development to observe 'Veer Baal Diwas' at the national level; 'Pradhan Mantri Rashtriya Bal Puraskar' to be conferred tomorrow",
+      "why": "National observance of Veer Baal Diwas and Pradhan Mantri Rashtriya Bal Puraskar."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "PARLIAMENT QUESTION: STATUS OF ADVANCES MADE UNDER NATIONAL QUANTUM MISSION",
-      "why": "Parliamentary status report on advances under National Quantum Mission."
+      "title": "MoHUA Strengthens ULB Capacity to Leverage Carbon Credits for Urban Infrastructure Financing",
+      "why": "Initiative empowering urban local bodies to use carbon credits for infrastructure."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Delimitation and the risk of erasing a political voice",
-      "why": "Analysis of constitutional delimitation laws and SC/ST political representation."
+      "title": "Lok Sabha to take up JPC extension motions on simultaneous elections, higher education Bills on December 28",
+      "why": "Major legislative and parliamentary developments on simultaneous elections."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "PM Modi hails Cabinet's approval of railway projects in Odisha, highways expansion in Andhra Pradesh, Telangana",
-      "why": "Union Cabinet approval for major railway and highway infrastructure projects."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "CSIR-NIIST in Keralam bags honours in national-level assessment",
-      "why": "National R&D institute translation score ranking by NITI Aayog."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu Business/Economy",
-      "title": "Food inflation broadens as price pressures spread across states: RBI",
-      "why": "RBI report detailing food inflation trends and CPI target breach."
+      "title": "Bengal CM launches ₹1,610 crore agriculture scheme for 33 lakh farmers",
+      "why": "Major state financial assistance scheme launched for farmers."
     },
     {
       "score": 7.0,
-      "level": "ADVANCED",
+      "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "INDIA LAUNCHES BRICS ARTISTS’ REGISTRY PILOT INITIATIVE TO STRENGTHEN CULTURAL COOPERATION",
-      "why": "India launches BRICS Artists' Registry pilot for cultural cooperation."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Gujarat Advances Sustainable Road Infrastructure Through Tripartite Agreement on ECOFIX® Technology",
-      "why": "Gujarat signs agreement for sustainable road infrastructure using ECOFIX technology."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "India, Nepal committed to taking ties to new heights: Modi",
-      "why": "High-level bilateral talk between Indian PM and Nepal Prime Minister."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
-      "why": "Heritage concern involving Virupaksha Temple at UNESCO site Hampi."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Ahom General Lachit’s statue to be unveiled at CRPF centre in Madhya Pradesh",
-      "why": "Unveiling of General Lachit Borphukan's statue at CRPF center."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "BJP MP Baijayant Panda introduces Bills on AI deepfakes, children’s online safety",
-      "why": "Private member's bill addressing AI deepfakes and consent."
+      "title": "BIS Introduces Indian Standard IS 20326:2026 for Children’s Plastic Feeding and Drinking Products",
+      "why": "New BIS safety standard introduced for child plastic feeding products."
     },
     {
       "score": 7.0,
       "level": "BASIC",
+      "source": "PIB India",
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah attends 63rd Raising Day celebrations of Sashastra Seema Bal as Chief Guest in Bhopal, Madhya Pradesh",
+      "why": "Sashastra Seema Bal observed its 63rd Raising Day in Bhopal."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "PM to chair sixth National Conference of Chief Secretaries in Delhi on 26-27 December",
+      "why": "PM chairs sixth National Conference of Chief Secretaries for policy alignment."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "‘Veer Baal Diwas’ to be observed across A.P. schools on December 26",
-      "why": "Observance of Veer Baal Diwas honoring martyrdom of Sahibzadas."
+      "title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
+      "why": "Pilot battery-energy storage projects planned for grid efficiency in Andhra Pradesh."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "U.P. govt. failed to provide 100 days of work under MGNREGA, says Congress",
+      "why": "CAG audit report findings on MGNREGA implementation efficiency."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Interpol issues Silver Notice against wanted drug trafficker",
+      "why": "Interpol notice types are frequently asked in competitive exams."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Centre approves 2 lakh houses for Telangana, State seeks another 9.42 lakh",
+      "why": "Central housing scheme allocation for Telangana state."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
+      "why": "Draft state policy targeting midlife women's health and hysterectomy controls."
     },
     {
       "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "‘A Major Effort to Bring Indian Heritage to the Fore,’ Says West Bengal CM Suvendu Adhikari at Inaugural World Girmitiya Games Launch in Kolkata",
-      "why": "Inaugural World Girmitiya Games launched in Kolkata highlighting heritage."
+      "title": "Atal Ji’s Birth Anniversary: Shivraj Singh Chouhan Announces ₹401 Crore for Rural Roads and 43 Bridges in Telangana",
+      "why": "Union Minister announces funds for rural infrastructure development in Telangana."
+    },
+    {
+      "score": 6.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah unveils the statue of Assam’s valiant Ahom General Lachit Borphukan in Neemuch, Madhya Pradesh",
+      "why": "Statue of legendary Ahom General Lachit Borphukan unveiled in Madhya Pradesh."
+    },
+    {
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "A new case study “From Gujarat to India: Digital Governance and Lessons for the World” highlights transformation of public service delivery, expansion of of financial inclusion through digital reforms",
+      "why": "Case study analyzing India's digital governance transformation and public service delivery."
+    },
+    {
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Centre for Trade and Investment Law and Chanakya National Law University organise first India-Peru Joint WTO Chairs Programme Academic Research Conference on gender and international trade",
+      "why": "Joint academic research conference on gender and international trade under WTO."
     },
     {
       "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "MoSJE to Expand Partnership with Spiritual Organisations under Nasha Mukt Bharat Abhiyaan",
-      "why": "Nasha Mukt Bharat Abhiyaan expands partnerships with spiritual bodies."
+      "title": "Year-End Review 2026: Ministry of New and Renewable Energy",
+      "why": "Year-end review highlighting achievements and initiatives in renewable energy sector."
     },
     {
       "score": 6.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
-      "why": "Private Member Bill introduced in Parliament seeking legal guarantee for MSP."
+      "title": "Congress faces uphill task to head Ladakh hill councils after 13 nominations by L-G",
+      "why": "Governance dynamics in Ladakh Autonomous Hill Development Councils."
     },
     {
       "score": 6.0,
-      "level": "BASIC",
+      "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Paris Viswanadhan passes away",
-      "why": "Obituary of prominent Indian visual artist Paris Viswanadhan."
+      "title": "B-SMILE controls 94% of Bengaluru’s roadworks funds, raising decentralisation concerns",
+      "why": "Urban governance concern regarding parastatals weakening 74th Amendment decentralization."
+    },
+    {
+      "score": 5.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "MDoNER Convenes Brainstorming Session with Chief Secretaries of North Eastern States",
+      "why": "Governance brainstorming session for North Eastern region development."
     }
   ],
   "rejected": [
     {
-      "title": "30 Years of PESA Act Marked with Release of Commemorative Postage Stamp & Launch of PESA App",
+      "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
       "reason": "fact check",
       "problems": [
-        "Bullet 2 contains details not supported by the source ('to honor the evolution of tribal self-governance across Fifth Schedule areas').",
-        "Bullet 3 contains details not supported by the source ('to enhance digital monitoring, capacity building, and effective local implementation')."
+        "Bullets contain facts not supported by the source, such as details regarding navigational accuracy, deep-sea operational capabilities, indigenous platform status, and national maritime security framework."
       ]
     },
     {
-      "title": "PARLIAMENT QUESTION: STATUS OF ADVANCES MADE UNDER NATIONAL QUANTUM MISSION",
+      "title": "Ministry of Women and Child Development to observe 'Veer Baal Diwas' at the national level; 'Pradhan Mantri Rashtriya Bal Puraskar' to be conferred tomorrow",
       "reason": "fact check",
       "problems": [
-        "Bullets include specific details about the response highlights, mission aims, and country ('India') that are absent from the provided source."
+        "The headline and bullets mention the Sahibzades, the four sons of Guru Gobind Singh Ji, which is absent from the SOURCE."
       ]
     },
     {
-      "title": "Food inflation broadens as price pressures spread across states: RBI",
+      "title": "Lok Sabha to take up JPC extension motions on simultaneous elections, higher education Bills on December 28",
       "reason": "fact check",
       "problems": [
-        "Bullet 3 mentions 'persistent surges in food prices continue to drive overall retail inflation', which contains details not supported by the source text."
+        "The headline and bullets include specific dates and topics (December 28, simultaneous elections, higher education bills) not mentioned in the source title and summary."
       ]
     }
   ]

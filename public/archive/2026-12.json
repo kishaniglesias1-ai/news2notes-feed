@@ -1,8 +1,271 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 187,
+  "total_cards": 191,
   "cards": [
+    {
+      "serial_no": 188,
+      "id": "n2n-2026-12-26-0188",
+      "published_date": "2026-12-26",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "SSC"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355311"
+      },
+      "content": {
+        "en": {
+          "headline": "Government Launches 'One Pensioner, One Portal' Initiative for Pension Reforms",
+          "bullets": [
+            "Union Minister Dr. Jitendra Singh announced the 'One Pensioner, One Portal' initiative to streamline pension services.",
+            "The initiative aims to integrate multiple pension-related services under a unified single digital platform for central pensioners.",
+            "This reform aims to enhance ease of living, improve transparency, and ensure seamless delivery of services to retirees."
+          ],
+          "static_gk": "The Department of Pension and Pensioners' Welfare (DoPPW), established in 1985 under the Ministry of Personnel, Public Grievances and Pensions, serves as the nodal department for formulating central pension policies."
+        },
+        "hi": {
+          "headline": "पेंशन सुधार: सरकार ने 'एक पेंशनभोगी, एक पोर्टल' पहल की शुरुआत की",
+          "bullets": [
+            "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने पेंशन सेवाओं को सुगम बनाने के लिए 'एक पेंशनभोगी, एक पोर्टल' पहल की घोषणा की।",
+            "इस पहल का उद्देश्य केंद्रीय पेंशनभोगियों के लिए कई पेंशन सेवाओं को एक एकीकृत डिजिटल प्लेटफॉर्म पर लाना है।",
+            "इसका मुख्य उद्देश्य सेवानिवृत्त कर्मचारियों के लिए जीवन को आसान बनाना (इज़ ऑफ लिविंग), पारदर्शिता बढ़ाना और निर्बाध सेवा वितरण सुनिश्चित करना है।"
+          ],
+          "static_gk": "पेंशन और पेंशनभोगी कल्याण विभाग (DoPPW), जिसकी स्थापना 1985 में कार्मिक, लोक शिकायत और पेंशन मंत्रालय के तहत की गई थी, केंद्र सरकार के कर्मचारियों के लिए पेंशन नीतियां बनाने वाला नोडल विभाग है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to pension administration in India, consider the following statements regarding the 'One Pensioner, One Portal' initiative:\n1. It aims to integrate multiple pension services under a unified digital platform.\n2. The Department of Pension and Pensioners' Welfare functions under the Union Ministry of Finance.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Statement 1 is correct as the initiative integrates various pension services onto a single digital platform. Statement 2 is incorrect because the Department of Pension and Pensioners' Welfare operates under the Ministry of Personnel, Public Grievances and Pensions, not the Ministry of Finance."
+        },
+        "hi": {
+          "question": "भारत में पेंशन प्रशासन के संदर्भ में, 'एक पेंशनभोगी, एक पोर्टल' पहल के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका उद्देश्य कई पेंशन सेवाओं को एक एकीकृत डिजिटल प्लेटफॉर्म के तहत लाना है।\n2. पेंशन और पेंशनभोगी कल्याण विभाग केंद्रीय वित्त मंत्रालय के अधीन कार्य करता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "कथन 1 सही है क्योंकि यह पहल विभिन्न पेंशन सेवाओं को एक ही डिजिटल प्लेटफॉर्म पर एकीकृत करती है। कथन 2 गलत है क्योंकि पेंशन और पेंशनभोगी कल्याण विभाग (DoPPW) कार्मिक, लोक शिकायत और पेंशन मंत्रालय के अधीन कार्य करता है, न कि वित्त मंत्रालय के अधीन।"
+        }
+      }
+    },
+    {
+      "serial_no": 189,
+      "id": "n2n-2026-12-26-0189",
+      "published_date": "2026-12-26",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Cabinet Approves Revamped Model Bilateral Investment Treaty to Boost Foreign Capital",
+          "bullets": [
+            "The Union Cabinet has approved a revamped Model Bilateral Investment Treaty to attract higher foreign investment.",
+            "The newly approved framework replaces the older version of the Model BIT approved by the Union Cabinet in 2015.",
+            "The initiative reflects India's strategy to modernize its investment protection standards while streamlining foreign capital inflows."
+          ],
+          "static_gk": "Bilateral Investment Treaties (BITs) in India are negotiated primarily under the Department of Economic Affairs, Ministry of Finance. Foreign investments and capital flows in India are broadly governed under the Foreign Exchange Management Act (FEMA), 1999."
+        },
+        "hi": {
+          "headline": "केंद्रीय मंत्रिमंडल ने संशोधित मॉडल द्विपक्षीय निवेश संधि को दी मंजूरी",
+          "bullets": [
+            "केंद्रीय मंत्रिमंडल ने देश में विदेशी निवेश को बढ़ावा देने के उद्देश्य से संशोधित मॉडल द्विपक्षीय निवेश संधि (BIT) को मंजूरी दी है।",
+            "यह नया ढांचा वर्ष 2015 में प्रधानमंत्री की अध्यक्षता वाले केंद्रीय मंत्रिमंडल द्वारा स्वीकृत पुराने मॉडल BIT का स्थान लेगा।",
+            "इसका मुख्य उद्देश्य भारत के निवेश संरक्षण मानकों को आधुनिक बनाना तथा विदेशी पूंजी के आगमन को अधिक सुगम बनाना है।"
+          ],
+          "static_gk": "भारत में द्विपक्षीय निवेश संधियों (BITs) पर मुख्य रूप से वित्त मंत्रालय के आर्थिक कार्य विभाग के तहत बातचीत की जाती है। भारत में विदेशी निवेश को मुख्य रूप से विदेशी मुद्रा प्रबंधन अधिनियम (FEMA), 1999 के तहत विनियमित किया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to Bilateral Investment Treaties (BITs) in India, consider the following statements:\n1. The revamped Model BIT replaces the earlier version approved by the Cabinet in 2015.\n2. In India, Bilateral Investment Treaties are primarily administered and negotiated under the Department of Economic Affairs, Ministry of Finance.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "Both 1 and 2",
+            "1 only",
+            "2 only",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Both statements are correct. The Union Cabinet approved a revamped Model BIT replacing the 2015 version, and BIT negotiations in India are handled by the Department of Economic Affairs under the Ministry of Finance."
+        },
+        "hi": {
+          "question": "भारत में द्विपक्षीय निवेश संधियों (BITs) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. संशोधित मॉडल BIT वर्ष 2015 में मंत्रिमंडल द्वारा स्वीकृत पिछले संस्करण को प्रतिस्थापित करता है।\n2. भारत में, द्विपक्षीय निवेश संधियों का प्रशासन और बातचीत मुख्य रूप से वित्त मंत्रालय के आर्थिक कार्य विभाग के अंतर्गत की जाती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "1 और 2 दोनों",
+            "केवल 1",
+            "केवल 2",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "दोनों कथन सही हैं। केंद्रीय मंत्रिमंडल ने 2015 के संस्करण के स्थान पर नए मॉडल BIT को मंजूरी दी है, तथा भारत में BIT संधियों का संचालन वित्त मंत्रालय के आर्थिक कार्य विभाग द्वारा किया जाता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 190,
+      "id": "n2n-2026-12-26-0190",
+      "published_date": "2026-12-26",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "DEFENCE",
+        "SSC"
+      ],
+      "subject": "Defence & Security",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/for-first-time-in-decades-no-crpf-personnel-was-killed-this-year-says-union-minister-amit-shah/article71857024.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Union Home Minister Unveils Lachit Borphukan Statue at CRPF Neemuch Centre",
+          "bullets": [
+            "Union Home Minister Amit Shah stated that no CRPF personnel was killed this year, a milestone achieved for the first time in decades.",
+            "Speaking at the Central Reserve Police Force (CRPF) Group Centre in Neemuch, Madhya Pradesh, the Minister highlighted operational security achievements.",
+            "During the visit to Neemuch, the Home Minister also unveiled a statue of legendary Ahom military commander Lachit Borphukan."
+          ],
+          "static_gk": "The CRPF was originally raised as the Crown Representative's Police at Neemuch in 1939 before being renamed under the CRPF Act, 1949. It operates under the Ministry of Home Affairs for internal security."
+        },
+        "hi": {
+          "headline": "केंद्रीय गृह मंत्री ने नीमच CRPF ग्रुप सेंटर में लाचित बोरफुकन की प्रतिमा का अनावरण किया",
+          "bullets": [
+            "केंद्रीय गृह मंत्री अमित शाह ने कहा कि दशकों में पहली बार इस वर्ष कोई भी सीआरपीएफ (CRPF) जवान शहीद नहीं हुआ है।",
+            "मध्य प्रदेश के नीमच स्थित केंद्रीय रिजर्व पुलिस बल (CRPF) ग्रुप सेंटर में एक कार्यक्रम के दौरान यह घोषणा की गई।",
+            "इस यात्रा के दौरान गृह मंत्री ने अहोम साम्राज्य के प्रसिद्ध सेनापति लाचित बोरफुकन की प्रतिमा का भी अनावरण किया।"
+          ],
+          "static_gk": "सीआरपीएफ की स्थापना 1939 में नीमच में 'क्राउन रिप्रेजेंटेटिव्स पुलिस' के रूप में हुई थी, जिसे सीआरपीएफ अधिनियम, 1949 के तहत नाम बदलकर गृह मंत्रालय के अधीन लाया गया।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Consider the following statements regarding the Central Reserve Police Force (CRPF) and historical figures:\n1. CRPF traces its origin to Neemuch, Madhya Pradesh, where it was originally raised as the Crown Representative's Police in 1939.\n2. Lachit Borphukan was a commander of the Ahom Kingdom known for his leadership in the Battle of Saraighat (1671).\nWhich of the statements given above is/are correct?",
+          "options": [
+            "Both 1 and 2",
+            "1 only",
+            "2 only",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Both statements are correct. CRPF was established as the Crown Representative's Police at Neemuch in 1939, and Lachit Borphukan famously defeated the Mughal forces at the Battle of Saraighat in 1671."
+        },
+        "hi": {
+          "question": "केंद्रीय रिजर्व पुलिस बल (CRPF) और ऐतिहासिक हस्तियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सीआरपीएफ का मूल इतिहास नीमच, मध्य प्रदेश से जुड़ा है, जहां इसे 1939 में क्राउन रिप्रेजेंटेटिव पुलिस के रूप में गठित किया गया था।\n2. लाचित बोरफुकन अहोम साम्राज्य के एक सेनापति थे जिन्हें सराईघाट के युद्ध (1671) में उनके नेतृत्व के लिए जाना जाता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "1 और 2 दोनों",
+            "केवल 1",
+            "केवल 2",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "दोनों कथन सही हैं। सीआरपीएफ की स्थापना 1939 में नीमच में क्राउन रिप्रेजेंटेटिव पुलिस के रूप में हुई थी, और लाचित बोरफुकन ने 1671 में सराईघाट की लड़ाई में मुगलों को पराजित किया था।"
+        }
+      }
+    },
+    {
+      "serial_no": 191,
+      "id": "n2n-2026-12-26-0191",
+      "published_date": "2026-12-26",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "SEBI Scraps Additional Disclosure Framework for Foreign Portfolio Investors",
+          "bullets": [
+            "Securities and Exchange Board of India (SEBI) scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors at its 216th Board meeting.",
+            "The ADF framework was originally introduced in August 2023 in the aftermath of the Adani-Hindenburg controversy.",
+            "The regulatory decision aims to improve the ease of investment for foreign funds in domestic capital markets."
+          ],
+          "static_gk": "SEBI was established as a statutory body under the Securities and Exchange Board of India Act, 1992. Headquartered in Mumbai, it functions as the principal regulator for capital markets in India."
+        },
+        "hi": {
+          "headline": "सेबी ने विदेशी पोर्टफोलियो निवेशकों के लिए अतिरिक्त प्रकटीकरण ढांचा समाप्त किया",
+          "bullets": [
+            "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) ने अपनी 216वीं बोर्ड बैठक में विदेशी पोर्टफोलियो निवेशकों (FPIs) के लिए अतिरिक्त प्रकटीकरण ढांचे (ADF) को समाप्त कर दिया।",
+            "यह प्रकटीकरण ढांचा मूल रूप से अडानी-हिंडनबर्ग विवाद के बाद अगस्त 2023 में पेश किया गया था।",
+            "इस फैसले का मुख्य उद्देश्य घरेलू पूंजी बाजारों में विदेशी निधियों के लिए निवेश की सुगमता को बढ़ाना है।"
+          ],
+          "static_gk": "भारतीय प्रतिभूति और विनिमय बोर्ड (सेबी) की स्थापना सेबी अधिनियम, 1992 के तहत एक वैधानिक निकाय के रूप में की गई थी। मुंबई में मुख्यालय वाला यह निकाय भारत में पूंजी बाजारों के मुख्य नियामक के रूप में कार्य करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Securities and Exchange Board of India (SEBI) and capital market regulations, consider the following statements:\n1. SEBI was established as a statutory body under the SEBI Act, 1992.\n2. SEBI scrapped the Additional Disclosure Framework (ADF) for Foreign Portfolio Investors that was introduced in August 2023.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. SEBI is a statutory body created under the SEBI Act, 1992. In its 216th Board meeting, SEBI decided to rollback the Additional Disclosure Framework (ADF) for FPIs that had been implemented in August 2023."
+        },
+        "hi": {
+          "question": "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) और पूंजी बाजार विनियमों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. सेबी की स्थापना सेबी अधिनियम, 1992 के तहत एक वैधानिक निकाय के रूप में की गई थी।\n2. सेबी ने विदेशी पोर्टफोलियो निवेशकों (FPIs) के लिए अगस्त 2023 में लागू किए गए अतिरिक्त प्रकटीकरण ढांचे (ADF) को समाप्त कर दिया है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। सेबी, सेबी अधिनियम 1992 के तहत एक वैधानिक निकाय है। अपनी 216वीं बोर्ड बैठक में, सेबी ने एफपीआई के लिए अगस्त 2023 में शुरू किए गए अतिरिक्त प्रकटीकरण ढांचे (ADF) को समाप्त कर दिया है।"
+        }
+      }
+    },
     {
       "serial_no": 183,
       "id": "n2n-2026-12-25-0183",
