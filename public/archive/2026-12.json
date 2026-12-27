@@ -1,8 +1,270 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 191,
+  "total_cards": 195,
   "cards": [
+    {
+      "serial_no": 192,
+      "id": "n2n-2026-12-27-0192",
+      "published_date": "2026-12-27",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "National Affairs",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 9.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355531"
+      },
+      "content": {
+        "en": {
+          "headline": "Gandhinagar Becomes India's First Tehsil with 100% PNG Network Coverage",
+          "bullets": [
+            "Gandhinagar Tehsil located in Gujarat has officially achieved 100% Piped Natural Gas (PNG) network connectivity across all its villages.",
+            "With this achievement, it has become the very first tehsil in the entire country to reach complete PNG coverage for rural areas.",
+            "The initiative marks a major milestone in expanding domestic clean energy infrastructure to rural households across India."
+          ],
+          "static_gk": "The Petroleum and Natural Gas Regulatory Board (PNGRB) was constituted under the PNGRB Act, 2006. It regulates the downstream petroleum and natural gas sector in India and is headquartered in New Delhi."
+        },
+        "hi": {
+          "headline": "गांधीनगर बना 100% पीएनजी कवरेज वाला भारत का पहला तहसील",
+          "bullets": [
+            "गुजरात का गांधीनगर तहसील अपने सभी गांवों में 100% पाइप प्राकृतिक गैस (PNG) नेटवर्क कनेक्टिविटी हासिल करने वाला पहला तहसील बना है।",
+            "इस उपलब्धि के साथ, यह ग्रामीण क्षेत्रों में पूर्ण पीएनजी नेटवर्क कवरेज तक पहुंचने वाला देश का पहला तहसील बन गया है।",
+            "यह पहल भारत भर के ग्रामीण परिवारों तक घरेलू स्वच्छ ऊर्जा अवसंरचना का विस्तार करने में एक महत्वपूर्ण मील का पत्थर है।"
+          ],
+          "static_gk": "पेट्रोलियम और प्राकृतिक गैस नियामक बोर्ड (PNGRB) की स्थापना PNGRB अधिनियम, 2006 के तहत की गई थी। यह भारत में डाउनस्ट्रीम पेट्रोलियम और प्राकृतिक गैस क्षेत्र को नियंत्रित करता है और इसका मुख्यालय नई दिल्ली में है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking",
+        "en": {
+          "question": "Which tehsil recently became the first in India to achieve 100% Piped Natural Gas (PNG) network connectivity across all its villages?",
+          "options": [
+            "Gandhinagar Tehsil",
+            "Mehsana Tehsil",
+            "Anand Tehsil",
+            "Vadodara Tehsil"
+          ],
+          "correct_index": 0,
+          "explanation": "Gandhinagar Tehsil in Gujarat became the first tehsil in India to have 100% of its villages connected to a Piped Natural Gas (PNG) network."
+        },
+        "hi": {
+          "question": "हाल ही में कौन सा तहसील अपने सभी गांवों में 100% पाइप प्राकृतिक गैस (PNG) नेटवर्क कनेक्टिविटी हासिल करने वाला भारत का पहला तहसील बना?",
+          "options": [
+            "गांधीनगर तहसील",
+            "महसाणा तहसील",
+            "आनंद तहसील",
+            "वडोदरा तहसील"
+          ],
+          "correct_index": 0,
+          "explanation": "गुजरात का गांधीनगर तहसील अपने 100% गांवों को पाइप प्राकृतिक गैस (PNG) नेटवर्क से जोड़ने वाला भारत का पहला तहसील बन गया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 193,
+      "id": "n2n-2026-12-27-0193",
+      "published_date": "2026-12-27",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "Awards & Sports",
+      "importance": "HIGH",
+      "level": "BASIC",
+      "ai_score": 9.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355482"
+      },
+      "content": {
+        "en": {
+          "headline": "President of India Presents Pradhan Mantri Rashtriya Bal Puraskar",
+          "bullets": [
+            "The President of India conferred the prestigious Pradhan Mantri Rashtriya Bal Puraskar at an official ceremony.",
+            "The national award honours children for exceptional abilities and outstanding accomplishments in diverse fields.",
+            "Categories for this annual civilian recognition include bravery, art, culture, environment, innovation, science, and social service."
+          ],
+          "static_gk": "The Pradhan Mantri Rashtriya Bal Puraskar is awarded annually by the Ministry of Women and Child Development to eligible children residing in India."
+        },
+        "hi": {
+          "headline": "भारत की राष्ट्रपति ने प्रदान किए 'प्रधानमंत्री राष्ट्रीय बाल पुरस्कार'",
+          "bullets": [
+            "भारत की राष्ट्रपति ने एक आधिकारिक समारोह में प्रतिष्ठित 'प्रधानमंत्री राष्ट्रीय बाल पुरस्कार' प्रदान किए।",
+            "यह राष्ट्रीय पुरस्कार विभिन्न क्षेत्रों में असाधारण क्षमताओं और उत्कृष्ट उपलब्धियों के लिए बच्चों को सम्मानित करता है।",
+            "इस वार्षिक सम्मान की श्रेणियों में बहादुरी, कला, संस्कृति, पर्यावरण, नवाचार, विज्ञान और समाज सेवा शामिल हैं।"
+          ],
+          "static_gk": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रतिवर्ष महिला एवं बाल विकास मंत्रालय द्वारा भारत में निवास करने वाले योग्य बच्चों को प्रदान किए जाते हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "EASY",
+        "target_exam": "SSC",
+        "en": {
+          "question": "Who confers the Pradhan Mantri Rashtriya Bal Puraskar to the awardees?",
+          "options": [
+            "President of India",
+            "Prime Minister of India",
+            "Union Sports Minister",
+            "Vice President of India"
+          ],
+          "correct_index": 0,
+          "explanation": "The Pradhan Mantri Rashtriya Bal Puraskar is conferred by the President of India to recognize exceptional achievements of children."
+        },
+        "hi": {
+          "question": "पुरस्कार विजेताओं को 'प्रधानमंत्री राष्ट्रीय बाल पुरस्कार' कौन प्रदान करता है?",
+          "options": [
+            "भारत के राष्ट्रपति",
+            "भारत के प्रधानमंत्री",
+            "केंद्रीय खेल मंत्री",
+            "भारत के उपराष्ट्रपति"
+          ],
+          "correct_index": 0,
+          "explanation": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार भारत के राष्ट्रपति द्वारा बच्चों की असाधारण उपलब्धियों को सम्मानित करने के लिए प्रदान किया जाता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 194,
+      "id": "n2n-2026-12-27-0194",
+      "published_date": "2026-12-27",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "RAILWAYS"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Centre Proposes Separate Regulatory Framework for High-Speed Bullet Trains",
+          "bullets": [
+            "The Centre has proposed a dedicated regulatory framework and safety oversight for bullet train operations in India.",
+            "The Bill introduces the term 'notified railway' to empower the central government to designate specific railway routes.",
+            "Designated notified railways can be exempted from any provisions of the existing Railways Act to ensure specialized safety regulations."
+          ],
+          "static_gk": "Under Entry 22 of the Union List in the Seventh Schedule of the Constitution of India, Railways falls under the exclusive legislative domain of Parliament. Statutory regulation of rail transport is primarily governed by the Railways Act, 1989."
+        },
+        "hi": {
+          "headline": "केंद्र ने बुलेट ट्रेनों के लिए अलग नियामक ढांचे का प्रस्ताव रखा",
+          "bullets": [
+            "केंद्र सरकार ने भारत में बुलेट ट्रेन संचालन के लिए एक समर्पित नियामक ढांचे और सुरक्षा निगरानी का प्रस्ताव दिया है।",
+            "विधेयक में 'अधिसूचित रेलवे' शब्द की शुरुआत की गई है, जो सरकार को विशिष्ट रेलवे मार्गों को अधिसूचित करने का अधिकार देता है।",
+            "नामित अधिसूचित रेलवे को विशेष सुरक्षा नियमों हेतु मौजूदा रेलवे अधिनियम के प्रावधानों से छूट दी जा सकती है।"
+          ],
+          "static_gk": "भारतीय संविधान की सातवीं अनुसूची की संघ सूची (प्रविष्टि 22) के तहत 'रेलवे' संसद के अनन्य विधायी अधिकार क्षेत्र में आता है। भारत में रेल परिवहन का वैधानिक नियमन मुख्य रूप से रेलवे अधिनियम, 1989 द्वारा किया जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "HIGH",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the proposed regulatory framework for high-speed bullet trains in India, consider the following statements regarding a 'notified railway':\n1. It empowers the Central Government to designate a specific railway or part thereof for specialized regulatory oversight.\n2. A notified railway can be exempted from provisions of the existing Railways Act.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. The proposed Bill introduces the term 'notified railway', enabling the Central Government to designate specific railway sections and exempt them from existing Railways Act provisions for tailored safety oversight."
+        },
+        "hi": {
+          "question": "भारत में हाई-स्पीड बुलेट ट्रेनों के लिए प्रस्तावित नियामक ढांचे के संदर्भ में, 'अधिसूचित रेलवे' (notified railway) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह केंद्र सरकार को विशेष नियामक देखरेख के लिए किसी विशिष्ट रेलवे या उसके हिस्से को अधिसूचित करने का अधिकार देता है।\n2. अधिसूचित रेलवे को मौजूदा रेलवे अधिनियम के प्रावधानों से छूट दी जा सकती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। प्रस्तावित विधेयक में 'अधिसूचित रेलवे' शब्द शामिल किया गया है, जो केंद्र सरकार को विशिष्ट रेलवे खंडों को अधिसूचित करने और उन्हें विशेष सुरक्षा देखरेख हेतु मौजूदा रेलवे अधिनियम के प्रावधानों से छूट देने का अधिकार देता है।"
+        }
+      }
+    },
+    {
+      "serial_no": 195,
+      "id": "n2n-2026-12-27-0195",
+      "published_date": "2026-12-27",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Microfinance Debt Crisis Highlights Financial Vulnerability of Odisha Women",
+          "bullets": [
+            "Women in Odisha are experiencing severe debt traps by borrowing from multiple microfinance institutions and informal moneylenders.",
+            "Inadequate access to formal banking systems and high interest rates have forced women to take new loans for basic household expenses.",
+            "Aggressive loan recovery practices by microfinance institutions raise critical concerns regarding the efficacy of microfinance-led financial inclusion models."
+          ],
+          "static_gk": "Microfinance institutions in India are regulated by the Reserve Bank of India (RBI) following the recommendations of the Y.H. Malegam Committee (2011). Additionally, 'Money-lending and money-lenders' is a subject under Entry 30 of the State List in the Seventh Schedule of the Indian Constitution."
+        },
+        "hi": {
+          "headline": "ओडिशा में सूक्ष्म वित्त ऋण संकट ने महिलाओं की वित्तीय भेद्यता बढ़ाई",
+          "bullets": [
+            "ओडिशा में महिलाएं घरेलू खर्चों और पुराने कर्जों को चुकाने के लिए कई सूक्ष्म वित्त संस्थानों और साहूकारों से ऋण लेने के कारण ऋण जाल में फंस रही हैं।",
+            "औपचारिक बैंकिंग तक सीमित पहुंच और उच्च ब्याज दरों के कारण महिलाओं को दैनिक जरूरतों और पुराने ऋण भुगतान के लिए पुनः ऋण लेना पड़ रहा है।",
+            "सूक्ष्म वित्त संस्थानों की कठोर ऋण वसूली प्रथाओं ने सूक्ष्म वित्त संचालित वित्तीय समावेशन मॉडल की प्रभावशीलता पर प्रश्नचिह्न खड़ा किया है।"
+          ],
+          "static_gk": "भारत में सूक्ष्म वित्त संस्थानों (MFIs) को वाई. एच. मालेगाम समिति (2011) की सिफारिशों के बाद भारतीय रिजर्व बैंक द्वारा विनियमित किया जाता है। इसके अतिरिक्त, भारतीय संविधान की सातवीं अनुसूची की राज्य सूची (प्रविष्टि 30) के तहत 'साहूकारी और साहूकार' राज्य का विषय है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the microfinance sector and credit regulation in India, consider the following statements:\n1. Non-Banking Financial Company-Microfinance Institutions (NBFC-MFIs) are regulated based on the recommendations of the Y.H. Malegam Committee.\n2. 'Money-lending and money-lenders' is a subject listed under the Union List in the Seventh Schedule of the Constitution of India.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Statement 1 is correct as RBI introduced a comprehensive regulatory framework for MFIs based on the Malegam Committee report (2011). Statement 2 is incorrect because 'Money-lending and money-lenders' falls under Entry 30 of the State List (List II), not the Union List."
+        },
+        "hi": {
+          "question": "भारत में सूक्ष्म वित्त (माइक्रोफाइनेंस) क्षेत्र और ऋण विनियमन के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. गैर-बैंकिंग वित्तीय कंपनी-सूक्ष्म वित्त संस्थानों (NBFC-MFIs) को वाई. एच. मालेगाम समिति की सिफारिशों के आधार पर विनियमित किया जाता है।\n2. भारतीय संविधान की सातवीं अनुसूची के तहत 'साहूकारी और साहूकार' संघ सूची में शामिल एक विषय है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "कथन 1 सही है क्योंकि RBI ने मालेगाम समिति (2011) की रिपोर्ट के आधार पर MFIs के लिए नियामक ढांचा लागू किया था। कथन 2 गलत है क्योंकि 'साहूकारी और साहूकार' सातवीं अनुसूची की राज्य सूची (प्रविष्टि 30) का विषय है, संघ सूची का नहीं।"
+        }
+      }
+    },
     {
       "serial_no": 188,
       "id": "n2n-2026-12-26-0188",

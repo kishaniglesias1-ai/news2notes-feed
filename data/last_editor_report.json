@@ -1,206 +1,199 @@
 {
-  "run_at": "2026-12-26T07:36:30+05:30",
-  "candidates": 82,
-  "picked": 7,
+  "run_at": "2026-12-27T07:13:15+05:30",
+  "candidates": 80,
+  "picked": 6,
   "published": 4,
-  "gemini_calls": 32,
+  "gemini_calls": 16,
   "top_scored": [
     {
       "score": 9.0,
-      "level": "ADVANCED",
+      "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "India Takes Major Leap in Pension Reforms; ‘One Pensioner, One Portal’ to Bring Multiple Pension Services Under One Digital Platform: Dr. Jitendra Singh",
-      "why": "Major digital governance initiative unifying multiple pension services onto one platform."
+      "title": "Gandhinagar Tehsil in Gujarat becomes the first tehsil in the country to have 100% of its villages connected to a Piped Natural Gas (PNG) network",
+      "why": "First tehsil in India with 100 percent PNG coverage across all villages."
     },
     {
       "score": 9.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
-      "why": "DRDO achieves key milestone with successful deep dive trials of HE-AUV."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
-      "why": "Policy framework revamp for Model Bilateral Investment Treaty by Cabinet."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "For first time in decades, no CRPF personnel was killed this year, says Union Minister Amit Shah",
-      "why": "Significant security milestone and tribute to historical commander Lachit Borphukan."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
-      "why": "Major SEBI regulatory decision scrapping FPI additional disclosure framework."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Ministry of Women and Child Development to observe 'Veer Baal Diwas' at the national level; 'Pradhan Mantri Rashtriya Bal Puraskar' to be conferred tomorrow",
-      "why": "National observance of Veer Baal Diwas and Pradhan Mantri Rashtriya Bal Puraskar."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "MoHUA Strengthens ULB Capacity to Leverage Carbon Credits for Urban Infrastructure Financing",
-      "why": "Initiative empowering urban local bodies to use carbon credits for infrastructure."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Lok Sabha to take up JPC extension motions on simultaneous elections, higher education Bills on December 28",
-      "why": "Major legislative and parliamentary developments on simultaneous elections."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Bengal CM launches ₹1,610 crore agriculture scheme for 33 lakh farmers",
-      "why": "Major state financial assistance scheme launched for farmers."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "BIS Introduces Indian Standard IS 20326:2026 for Children’s Plastic Feeding and Drinking Products",
-      "why": "New BIS safety standard introduced for child plastic feeding products."
-    },
-    {
-      "score": 7.0,
       "level": "BASIC",
       "source": "PIB India",
-      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah attends 63rd Raising Day celebrations of Sashastra Seema Bal as Chief Guest in Bhopal, Madhya Pradesh",
-      "why": "Sashastra Seema Bal observed its 63rd Raising Day in Bhopal."
+      "title": "PRESIDENT OF INDIA PRESENTS PRADHAN MANTRI RASHTRIYA BAL PURASKAR",
+      "why": "President confers prestigious Pradhan Mantri Rashtriya Bal Puraskar awards."
+    },
+    {
+      "score": 9.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "List of Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees",
+      "why": "Official list of Pradhan Mantri Rashtriya Bal Puraskar awardees."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "30 Years of PESA",
+      "why": "30-year milestone of Panchayat Extension to Scheduled Areas Act."
+    },
+    {
+      "score": 8.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "President of India Presents Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) 2026 Today at Vigyan Bhawan",
+      "why": "President confers Pradhan Mantri Rashtriya Bal Puraskar 2026."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
+      "why": "Great Nicobar transhipment port project sparks tribal displacement concerns."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Centre proposes separate regulatory framework, safety oversight for bullet trains",
+      "why": "Proposed bill introduces separate regulatory framework for bullet trains"
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "PM to chair sixth National Conference of Chief Secretaries in Delhi on 26-27 December",
-      "why": "PM chairs sixth National Conference of Chief Secretaries for policy alignment."
+      "title": "Ministry of Panchayati Raj & Department of Fisheries Jointly Celebrate India’s success in lifting nearly 50 Crore Citizens out of Poverty",
+      "why": "Government event recognizing significant multidimensional poverty reduction in India."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
-      "why": "Pilot battery-energy storage projects planned for grid efficiency in Andhra Pradesh."
+      "source": "PIB India",
+      "title": "MoSJE Strengthens Educational Empowerment Of Scheduled Caste Students Through NSFDC Educational Loan Scheme",
+      "why": "Educational loan scheme by NSFDC for empowerment of Scheduled Caste students."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "U.P. govt. failed to provide 100 days of work under MGNREGA, says Congress",
-      "why": "CAG audit report findings on MGNREGA implementation efficiency."
+      "title": "Easy loans, endless debt for Odisha women",
+      "why": "Socio-economic analysis of microfinance debt cycles among rural women."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Law extending protection to unauthorised structures in Delhi till December 31, 2030, gets Presidential assent",
+      "why": "Presidential assent extending protection to Delhi unauthorized structures"
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Interpol issues Silver Notice against wanted drug trafficker",
-      "why": "Interpol notice types are frequently asked in competitive exams."
+      "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+      "why": "SEBI working on AI security guidelines and market AI model"
     },
     {
       "score": 7.0,
-      "level": "INTERMEDIATE",
+      "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Centre approves 2 lakh houses for Telangana, State seeks another 9.42 lakh",
-      "why": "Central housing scheme allocation for Telangana state."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
-      "why": "Draft state policy targeting midlife women's health and hysterectomy controls."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Atal Ji’s Birth Anniversary: Shivraj Singh Chouhan Announces ₹401 Crore for Rural Roads and 43 Bridges in Telangana",
-      "why": "Union Minister announces funds for rural infrastructure development in Telangana."
+      "title": "Nari Shakti Vandan Adhiniyam will transform women’s political representation, says Nirmala Sitharaman",
+      "why": "Union Finance Minister highlights Nari Shakti Vandan Adhiniyam constitutional impact"
     },
     {
       "score": 6.0,
       "level": "BASIC",
       "source": "PIB India",
-      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah unveils the statue of Assam’s valiant Ahom General Lachit Borphukan in Neemuch, Madhya Pradesh",
-      "why": "Statue of legendary Ahom General Lachit Borphukan unveiled in Madhya Pradesh."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "A new case study “From Gujarat to India: Digital Governance and Lessons for the World” highlights transformation of public service delivery, expansion of of financial inclusion through digital reforms",
-      "why": "Case study analyzing India's digital governance transformation and public service delivery."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Centre for Trade and Investment Law and Chanakya National Law University organise first India-Peru Joint WTO Chairs Programme Academic Research Conference on gender and international trade",
-      "why": "Joint academic research conference on gender and international trade under WTO."
+      "title": "National Programme for Veer Baal Diwas 2026 Held at Bharat Mandapam, New Delhi",
+      "why": "National observance marking the sacrifice of the Four Sahibzadas."
     },
     {
       "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Year-End Review 2026: Ministry of New and Renewable Energy",
-      "why": "Year-end review highlighting achievements and initiatives in renewable energy sector."
+      "title": "MoSJE Strengthens Partnership with Spiritual Organisations under Nasha Mukt Bharat Abhiyaan",
+      "why": "Social justice ministry expands Nasha Mukt Bharat Abhiyaan partnerships."
+    },
+    {
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean Energy Transition: Year-End Review 2026 of Ministry of Petroleum and Natural Gas",
+      "why": "Year-end review highlighting India's energy transition and domestic exploration."
+    },
+    {
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
+      "why": "Andhra Pradesh state health coverage initiative Sanjeevani."
+    },
+    {
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
+      "why": "Ransomware threat on government websites involving CERT-In"
     },
     {
       "score": 6.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Congress faces uphill task to head Ladakh hill councils after 13 nominations by L-G",
-      "why": "Governance dynamics in Ladakh Autonomous Hill Development Councils."
+      "title": "Thambi Durai proposes a dam at Hogenakkal instead of Mekedatu",
+      "why": "Inter-state water dispute over Mekedatu and Hogenakkal projects"
+    },
+    {
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Food, craft, culture, enterprise take centre stage at Saras mela",
+      "why": "Annual SARAS Mela showcasing rural craft and SHG products"
     },
     {
       "score": 6.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "B-SMILE controls 94% of Bengaluru’s roadworks funds, raising decentralisation concerns",
-      "why": "Urban governance concern regarding parastatals weakening 74th Amendment decentralization."
+      "title": "Karnataka: ‘God’s cattle’ from parched Chitradurga go looking for greener pastures",
+      "why": "Drought-induced migration of Myasabedaru ST pastoral community"
+    },
+    {
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "‘Sanjeevani’ will help safeguard health of every citizen, asserts Andhra Pradesh Chief Minister Chandrababu Naidu",
+      "why": "Andhra Pradesh launches Sanjeevani health scheme for state residents"
     },
     {
       "score": 5.0,
-      "level": "ADVANCED",
+      "level": "BASIC",
       "source": "PIB India",
-      "title": "MDoNER Convenes Brainstorming Session with Chief Secretaries of North Eastern States",
-      "why": "Governance brainstorming session for North Eastern region development."
+      "title": "VEER BAL DIWAS 2026: Sacrifice of The Four Sahibzadas Will Continue to Inspire Generations, Says Raksha Mantri Shri Rajnath Singh",
+      "why": "Ministerial address on Veer Baal Diwas commemorating Sahibzadas' sacrifice."
+    },
+    {
+      "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Union Minister Shri Rajiv Ranjan Singh hosts celebration of Historic Achievement of Uplifting Nearly 50 Crore Citizens Out of Poverty",
+      "why": "Event celebrating poverty alleviation achievements in India."
+    },
+    {
+      "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Rare newspaper archives to go online by Ugadi",
+      "why": "MoU signed for digitizing and providing free access to newspaper archives."
     }
   ],
   "rejected": [
     {
-      "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
+      "title": "30 Years of PESA",
       "reason": "fact check",
       "problems": [
-        "Bullets contain facts not supported by the source, such as details regarding navigational accuracy, deep-sea operational capabilities, indigenous platform status, and national maritime security framework."
+        "The date '24 December 1996', the count '10 states', and the organisation 'Ministry of Panchayati Raj' in the bullets are not supported by the source."
       ]
     },
     {
-      "title": "Ministry of Women and Child Development to observe 'Veer Baal Diwas' at the national level; 'Pradhan Mantri Rashtriya Bal Puraskar' to be conferred tomorrow",
+      "title": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
       "reason": "fact check",
       "problems": [
-        "The headline and bullets mention the Sahibzades, the four sons of Guru Gobind Singh Ji, which is absent from the SOURCE."
-      ]
-    },
-    {
-      "title": "Lok Sabha to take up JPC extension motions on simultaneous elections, higher education Bills on December 28",
-      "reason": "fact check",
-      "problems": [
-        "The headline and bullets include specific dates and topics (December 28, simultaneous elections, higher education bills) not mentioned in the source title and summary."
+        "Bullet 3 contains facts regarding relocation in exchange for returning to other ancestral areas that are not supported by the provided SOURCE."
       ]
     }
   ]
