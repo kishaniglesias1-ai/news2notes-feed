@@ -1,199 +1,221 @@
 {
-  "run_at": "2026-12-27T07:13:15+05:30",
-  "candidates": 80,
-  "picked": 6,
-  "published": 4,
-  "gemini_calls": 16,
+  "run_at": "2026-12-28T07:32:01+05:30",
+  "candidates": 77,
+  "picked": 7,
+  "published": 2,
+  "gemini_calls": 25,
   "top_scored": [
     {
-      "score": 9.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Gandhinagar Tehsil in Gujarat becomes the first tehsil in the country to have 100% of its villages connected to a Piped Natural Gas (PNG) network",
-      "why": "First tehsil in India with 100 percent PNG coverage across all villages."
-    },
-    {
-      "score": 9.0,
-      "level": "BASIC",
-      "source": "PIB India",
-      "title": "PRESIDENT OF INDIA PRESENTS PRADHAN MANTRI RASHTRIYA BAL PURASKAR",
-      "why": "President confers prestigious Pradhan Mantri Rashtriya Bal Puraskar awards."
-    },
-    {
-      "score": 9.0,
-      "level": "BASIC",
-      "source": "PIB India",
-      "title": "List of Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees",
-      "why": "Official list of Pradhan Mantri Rashtriya Bal Puraskar awardees."
-    },
-    {
-      "score": 9.0,
+      "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "30 Years of PESA",
-      "why": "30-year milestone of Panchayat Extension to Scheduled Areas Act."
+      "title": "PM chairs Sixth National Conference of Chief Secretaries in New Delhi",
+      "why": "Annual national conference of Chief Secretaries on governance and cooperative federalism."
     },
     {
       "score": 8.0,
       "level": "BASIC",
       "source": "PIB India",
-      "title": "President of India Presents Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) 2026 Today at Vigyan Bhawan",
-      "why": "President confers Pradhan Mantri Rashtriya Bal Puraskar 2026."
+      "title": "Vice-President inaugurates Island Tourism Festival-Dweepotsav 2026 in Sri Vijaya Puram; highlights Andaman and Nicobar Islands’ tourism potential",
+      "why": "Vice-President inaugurates Dweepotsav 2026 tourism festival in Sri Vijaya Puram."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
-      "why": "Great Nicobar transhipment port project sparks tribal displacement concerns."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Centre proposes separate regulatory framework, safety oversight for bullet trains",
-      "why": "Proposed bill introduces separate regulatory framework for bullet trains"
+      "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
+      "why": "PM urges states to leverage FTAs at Chief Secretaries meet"
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Ministry of Panchayati Raj & Department of Fisheries Jointly Celebrate India’s success in lifting nearly 50 Crore Citizens out of Poverty",
-      "why": "Government event recognizing significant multidimensional poverty reduction in India."
+      "title": "Legal Metrology Reforms Strengthen Consumer Protection and Ease of Doing Business",
+      "why": "Regulatory reforms in Legal Metrology rules to enhance ease of doing business."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "MoSJE Strengthens Educational Empowerment Of Scheduled Caste Students Through NSFDC Educational Loan Scheme",
-      "why": "Educational loan scheme by NSFDC for empowerment of Scheduled Caste students."
+      "title": "India’s Export Journey 2026",
+      "why": "Overview of India's export growth trends and trade policy outcomes."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Easy loans, endless debt for Odisha women",
-      "why": "Socio-economic analysis of microfinance debt cycles among rural women."
+      "title": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
+      "why": "UP proposes risk-based inspections and strict tracking for NDPS drugs."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Law extending protection to unauthorised structures in Delhi till December 31, 2030, gets Presidential assent",
-      "why": "Presidential assent extending protection to Delhi unauthorized structures"
+      "title": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
+      "why": "Concerns over tribal rights and Great Nicobar Infrastructure Project"
     },
     {
       "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
+      "why": "Pre-Budget demand for removing windfall tax SAED on petroleum."
+    },
+    {
+      "score": 6.0,
       "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
-      "why": "SEBI working on AI security guidelines and market AI model"
+      "source": "PIB India",
+      "title": "\"Child Safety is the Highest Priority\": Shri Ashwini Vaishnaw Calls for Safeguards for Children Online",
+      "why": "Ministerial push for online safety framework and safeguards for children."
     },
     {
-      "score": 7.0,
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Year-End Review 2026: Indian Council of Agricultural Research (ICAR), Department of Agricultural Research and Education (DARE)",
+      "why": "Summary of major agricultural research milestones and crop varieties by ICAR."
+    },
+    {
+      "score": 6.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Nari Shakti Vandan Adhiniyam will transform women’s political representation, says Nirmala Sitharaman",
-      "why": "Union Finance Minister highlights Nari Shakti Vandan Adhiniyam constitutional impact"
+      "title": "Manoj Jarange ends hunger strike on ninth day after government assurances, warns of Mumbai agitation",
+      "why": "Maharashtra govt agrees to release Kunbi caste records ending agitation."
     },
     {
       "score": 6.0,
       "level": "BASIC",
-      "source": "PIB India",
-      "title": "National Programme for Veer Baal Diwas 2026 Held at Bharat Mandapam, New Delhi",
-      "why": "National observance marking the sacrifice of the Four Sahibzadas."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "MoSJE Strengthens Partnership with Spiritual Organisations under Nasha Mukt Bharat Abhiyaan",
-      "why": "Social justice ministry expands Nasha Mukt Bharat Abhiyaan partnerships."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean Energy Transition: Year-End Review 2026 of Ministry of Petroleum and Natural Gas",
-      "why": "Year-end review highlighting India's energy transition and domestic exploration."
+      "source": "The Hindu National",
+      "title": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
+      "why": "Demise of prominent former Kerala bureaucrat, lyricist, and administrator K. Jayakumar."
     },
     {
       "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
-      "why": "Andhra Pradesh state health coverage initiative Sanjeevani."
+      "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
+      "why": "Kudumbashree national Saras Mela promoting women SHG enterprises"
     },
     {
       "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
-      "why": "Ransomware threat on government websites involving CERT-In"
+      "title": "DPRs being prepared for four elevated corridors in Chennai: Gadkari",
+      "why": "Infrastructure announcement by MoRTH for Chennai elevated corridors"
     },
     {
       "score": 6.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Thambi Durai proposes a dam at Hogenakkal instead of Mekedatu",
-      "why": "Inter-state water dispute over Mekedatu and Hogenakkal projects"
+      "title": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
+      "why": "State monsoon deficit and drought declaration impact."
     },
     {
-      "score": 6.0,
+      "score": 5.0,
       "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Food, craft, culture, enterprise take centre stage at Saras mela",
-      "why": "Annual SARAS Mela showcasing rural craft and SHG products"
+      "source": "PIB India",
+      "title": "India's Historic Achievement of Lifting Nearly 50 Crore People Out of Poverty is a Result of the Visionary Leadership of Hon'ble Prime Minister Shri Narendra Modi - Shri Rajiv Ranjan Singh, Union Minister of Fisheries, Animal Husbandry and Dairying",
+      "why": "Statement highlighting national multidimensional poverty reduction data and achievements."
     },
     {
-      "score": 6.0,
+      "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "No Agency Arrests Anyone on a Video Call: Citizens Urged to Stay Alert to Digital Arrest, Cyber Fraud and Deepfakes",
+      "why": "Government advisory warning public against digital arrest and cyber scams."
+    },
+    {
+      "score": 5.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "“If a User is Unhappy, There Must be an Escalation Mechanism”: Shri Ashwini Vaishnaw on Online Safety of Citizens",
+      "why": "Call for mandatory grievance escalation mechanisms on digital platforms."
+    },
+    {
+      "score": 5.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Karnataka: ‘God’s cattle’ from parched Chitradurga go looking for greener pastures",
-      "why": "Drought-induced migration of Myasabedaru ST pastoral community"
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "‘Sanjeevani’ will help safeguard health of every citizen, asserts Andhra Pradesh Chief Minister Chandrababu Naidu",
-      "why": "Andhra Pradesh launches Sanjeevani health scheme for state residents"
+      "title": "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
+      "why": "Legal ruling on parliamentary attendance rights of detained elected representatives."
     },
     {
       "score": 5.0,
       "level": "BASIC",
-      "source": "PIB India",
-      "title": "VEER BAL DIWAS 2026: Sacrifice of The Four Sahibzadas Will Continue to Inspire Generations, Says Raksha Mantri Shri Rajnath Singh",
-      "why": "Ministerial address on Veer Baal Diwas commemorating Sahibzadas' sacrifice."
+      "source": "The Hindu National",
+      "title": "K. Jayakumar wore many hats with elan",
+      "why": "Tribute detailing contributions of former Kerala Chief Secretary K. Jayakumar."
     },
     {
       "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Union Minister Shri Rajiv Ranjan Singh hosts celebration of Historic Achievement of Uplifting Nearly 50 Crore Citizens Out of Poverty",
-      "why": "Event celebrating poverty alleviation achievements in India."
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Identify those responsible for coal mine blast: Meghalaya CM",
+      "why": "Fatal blast highlights ongoing illegal coal mining regulation issues"
     },
     {
       "score": 5.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Rare newspaper archives to go online by Ugadi",
-      "why": "MoU signed for digitizing and providing free access to newspaper archives."
+      "title": "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh",
+      "why": "Cross-border political developments involving Bangladesh leadership"
+    },
+    {
+      "score": 5.0,
+      "level": "BASIC",
+      "source": "The Hindu National",
+      "title": "Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December 30 for Makaravilakku",
+      "why": "Sabarimala pilgrimage season and Makaravilakku festival details."
+    },
+    {
+      "score": 4.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "Dr. Jitendra Singh takes up Bilawar-Basoli-Bani-Bhaderwah Railway Line proposal with Railway Minister Sh Ashwini Vaishnaw",
+      "why": "Discussion on proposed new railway line connecting remote areas of J&K."
+    },
+    {
+      "score": 4.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Poonoor river in Kozhikode set for new lease of life",
+      "why": "District-level civic river restoration initiative in Kerala"
     }
   ],
   "rejected": [
     {
-      "title": "30 Years of PESA",
+      "title": "PM chairs Sixth National Conference of Chief Secretaries in New Delhi",
       "reason": "fact check",
       "problems": [
-        "The date '24 December 1996', the count '10 states', and the organisation 'Ministry of Panchayati Raj' in the bullets are not supported by the source."
+        "Bullets contain facts, details, and specific names (e.g., Narendra Modi, details about administrative coordination and bureaucratic participants) that are not present in the provided source text."
       ]
     },
     {
-      "title": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
+      "title": "Vice-President inaugurates Island Tourism Festival-Dweepotsav 2026 in Sri Vijaya Puram; highlights Andaman and Nicobar Islands’ tourism potential",
       "reason": "fact check",
       "problems": [
-        "Bullet 3 contains facts regarding relocation in exchange for returning to other ancestral areas that are not supported by the provided SOURCE."
+        "Bullet 3 claims that Sri Vijaya Puram serves as the capital city of the Union Territory of Andaman and Nicobar Islands, but this fact is not present in the source."
+      ]
+    },
+    {
+      "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
+      "reason": "fact check",
+      "problems": [
+        "Bullet 2 introduces details ('to foster cooperative federalism and economic growth') that are not supported by the SOURCE."
+      ]
+    },
+    {
+      "title": "Legal Metrology Reforms Strengthen Consumer Protection and Ease of Doing Business",
+      "reason": "fact check",
+      "problems": [
+        "The bullets contain facts and an organisation ('Ministry of Consumer Affairs', decriminalisation of offences, standardized weight declarations across e-commerce/retail) that are absent from the provided source."
+      ]
+    },
+    {
+      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
+      "reason": "fact check",
+      "problems": [
+        "The full name 'Federation of Indian Petroleum Industry' is not explicitly present in the source text (only the acronym 'FIPI' is given).",
+        "The claim that SAED 'was introduced to tax unexpected extraordinary profits of energy companies' contains facts not supported by the source text."
       ]
     }
   ]

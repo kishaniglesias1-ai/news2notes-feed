@@ -4,6 +4,134 @@
   "total_cards": 150,
   "cards": [
     {
+      "serial_no": 196,
+      "id": "n2n-2026-12-28-0196",
+      "published_date": "2026-12-28",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "UP Proposes Risk-Based Inspections for Codeine-Based Syrup Units to Centre",
+          "bullets": [
+            "The Uttar Pradesh government submitted proposals to the Central government to strengthen the regulation and tracking of codeine-based cough syrups.",
+            "The state suggested implementing Risk-Based Inspections (RBIs) for manufacturing units producing codeine-containing cough syrups.",
+            "The proposal also targets stricter monitoring of drugs regulated under the Narcotic Drugs and Psychotropic Substances (NDPS) framework."
+          ],
+          "static_gk": "The Narcotic Drugs and Psychotropic Substances (NDPS) Act was enacted in 1985 to control and regulate operations relating to narcotic drugs and psychotropic substances in India."
+        },
+        "hi": {
+          "headline": "यूपी ने कोडीन आधारित कफ सिरप इकाइयों के लिए जोखिम-आधारित निरीक्षण का प्रस्ताव दिया",
+          "bullets": [
+            "उत्तर प्रदेश सरकार ने कोडीन आधारित कफ सिरप के विनियमन और ट्रैकिंग को मजबूत करने के लिए केंद्र सरकार को प्रस्ताव भेजे हैं।",
+            "राज्य ने कोडीन युक्त कफ सिरप निर्माण इकाइयों के लिए जोखिम-आधारित निरीक्षण (RBIs) शुरू करने का सुझाव दिया।",
+            "यह पहल नारकोटिक ड्रग्स और साइकोट्रोपिक सब्सटेंस (NDPS) के तहत आने वाली दवाओं की सख्त निगरानी पर केंद्रित है।"
+          ],
+          "static_gk": "भारत में स्वापक औषधि और मनःप्रभावी पदार्थ (NDPS) अधिनियम 1985 में लागू किया गया था, जिसका उद्देश्य नारकोटिक दवाओं के निर्माण, बिक्री और परिवहन को विनियमित करना है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Consider the following statements regarding drug regulation and the NDPS framework in India:\n1. The Narcotic Drugs and Psychotropic Substances (NDPS) Act was enacted in 1985.\n2. Codeine is an alkaloid derived from opium, regulated due to its potential for misuse.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "Both 1 and 2",
+            "1 only",
+            "2 only",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "The NDPS Act was enacted in 1985 to regulate narcotic drugs and psychotropic substances. Codeine is an opium-derived alkaloid commonly used in cough syrups but subject to strict tracking due to abuse risks."
+        },
+        "hi": {
+          "question": "भारत में दवा विनियमन और NDPS ढांचे के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वापक औषधि और मनःप्रभावी पदार्थ (NDPS) अधिनियम 1985 में अधिनियमित किया गया था।\n2. कोडीन अफीम से प्राप्त एक एल्कलाइड है, जिसे दुरुपयोग की संभावना के कारण विनियमित किया जाता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "1 और 2 दोनों",
+            "केवल 1",
+            "केवल 2",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "NDPS अधिनियम 1985 में भारत में नशीली दवाओं के नियंत्रण के लिए लागू किया गया था। कोडीन अफीम से प्राप्त एक यौगिक है जिसका उपयोग कफ सिरप में होता है और इसके दुरुपयोग को रोकने के लिए कड़े विनियमन का प्रस्ताव दिया गया है।"
+        }
+      }
+    },
+    {
+      "serial_no": 197,
+      "id": "n2n-2026-12-28-0197",
+      "published_date": "2026-12-28",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS"
+      ],
+      "subject": "Environment & Ecology",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/congress-says-govt-forcing-tribals-to-give-up-rights-in-nicobar-and-chhattisgarh/article71862495.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Opposition Demands Public Disclosure of High-Powered Committee Report on Nicobar Project",
+          "bullets": [
+            "Congress MP Jairam Ramesh accused the government of forcing tribals to relinquish rights in Nicobar and Chhattisgarh.",
+            "He criticized the government for allegedly bulldozing the controversial Great Nicobar infrastructure project.",
+            "The leader demanded that the High-Powered Committee report on the project be made public immediately."
+          ],
+          "static_gk": "Article 244 of the Indian Constitution governs the administration of Scheduled Areas and Tribal Areas under the Fifth and Sixth Schedules. Additionally, the Forest Rights Act was enacted in 2006 to safeguard tribal land rights."
+        },
+        "hi": {
+          "headline": "निकोबार परियोजना पर उच्च स्तरीय समिति की रिपोर्ट सार्वजनिक करने की मांग",
+          "bullets": [
+            "कांग्रेस सांसद जयराम रमेश ने सरकार पर निकोबार और छत्तीसगढ़ में आदिवासियों को अधिकारों से बेदखल करने का आरोप लगाया।",
+            "उन्होंने आरोप लगाया कि सरकार विवादित ग्रेट निकोबार बुनियादी ढांचा परियोजना को दबावपूर्वक आगे बढ़ा रही है।",
+            "पार्टी ने निकोबार परियोजना से संबंधित उच्च स्तरीय समिति की समीक्षा रिपोर्ट को तत्काल सार्वजनिक करने की मांग की।"
+          ],
+          "static_gk": "भारतीय संविधान का अनुच्छेद 244 पांचवीं और छठी अनुसूची के तहत अनुसूचित एवं जनजातीय क्षेत्रों के प्रशासन का प्रावधान करता है। इसके अलावा, जनजातीय भूमि अधिकारों की सुरक्षा के लिए वन अधिकार अधिनियम 2006 में लागू किया गया था।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the protection of tribal rights and Scheduled Areas in India, consider the following statements:\n1. Article 244(1) applies Fifth Schedule provisions to Scheduled Areas in states other than Assam, Meghalaya, Tripura, and Mizoram.\n2. The Forest Rights Act was enacted in 2006 to recognize individual and community forest rights of forest-dwelling Scheduled Tribes.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. Article 244(1) deals with Fifth Schedule areas outside the four specified northeastern states, while the Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act was passed in 2006."
+        },
+        "hi": {
+          "question": "भारत में जनजातीय अधिकारों और अनुसूचित क्षेत्रों के संरक्षण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अनुच्छेद 244(1) असम, मेघालय, त्रिपुरा और मिजोरम को छोड़कर अन्य राज्यों के अनुसूचित क्षेत्रों पर पांचवीं अनुसूची के प्रावधान लागू करता है।\n2. वन-निवासी अनुसूचित जनजातियों के व्यक्तिगत और सामुदायिक वन अधिकारों को मान्यता देने के लिए वर्ष 2006 में वन अधिकार अधिनियम लागू किया गया था।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। अनुच्छेद 244(1) चार पूर्वोत्तर राज्यों को छोड़कर अन्य राज्यों के अनुसूचित क्षेत्रों में पांचवीं अनुसूची लागू करता है, तथा वन अधिकार अधिनियम 2006 में अधिनियमित किया गया था।"
+        }
+      }
+    },
+    {
       "serial_no": 192,
       "id": "n2n-2026-12-27-0192",
       "published_date": "2026-12-27",
@@ -9566,135 +9694,6 @@
           ],
           "correct_index": 1,
           "explanation": "भारत ने पर्यटन और बौद्ध सर्किट को बढ़ावा देने के लिए सभी 11 आसियान सदस्य देशों को 30-दिवसीय निःशुल्क ई-वीजा दिया।"
-        }
-      }
-    },
-    {
-      "serial_no": 54,
-      "id": "2026-12-05-gagan-narang-ioa-president",
-      "published_date": "2026-12-05",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "SSC",
-        "RAILWAYS",
-        "BANKING",
-        "CUET",
-        "UPSC"
-      ],
-      "subject": "Sports & Appointments",
-      "importance": "high",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-5-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "Gagan Narang Elected Unopposed as IOA President (2026–2030); First Olympic Medallist to Lead IOA",
-          "bullets": [
-            "Former Indian shooter and London 2012 Olympic bronze medallist Gagan Narang was elected unopposed as IOA President (2026–2030), succeeding P. T. Usha.",
-            "He became the first Olympic medallist ever to head the Indian Olympic Association (IOA).",
-            "Former long jumper Anju Bobby George was elected unopposed as IOA Vice-President (Female)."
-          ],
-          "static_gk": "The Indian Olympic Association (IOA) was founded in 1927 with Sir Dorabji Tata as its founding President; HQ is at Olympic Bhawan, New Delhi."
-        },
-        "hi": {
-          "headline": "गगन नारंग निर्विरोध IOA अध्यक्ष चुने गए; IOA का नेतृत्व करने वाले पहले ओलंपिक पदक विजेता",
-          "bullets": [
-            "पूर्व भारतीय निशानेबाज और ओलंपिक कांस्य पदक विजेता गगन नारंग 2026–2030 के लिए निर्विरोध IOA अध्यक्ष चुने गए (पी. टी. उषा का स्थान लिया)।",
-            "वे भारतीय ओलंपिक संघ (IOA) का नेतृत्व करने वाले पहले ओलंपिक पदक विजेता बन गए हैं।",
-            "पूर्व लॉन्ग जम्पर अंजू बॉबी जॉर्ज निर्विरोध IOA उपाध्यक्ष (महिला) चुनी गईं।"
-          ],
-          "static_gk": "भारतीय ओलंपिक संघ (IOA) की स्थापना 1927 में हुई थी (प्रथम अध्यक्ष सर दोराबजी टाटा); मुख्यालय नई दिल्ली में है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "Who became the first Olympic medallist to be elected President of the Indian Olympic Association (IOA) in December 2026?",
-          "options": [
-            "Abhinav Bindra",
-            "Gagan Narang",
-            "Rajyavardhan Singh Rathore",
-            "Vijender Singh"
-          ],
-          "correct_index": 1,
-          "explanation": "Olympic bronze medallist Gagan Narang was elected unopposed as IOA President for 2026–2030, succeeding P. T. Usha."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में भारतीय ओलंपिक संघ (IOA) के अध्यक्ष चुने जाने वाले पहले ओलंपिक पदक विजेता कौन बने?",
-          "options": [
-            "अभिनव बिंद्रा",
-            "गगन नारंग",
-            "राज्यवर्धन सिंह राठौड़",
-            "विजेंदर सिंह"
-          ],
-          "correct_index": 1,
-          "explanation": "ओलंपिक कांस्य पदक विजेता गगन नारंग पी. टी. उषा के बाद निर्विरोध IOA अध्यक्ष (2026–2030) चुने गए।"
-        }
-      }
-    },
-    {
-      "serial_no": 55,
-      "id": "2026-12-04-rbi-mpc-repo-rate-6-percent",
-      "published_date": "2026-12-04",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "BANKING",
-        "UPSC",
-        "SSC",
-        "RAILWAYS"
-      ],
-      "subject": "Economy & Banking",
-      "importance": "high",
-      "source": {
-        "name": "InsightsIAS / RBI",
-        "url": "https://www.insightsonindia.com/2026/12/05/upsc-current-affairs-5-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "RBI MPC Hikes Repo Rate by 50 bps to 6.00%; Raises FY27 GDP Forecast to 7.5%",
-          "bullets": [
-            "On 4 December 2026, RBI's Monetary Policy Committee (MPC) raised the policy repo rate by 50 bps to 6.00%.",
-            "MPC retained its 'calibrated tightening' stance; MSF stands at 6.25% and SDF at 5.75%.",
-            "RBI upgraded India's FY27 real GDP growth forecast from 7.1% to 7.5% and projected FY27 CPI inflation at 5.3%."
-          ],
-          "static_gk": "MPC is a 6-member statutory body under Section 45ZB of the RBI Act, 1934, chaired by RBI Governor Sanjay Malhotra; CPI inflation target is 4% (±2%)."
-        },
-        "hi": {
-          "headline": "RBI MPC ने रेपो रेट 50 bps बढ़ाकर 6.00% किया; FY27 GDP अनुमान 7.5% पर बढ़ाया",
-          "bullets": [
-            "4 दिसंबर 2026 को RBI की मौद्रिक नीति समिति (MPC) ने रेपो दर को 50 आधार अंक बढ़ाकर 6.00% कर दिया।",
-            "MPC ने 'कैलिब्रेटेड टाइटनिंग' रुख बनाए रखा; MSF दर 6.25% और SDF दर 5.75% है।",
-            "RBI ने FY27 के लिए भारत की वास्तविक GDP वृद्धि का अनुमान 7.1% से बढ़ाकर 7.5% कर दिया।"
-          ],
-          "static_gk": "MPC, RBI अधिनियम 1934 की धारा 45ZB के तहत 6-सदस्यीय वैधानिक निकाय है, जिसके अध्यक्ष RBI गवर्नर संजय मल्होत्रा हैं।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "BANKING",
-        "en": {
-          "question": "Following the 4 December 2026 RBI MPC review, what is the revised policy Repo Rate?",
-          "options": [
-            "5.50%",
-            "5.75%",
-            "6.00%",
-            "6.25%"
-          ],
-          "correct_index": 2,
-          "explanation": "The RBI MPC raised the repo rate by 50 basis points from 5.50% to 6.00% on 4 December 2026 to curb inflation."
-        },
-        "hi": {
-          "question": "4 दिसंबर 2026 की RBI MPC समीक्षा के बाद संशोधित नीतिगत रेपो दर क्या है?",
-          "options": [
-            "5.50%",
-            "5.75%",
-            "6.00%",
-            "6.25%"
-          ],
-          "correct_index": 2,
-          "explanation": "RBI की MPC ने महंगाई को नियंत्रित करने के लिए 4 दिसंबर 2026 को रेपो दर 50 bps बढ़ाकर 6.00% कर दी।"
         }
       }
     }
