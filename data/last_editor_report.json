@@ -1,221 +1,215 @@
 {
-  "run_at": "2026-12-28T07:32:01+05:30",
-  "candidates": 77,
-  "picked": 7,
-  "published": 2,
-  "gemini_calls": 25,
+  "run_at": "2026-12-29T08:58:46+05:30",
+  "candidates": 150,
+  "picked": 10,
+  "published": 6,
+  "gemini_calls": 48,
   "top_scored": [
     {
+      "score": 10.0,
+      "level": "ADVANCED",
+      "source": "RBI Press Releases",
+      "title": "Report on Trend and Progress of Banking in India 2025-26",
+      "why": "RBI releases statutory Report on Trend and Progress of Banking in India."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Government introduces Geographical Indications of Goods (Registration and Protection) (Amendment) Bill, 2026 to strengthen protection of India’s heritage products",
+      "why": "Amendment Bill introduced to revise Geographical Indications framework for heritage products."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Government introduces Trade Marks (Amendment) Bill, 2026 to strengthen India’s brand protection ecosystem",
+      "why": "Trade Marks Amendment Bill introduced to modernise brand protection ecosystem."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Government Introduces Designs (Amendment) Bill, 2026 to Strengthen India’s Design Protection Framework",
+      "why": "Designs Amendment Bill introduced to strengthen industrial design IP protection."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Rajya Sabha clears Railways Amendment Bill",
+      "why": "Parliament passes Railways Amendment Bill for modern transit."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "GST amendments passed: Officials’ arrest powers scrapped, offences decriminalised",
+      "why": "Crucial tax reform decriminalising GST offences and scrapping arrest powers."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Orbital Module of Gaganyaan-1 clears environmental tests",
+      "why": "Major milestone for ISRO's human spaceflight mission Gaganyaan-1."
+    },
+    {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "PM chairs Sixth National Conference of Chief Secretaries in New Delhi",
-      "why": "Annual national conference of Chief Secretaries on governance and cooperative federalism."
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah today chaired a meeting on the sharing of Mahanadi waters in the presence of Union Minister of Jal Shakti Shri C. R. Patil",
+      "why": "High-level meeting on interstate Mahanadi river water sharing dispute resolution."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Rs 91.46 Crore Disbursed under Various Components of NAMASTE Scheme during 2026",
+      "why": "Key financial progress update on central NAMASTE scheme for sanitation workers."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Government strengthens measures to curb fraudulent digital lending applications and protect borrowers from exploitation",
+      "why": "Government policy action to curb illegal and fraudulent digital lending apps."
     },
     {
       "score": 8.0,
       "level": "BASIC",
       "source": "PIB India",
-      "title": "Vice-President inaugurates Island Tourism Festival-Dweepotsav 2026 in Sri Vijaya Puram; highlights Andaman and Nicobar Islands’ tourism potential",
-      "why": "Vice-President inaugurates Dweepotsav 2026 tourism festival in Sri Vijaya Puram."
+      "title": "VICE ADMIRAL RAHUL VILAS GOKHALE ASSUMES CHARGE AS CONTROLLER PERSONNEL SERVICES",
+      "why": "Vice Admiral Rahul Vilas Gokhale appointed Controller Personnel Services."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "RBI Press Releases",
+      "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+      "why": "RBI releases key annual publication 'Statistical Tables Relating to Banks'."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
-      "why": "PM urges states to leverage FTAs at Chief Secretaries meet"
+      "title": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among most polluted",
+      "why": "CPCB report on polluted river stretches in India."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
       "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Legal Metrology Reforms Strengthen Consumer Protection and Ease of Doing Business",
-      "why": "Regulatory reforms in Legal Metrology rules to enhance ease of doing business."
+      "source": "The Hindu National",
+      "title": "GST amendments will help small businesses, says Finance Minister",
+      "why": "GST law amendments targeting relief for small businesses."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "As critics blame Collegium, a judge’s opinion flagged executive ‘control’ over appointments",
+      "why": "Supreme Court judge comments on executive role in judicial appointments."
+    },
+    {
+      "score": 8.0,
       "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "India’s Export Journey 2026",
-      "why": "Overview of India's export growth trends and trade policy outcomes."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
-      "why": "UP proposes risk-based inspections and strict tracking for NDPS drugs."
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
-      "why": "Concerns over tribal rights and Great Nicobar Infrastructure Project"
-    },
-    {
-      "score": 7.0,
-      "level": "ADVANCED",
       "source": "The Hindu Business/Economy",
-      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
-      "why": "Pre-Budget demand for removing windfall tax SAED on petroleum."
+      "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+      "why": "Finance Ministry advisory to public sector banks on cyber resilience."
     },
     {
-      "score": 6.0,
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Rajya Sabha passes Bill to boost rail safety, provide legal framework for high-speed trains",
+      "why": "Major parliamentary bill establishing a legal framework for high-speed rail safety."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Motor Vehicles Amendment Bill proposes points system to check offences, warning for 1st speed breach",
+      "why": "Key legislative amendment proposing a new points system for traffic offences."
+    },
+    {
+      "score": 8.0,
       "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "\"Child Safety is the Highest Priority\": Shri Ashwini Vaishnaw Calls for Safeguards for Children Online",
-      "why": "Ministerial push for online safety framework and safeguards for children."
+      "source": "Indian Express India",
+      "title": "AI-driven cyberattacks hit Indian banks; Axis Bank, Saraswat Co-operative report fresh threats",
+      "why": "Emerging AI-driven cyber threats targeting major Indian banking institutions."
     },
     {
-      "score": 6.0,
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "Indian Express India",
+      "title": "PM Modi calls for Nasha Mukt Bharat Jan Andolan, drug abuse awareness for youth",
+      "why": "PM's push for flagship Nasha Mukt Bharat Jan Andolan anti-drug initiative."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Border villages deserted after 1962 war are coming alive again: PM Modi",
+      "why": "Revival of border villages under the Vibrant Villages Programme."
+    },
+    {
+      "score": 7.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Year-End Review 2026: Indian Council of Agricultural Research (ICAR), Department of Agricultural Research and Education (DARE)",
-      "why": "Summary of major agricultural research milestones and crop varieties by ICAR."
+      "title": "Prime Minister chairs meeting with the Economic Advisory Council to the Prime Minister (EAC-PM)",
+      "why": "PM chairs EAC-PM meeting on economic growth and policies."
     },
     {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Manoj Jarange ends hunger strike on ninth day after government assurances, warns of Mumbai agitation",
-      "why": "Maharashtra govt agrees to release Kunbi caste records ending agitation."
-    },
-    {
-      "score": 6.0,
-      "level": "BASIC",
-      "source": "The Hindu National",
-      "title": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
-      "why": "Demise of prominent former Kerala bureaucrat, lyricist, and administrator K. Jayakumar."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
-      "why": "Kudumbashree national Saras Mela promoting women SHG enterprises"
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "DPRs being prepared for four elevated corridors in Chennai: Gadkari",
-      "why": "Infrastructure announcement by MoRTH for Chennai elevated corridors"
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
-      "why": "State monsoon deficit and drought declaration impact."
-    },
-    {
-      "score": 5.0,
+      "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "India's Historic Achievement of Lifting Nearly 50 Crore People Out of Poverty is a Result of the Visionary Leadership of Hon'ble Prime Minister Shri Narendra Modi - Shri Rajiv Ranjan Singh, Union Minister of Fisheries, Animal Husbandry and Dairying",
-      "why": "Statement highlighting national multidimensional poverty reduction data and achievements."
+      "title": "‘Prashasan Gaon Ki Ore’ 2026 Campaign Concludes with Significant Achievements on Good Governance Day",
+      "why": "Nationwide Good Governance Day campaign 'Prashasan Gaon Ki Ore' concludes."
     },
     {
-      "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "No Agency Arrests Anyone on a Video Call: Citizens Urged to Stay Alert to Digital Arrest, Cyber Fraud and Deepfakes",
-      "why": "Government advisory warning public against digital arrest and cyber scams."
-    },
-    {
-      "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "“If a User is Unhappy, There Must be an Escalation Mechanism”: Shri Ashwini Vaishnaw on Online Safety of Citizens",
-      "why": "Call for mandatory grievance escalation mechanisms on digital platforms."
-    },
-    {
-      "score": 5.0,
+      "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
-      "why": "Legal ruling on parliamentary attendance rights of detained elected representatives."
+      "title": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
+      "why": "HC panel report on illegal rat-hole mining governance."
     },
     {
-      "score": 5.0,
-      "level": "BASIC",
-      "source": "The Hindu National",
-      "title": "K. Jayakumar wore many hats with elan",
-      "why": "Tribute detailing contributions of former Kerala Chief Secretary K. Jayakumar."
-    },
-    {
-      "score": 5.0,
+      "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Identify those responsible for coal mine blast: Meghalaya CM",
-      "why": "Fatal blast highlights ongoing illegal coal mining regulation issues"
-    },
-    {
-      "score": 5.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh",
-      "why": "Cross-border political developments involving Bangladesh leadership"
-    },
-    {
-      "score": 5.0,
-      "level": "BASIC",
-      "source": "The Hindu National",
-      "title": "Sabarimala Mandalam pilgrimage season concludes, temple to reopen on December 30 for Makaravilakku",
-      "why": "Sabarimala pilgrimage season and Makaravilakku festival details."
-    },
-    {
-      "score": 4.0,
-      "level": "BASIC",
-      "source": "PIB India",
-      "title": "Dr. Jitendra Singh takes up Bilawar-Basoli-Bani-Bhaderwah Railway Line proposal with Railway Minister Sh Ashwini Vaishnaw",
-      "why": "Discussion on proposed new railway line connecting remote areas of J&K."
-    },
-    {
-      "score": 4.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Poonoor river in Kozhikode set for new lease of life",
-      "why": "District-level civic river restoration initiative in Kerala"
+      "title": "Lawyer appeals against Madras High Court order scrapping BC quota for Christian communities, converts",
+      "why": "Legal challenge regarding backward class quota for converts."
     }
   ],
   "rejected": [
     {
-      "title": "PM chairs Sixth National Conference of Chief Secretaries in New Delhi",
+      "title": "Government introduces Trade Marks (Amendment) Bill, 2026 to strengthen India’s brand protection ecosystem",
       "reason": "fact check",
       "problems": [
-        "Bullets contain facts, details, and specific names (e.g., Narendra Modi, details about administrative coordination and bureaucratic participants) that are not present in the provided source text."
+        "Bullets contain details not supported by the source, such as modernizing intellectual property frameworks, simplifying trademark registration, and aligning national laws with global standards for ease of doing business."
       ]
     },
     {
-      "title": "Vice-President inaugurates Island Tourism Festival-Dweepotsav 2026 in Sri Vijaya Puram; highlights Andaman and Nicobar Islands’ tourism potential",
+      "title": "GST amendments passed: Officials’ arrest powers scrapped, offences decriminalised",
       "reason": "fact check",
       "problems": [
-        "Bullet 3 claims that Sri Vijaya Puram serves as the capital city of the Union Territory of Andaman and Nicobar Islands, but this fact is not present in the source."
+        "The source does not mention that the amendments were passed by 'Parliament' or that offences were decriminalised 'to promote ease of doing business and minimize tax litigation'."
       ]
     },
     {
-      "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
+      "title": "Orbital Module of Gaganyaan-1 clears environmental tests",
       "reason": "fact check",
       "problems": [
-        "Bullet 2 introduces details ('to foster cooperative federalism and economic growth') that are not supported by the SOURCE."
+        "The organisation 'Indian Space Research Organisation (ISRO)' is mentioned in the headline and bullets but is not present in the source.",
+        "Details in the bullets (Crew Module, Service Module, astronauts, upcoming uncrewed test flight) are unsupported by the source."
       ]
     },
     {
-      "title": "Legal Metrology Reforms Strengthen Consumer Protection and Ease of Doing Business",
+      "title": "Border villages deserted after 1962 war are coming alive again: PM Modi",
       "reason": "fact check",
       "problems": [
-        "The bullets contain facts and an organisation ('Ministry of Consumer Affairs', decriminalisation of offences, standardized weight declarations across e-commerce/retail) that are absent from the provided source."
-      ]
-    },
-    {
-      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
-      "reason": "fact check",
-      "problems": [
-        "The full name 'Federation of Indian Petroleum Industry' is not explicitly present in the source text (only the acronym 'FIPI' is given).",
-        "The claim that SAED 'was introduced to tax unexpected extraordinary profits of energy companies' contains facts not supported by the source text."
+        "The headline and bullets mention specific details like strategic initiatives, infrastructure improvements, and the Vibrant Villages Programme which are not present in the source text.",
+        "The source text is extremely brief, only stating 'Border villages deserted after 1962 war are coming alive again: PM Modi', making the additional facts in the bullets unsupported by the provided ground truth."
       ]
     }
   ]
