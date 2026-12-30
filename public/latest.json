@@ -4,6 +4,70 @@
   "total_cards": 150,
   "cards": [
     {
+      "serial_no": 204,
+      "id": "n2n-2026-12-30-0204",
+      "published_date": "2026-12-30",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "MEDIUM",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Issues Amendment Directions for Financial Services by Commercial Banks",
+          "bullets": [
+            "The Reserve Bank of India issued the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026.",
+            "The amendment follows the International Financial Services Centre Authority’s directive dated October 26, 2026, which reviewed the Special Category Clients framework.",
+            "Nominated banks are authorized to function as Special Category Clients at the India International Bullion Exchange under the updated guidelines."
+          ],
+          "static_gk": "The Reserve Bank of India was established on April 1, 1935, in accordance with the provisions of the Reserve Bank of India Act, 1934, and was nationalized in 1949."
+        },
+        "hi": {
+          "headline": "RBI ने वाणिज्यिक बैंकों द्वारा वित्तीय सेवाओं के लिए संशोधन निर्देश जारी किए",
+          "bullets": [
+            "भारतीय रिजर्व बैंक ने भारतीय रिजर्व बैंक (वाणिज्यिक बैंक - वित्तीय सेवाओं का उपक्रम) चतुर्थ संशोधन निर्देश, 2026 जारी किए हैं।",
+            "यह संशोधन अंतर्राष्ट्रीय वित्तीय सेवा केंद्र प्राधिकरण के 26 अक्टूबर, 2026 के निर्देश के आलोक में आया है, जिसमें विशेष श्रेणी के ग्राहकों के ढांचे की समीक्षा की गई थी।",
+            "अद्यतन दिशा-निर्देशों के तहत नामित बैंकों को इंडिया इंटरनेशनल बुलियन एक्सचेंज में स्पेशल कैटेगरी क्लाइंट के रूप में कार्य करने के लिए अधिकृत किया गया है।"
+          ],
+          "static_gk": "भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को भारतीय रिजर्व बैंक अधिनियम, 1934 के प्रावधानों के अनुसार की गई थी और इसका राष्ट्रीयकरण 1949 में हुआ था।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking",
+        "en": {
+          "question": "Under which framework are nominated banks authorized to function as Special Category Clients at the IIBX following the recent RBI amendment?",
+          "options": [
+            "Special Category Clients (SCC) framework",
+            "Primary Dealers (PD) framework",
+            "Asset Reconstruction (AR) framework",
+            "Prompt Corrective Action (PCA) framework"
+          ],
+          "correct_index": 0,
+          "explanation": "The amendment relates to nominated banks functioning as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX) following the IFSCA directive reviewing the SCC framework."
+        },
+        "hi": {
+          "question": "हालिया आरबीआई संशोधन के बाद किस ढांचे के तहत नामित बैंकों को आईआईबीएक्स में स्पेशल कैटेगरी क्लाइंट के रूप में कार्य करने के लिए अधिकृत किया गया है?",
+          "options": [
+            "विशेष श्रेणी के ग्राहक (SCC) ढांचा",
+            "प्राथमिक डीलर (PD) ढांचा",
+            "संपत्ति पुनर्गठन (AR) ढांचा",
+            "त्वरित सुधार कार्रवाई (PCA) ढांचा"
+          ],
+          "correct_index": 0,
+          "explanation": "यह संशोधन आईआईबीएक्स में स्पेशल कैटेगरी क्लाइंट (SCC) के रूप में कार्य करने वाले नामित बैंकों से संबंधित है, जो आईएफएससीए के निर्देश के बाद आया है।"
+        }
+      }
+    },
+    {
       "serial_no": 198,
       "id": "n2n-2026-12-29-0198",
       "published_date": "2026-12-29",
@@ -9644,69 +9708,6 @@
           ],
           "correct_index": 2,
           "explanation": "भारत ने ताशकंद में विश्व मुक्केबाजी कप फाइनल 2026 में 4 रजत और 8 कांस्य सहित कुल 12 पदक जीते।"
-        }
-      }
-    },
-    {
-      "serial_no": 47,
-      "id": "2026-12-05-wef-future-of-jobs-2027",
-      "published_date": "2026-12-05",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "BANKING",
-        "SSC"
-      ],
-      "subject": "Reports & Indices",
-      "importance": "high",
-      "source": {
-        "name": "AffairsCloud / WEF",
-        "url": "https://affairscloud.com/current-affairs-5-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "WEF Future of Jobs Report 2027: 53% Employers Cite AI Literacy as Top Skill",
-          "bullets": [
-            "World Economic Forum (WEF) released its 'Future of Jobs Report 2027: Insight Report December 2026'.",
-            "53% of surveyed employers identified Artificial Intelligence (AI) literacy as the top workplace skill.",
-            "82% of employers expect AI usage in their organisations to expand significantly by 2032."
-          ],
-          "static_gk": "WEF was founded in 1971 by Klaus Schwab and is headquartered in Cologny (Geneva), Switzerland; it also publishes the Global Gender Gap Report."
-        },
-        "hi": {
-          "headline": "WEF फ्यूचर ऑफ जॉब्स रिपोर्ट 2027: 53% नियोक्ताओं ने AI साक्षरता को शीर्ष कौशल बताया",
-          "bullets": [
-            "विश्व आर्थिक मंच (WEF) ने 'फ्यूचर ऑफ जॉब्स रिपोर्ट 2027 (दिसंबर 2026)' जारी की।",
-            "53% नियोक्ताओं ने आर्टिफिशियल इंटेलिजेंस (AI) साक्षरता को शीर्ष कार्यस्थल कौशल के रूप में पहचाना।",
-            "82% नियोक्ताओं को 2032 तक अपने कार्यस्थलों में AI के उपयोग में वृद्धि की उम्मीद है।"
-          ],
-          "static_gk": "WEF (स्थापना 1971) का मुख्यालय जिनेवा, स्विट्जरलैंड में है; यह ग्लोबल जेंडर गैप रिपोर्ट भी जारी करता है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "BANKING",
-        "en": {
-          "question": "Which organisation publishes the 'Future of Jobs Report' released in December 2026?",
-          "options": [
-            "ILO",
-            "World Bank",
-            "World Economic Forum (WEF)",
-            "IMF"
-          ],
-          "correct_index": 2,
-          "explanation": "The World Economic Forum (WEF) released the Future of Jobs Report 2027 in December 2026."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में जारी 'फ्यूचर ऑफ जॉब्स रिपोर्ट' किस संगठन द्वारा प्रकाशित की जाती है?",
-          "options": [
-            "ILO",
-            "विश्व बैंक",
-            "विश्व आर्थिक मंच (WEF)",
-            "IMF"
-          ],
-          "correct_index": 2,
-          "explanation": "विश्व आर्थिक मंच (WEF) ने दिसंबर 2026 में फ्यूचर ऑफ जॉब्स रिपोर्ट 2027 जारी की।"
         }
       }
     }

@@ -1,215 +1,236 @@
 {
-  "run_at": "2026-12-29T08:58:46+05:30",
-  "candidates": 150,
-  "picked": 10,
-  "published": 6,
-  "gemini_calls": 48,
+  "run_at": "2026-12-30T07:24:06+05:30",
+  "candidates": 93,
+  "picked": 8,
+  "published": 1,
+  "gemini_calls": 34,
   "top_scored": [
     {
-      "score": 10.0,
+      "score": 9.0,
       "level": "ADVANCED",
-      "source": "RBI Press Releases",
-      "title": "Report on Trend and Progress of Banking in India 2025-26",
-      "why": "RBI releases statutory Report on Trend and Progress of Banking in India."
+      "source": "PIB India",
+      "title": "DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket",
+      "why": "DRDO successfully flight-tests advanced Pinaka rocket."
+    },
+    {
+      "score": 9.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Atal Pension Yojana Crosses Historic Milestone with Gross Enrolments Surpassing 10 Crore",
+      "why": "Atal Pension Yojana crosses 10 crore enrolments."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Government introduces Geographical Indications of Goods (Registration and Protection) (Amendment) Bill, 2026 to strengthen protection of India’s heritage products",
-      "why": "Amendment Bill introduced to revise Geographical Indications framework for heritage products."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Government introduces Trade Marks (Amendment) Bill, 2026 to strengthen India’s brand protection ecosystem",
-      "why": "Trade Marks Amendment Bill introduced to modernise brand protection ecosystem."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Government Introduces Designs (Amendment) Bill, 2026 to Strengthen India’s Design Protection Framework",
-      "why": "Designs Amendment Bill introduced to strengthen industrial design IP protection."
+      "title": "Parliament Passes National Anti-Doping (Amendment) Bill, 2026; Modi Government Reaffirms Commitment to Clean Sports: Dr. Mansukh Mandaviya",
+      "why": "Parliament passes National Anti-Doping Amendment Bill."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Rajya Sabha clears Railways Amendment Bill",
-      "why": "Parliament passes Railways Amendment Bill for modern transit."
+      "title": "Govt appoints Sunil Kumar Singh as CBDT chief",
+      "why": "Appointment of Sunil Kumar Singh as new CBDT chief."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "GST amendments passed: Officials’ arrest powers scrapped, offences decriminalised",
-      "why": "Crucial tax reform decriminalising GST offences and scrapping arrest powers."
+      "source": "The Hindu National",
+      "title": "DRDO successfully tests advanced Pinaka long-range guided rocket at maximum range",
+      "why": "DRDO successfully tests advanced Pinaka long-range guided rocket."
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "Orbital Module of Gaganyaan-1 clears environmental tests",
-      "why": "Major milestone for ISRO's human spaceflight mission Gaganyaan-1."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah today chaired a meeting on the sharing of Mahanadi waters in the presence of Union Minister of Jal Shakti Shri C. R. Patil",
-      "why": "High-level meeting on interstate Mahanadi river water sharing dispute resolution."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Rs 91.46 Crore Disbursed under Various Components of NAMASTE Scheme during 2026",
-      "why": "Key financial progress update on central NAMASTE scheme for sanitation workers."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Government strengthens measures to curb fraudulent digital lending applications and protect borrowers from exploitation",
-      "why": "Government policy action to curb illegal and fraudulent digital lending apps."
+      "source": "The Hindu National",
+      "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+      "why": "Retrospective overview of major Supreme Court rulings and legal precedents."
     },
     {
       "score": 8.0,
       "level": "BASIC",
       "source": "PIB India",
-      "title": "VICE ADMIRAL RAHUL VILAS GOKHALE ASSUMES CHARGE AS CONTROLLER PERSONNEL SERVICES",
-      "why": "Vice Admiral Rahul Vilas Gokhale appointed Controller Personnel Services."
+      "title": "ICG Ships ‘PARAKRAM’ & ‘PRASHAST’ Launched at MDL, Mumbai, Strengthening Indigenous Maritime Capabilities",
+      "why": "Indigenous Coast Guard ships launched at MDL."
     },
     {
       "score": 8.0,
-      "level": "ADVANCED",
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "IAF LAUNCHES HADR OPERATIONS ACROSS AVALANCHE-AFFECTED AREAS OF KASHMIR AND LADAKH",
+      "why": "IAF launches HADR relief operations in J&K."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
       "source": "RBI Press Releases",
-      "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
-      "why": "RBI releases key annual publication 'Statistical Tables Relating to Banks'."
+      "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+      "why": "RBI issues consolidated digital banking channel directions."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "RBI Press Releases",
+      "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+      "why": "RBI amendment directions for commercial banks' financial services."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among most polluted",
-      "why": "CPCB report on polluted river stretches in India."
+      "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
+      "why": "New legislation passed by Lok Sabha to overhaul railways."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "GST amendments will help small businesses, says Finance Minister",
-      "why": "GST law amendments targeting relief for small businesses."
+      "title": "Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11",
+      "why": "State visit of Grand Duke and Duchess of Luxembourg to India."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "As critics blame Collegium, a judge’s opinion flagged executive ‘control’ over appointments",
-      "why": "Supreme Court judge comments on executive role in judicial appointments."
+      "title": "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in Parliament",
+      "why": "Railway Amendment Bill passed and official update on El Nino."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Rajya Sabha clears Bill on protecting GI products against imitation",
+      "why": "Rajya Sabha clears Bill protecting Geographical Indication products."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Private defence is a right, revenge is not, Supreme Court on ‘encounter’ deaths",
+      "why": "Supreme Court observations on private defence versus encounter deaths."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu Business/Economy",
+      "title": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
+      "why": "Parliamentary panel report on cryptocurrency regulation and taxation."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu Business/Economy",
-      "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
-      "why": "Finance Ministry advisory to public sector banks on cyber resilience."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "Rajya Sabha passes Bill to boost rail safety, provide legal framework for high-speed trains",
-      "why": "Major parliamentary bill establishing a legal framework for high-speed rail safety."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "Motor Vehicles Amendment Bill proposes points system to check offences, warning for 1st speed breach",
-      "why": "Key legislative amendment proposing a new points system for traffic offences."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "Indian Express India",
-      "title": "AI-driven cyberattacks hit Indian banks; Axis Bank, Saraswat Co-operative report fresh threats",
-      "why": "Emerging AI-driven cyber threats targeting major Indian banking institutions."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "Indian Express India",
-      "title": "PM Modi calls for Nasha Mukt Bharat Jan Andolan, drug abuse awareness for youth",
-      "why": "PM's push for flagship Nasha Mukt Bharat Jan Andolan anti-drug initiative."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "Indian Express India",
-      "title": "Border villages deserted after 1962 war are coming alive again: PM Modi",
-      "why": "Revival of border villages under the Vibrant Villages Programme."
+      "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+      "why": "RBI data on household deposits and banking sector resilience."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Prime Minister chairs meeting with the Economic Advisory Council to the Prime Minister (EAC-PM)",
-      "why": "PM chairs EAC-PM meeting on economic growth and policies."
+      "title": "General Election to Legislative Assemblies 2027: ECI Reviews Poll Preparedness for the Forthcoming Assembly Elections in Punjab",
+      "why": "ECI reviews poll preparedness for Punjab Assembly elections."
     },
     {
       "score": 7.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "‘Prashasan Gaon Ki Ore’ 2026 Campaign Concludes with Significant Achievements on Good Governance Day",
-      "why": "Nationwide Good Governance Day campaign 'Prashasan Gaon Ki Ore' concludes."
+      "title": "'Atal Innovation Mission’ launched by PM Shri Narendra Modi has lent a new direction to the country’s school education system; ‘Atal Tinkering Labs’ have inspired innovation urge among children: Dr Jitendra Singh",
+      "why": "Update on Atal Tinkering Labs and Innovation Mission."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "RBI Press Releases",
+      "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+      "why": "RBI invites comments on NBFC branch authorization directions."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
-      "why": "HC panel report on illegal rat-hole mining governance."
+      "title": "India remains committed to Kim Davy's extradition: MEA",
+      "why": "MEA update on extradition of Purulia arms drop accused."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Lawyer appeals against Madras High Court order scrapping BC quota for Christian communities, converts",
-      "why": "Legal challenge regarding backward class quota for converts."
+      "title": "Amit Shah chairs security review meeting on Manipur",
+      "why": "High-level security review meeting chaired by Home Minister."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "ECI directs agencies to keep strict vigilance against flow of money, drugs, other inducements during Punjab polls",
+      "why": "ECI review of poll preparedness and vigilance measures."
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Settlement between accused, survivor in POCSO case no ground to quash criminal proceedings: Kerala High Court",
+      "why": "High Court ruling on criminal proceedings in POCSO cases."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Keralam govt. approves new Compressed Biogas policy",
+      "why": "State government approves new Compressed Biogas policy for waste management."
     }
   ],
   "rejected": [
     {
-      "title": "Government introduces Trade Marks (Amendment) Bill, 2026 to strengthen India’s brand protection ecosystem",
+      "title": "DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket",
       "reason": "fact check",
       "problems": [
-        "Bullets contain details not supported by the source, such as modernizing intellectual property frameworks, simplifying trademark registration, and aligning national laws with global standards for ease of doing business."
+        "Bullets and headline introduce specific details (aim to validate enhanced parameters, multi-barrel rocket launcher, etc.) not found in the source text, which only states that DRDO successfully flight-tested the advanced version."
       ]
     },
     {
-      "title": "GST amendments passed: Officials’ arrest powers scrapped, offences decriminalised",
+      "title": "Atal Pension Yojana Crosses Historic Milestone with Gross Enrolments Surpassing 10 Crore",
       "reason": "fact check",
       "problems": [
-        "The source does not mention that the amendments were passed by 'Parliament' or that offences were decriminalised 'to promote ease of doing business and minimize tax litigation'."
+        "The source text only mentions that gross enrolments surpassed 10 crore. It does not contain information about the unorganized sector workers, the PFRDA, or the launch date (9th May 2015), making these details unsupported by the provided source."
       ]
     },
     {
-      "title": "Orbital Module of Gaganyaan-1 clears environmental tests",
+      "title": "Parliament Passes National Anti-Doping (Amendment) Bill, 2026; Modi Government Reaffirms Commitment to Clean Sports: Dr. Mansukh Mandaviya",
       "reason": "fact check",
       "problems": [
-        "The organisation 'Indian Space Research Organisation (ISRO)' is mentioned in the headline and bullets but is not present in the source.",
-        "Details in the bullets (Crew Module, Service Module, astronauts, upcoming uncrewed test flight) are unsupported by the source."
+        "The year '2026' in the headline and bullets is not supported by the SOURCE, which only mentions the bill title and summary without providing specific years or dates not present in the text."
       ]
     },
     {
-      "title": "Border villages deserted after 1962 war are coming alive again: PM Modi",
+      "title": "Govt appoints Sunil Kumar Singh as CBDT chief",
       "reason": "fact check",
       "problems": [
-        "The headline and bullets mention specific details like strategic initiatives, infrastructure improvements, and the Vibrant Villages Programme which are not present in the source text.",
-        "The source text is extremely brief, only stating 'Border villages deserted after 1962 war are coming alive again: PM Modi', making the additional facts in the bullets unsupported by the provided ground truth."
+        "The source states Sunil Kumar Singh will replace Ravi Agrawal, but does not explicitly state he is appointed as 'chairperson' or 'new CBDT chief', nor does it state he will assume office upon taking over, introducing unverified details beyond the source text."
+      ]
+    },
+    {
+      "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+      "reason": "fact check",
+      "problems": [
+        "The headline and bullets contain facts and terms (such as 'constitutional governance', 'citizens' rights', 'legislative and administrative landscape', and specific details about the precedents) that go beyond the provided source text."
+      ]
+    },
+    {
+      "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+      "reason": "fact check",
+      "problems": [
+        "The headline mentions 'Digital Banking Channels Authorisation' but misses the year or 'Amendment Directions' present in the source.",
+        "The bullets state the directions are for 2026, while the source title and text repeatedly state the main directions are '2025' though the amendment directions are '2026'. However, stating 'Amendment Directions for entity-wise Digital Banking Channels Authorisation, 2026' implies the main directions are 2026 or misattributes the 2025 base year."
+      ]
+    },
+    {
+      "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
+      "reason": "fact check",
+      "problems": [
+        "The headline and bullets mention that the Lok Sabha passed a bill to modernize infrastructure and operations, and mention opposition concerns, which are not present in the SOURCE summary.",
+        "The source summary does not explicitly mention 'Ministry of Railways' in the static GK context, though the MCQ answer itself is factually correct. However, the primary issue is the hallucination of specific details in the headline and bullets that go beyond the source text."
       ]
     }
   ]
