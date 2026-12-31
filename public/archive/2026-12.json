@@ -1,8 +1,335 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "total_cards": 204,
+  "total_cards": 209,
   "cards": [
+    {
+      "serial_no": 205,
+      "id": "n2n-2026-12-31-0205",
+      "published_date": "2026-12-31",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "RBI Press Releases",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Releases December 2026 Financial Stability Report",
+          "bullets": [
+            "The Reserve Bank of India released the December 2026 edition of the Financial Stability Report (FSR).",
+            "The report reflects collective assessments by the Sub-Committee of the Financial Stability and Development Council (FSDC).",
+            "It highlighted global risks like elevated public debt, AI-financing interconnectedness, cyber-attacks, and Indian economic resilience."
+          ],
+          "static_gk": "The Financial Stability and Development Council (FSDC) was constituted in December 2010 as an apex body under the Ministry of Finance, chaired by the Finance Minister, while its Sub-Committee is chaired by the RBI Governor."
+        },
+        "hi": {
+          "headline": "भारतीय रिज़र्व बैंक ने जारी की वित्तीय स्थिरता रिपोर्ट, दिसंबर 2026",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) ने दिसंबर 2026 की वित्तीय स्थिरता रिपोर्ट (FSR) जारी की है।",
+            "यह रिपोर्ट वित्तीय स्थिरता और विकास परिषद (FSDC) की उप-समिति के सामूहिक आकलन को दर्शाती है।",
+            "रिपोर्ट में उच्च वैश्विक सार्वजनिक ऋण, एआई-वित्तपोषण संबद्धता, साइबर खतरों और भारतीय अर्थव्यवस्था की मजबूती को रेखांकित किया गया है।"
+          ],
+          "static_gk": "वित्तीय स्थिरता और विकास परिषद (FSDC) का गठन दिसंबर 2010 में केंद्रीय वित्त मंत्री की अध्यक्षता में एक शीर्ष संस्था के रूप में किया गया था, जबकि इसकी उप-समिति की अध्यक्षता RBI गवर्नर करते हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "ADVANCED",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Financial Stability and Development Council (FSDC) and the Financial Stability Report (FSR), consider the following statements:\n1. The Financial Stability Report is published bi-annually by the Reserve Bank of India.\n2. The Sub-Committee of the FSDC is chaired by the Union Minister of Finance.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Statement 1 is correct as the FSR is published bi-annually by the RBI. Statement 2 is incorrect because the Sub-Committee of the FSDC is chaired by the Governor of the RBI, whereas the main FSDC council is chaired by the Union Finance Minister."
+        },
+        "hi": {
+          "question": "वित्तीय स्थिरता और विकास परिषद (FSDC) तथा वित्तीय स्थिरता रिपोर्ट (FSR) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. वित्तीय स्थिरता रिपोर्ट भारतीय रिज़र्व बैंक द्वारा द्विवार्षिक रूप से प्रकाशित की जाती है।\n2. FSDC की उप-समिति की अध्यक्षता केंद्रीय वित्त मंत्री करते हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "कथन 1 सही है क्योंकि FSR को RBI द्वारा द्विवार्षिक रूप से जारी किया जाता है। कथन 2 गलत है क्योंकि FSDC की उप-समिति की अध्यक्षता RBI के गवर्नर करते हैं, जबकि मुख्य FSDC परिषद की अध्यक्षता केंद्रीय वित्त मंत्री करते हैं।"
+        }
+      }
+    },
+    {
+      "serial_no": 206,
+      "id": "n2n-2026-12-31-0206",
+      "published_date": "2026-12-31",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING",
+        "CUET"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Centre Constitutes High-Level Panel to Review National Mineral Policy",
+          "bullets": [
+            "The Union Government has established a review committee to revamp the existing National Mineral Policy.",
+            "The proposed framework aims to enhance transparency, strengthen regulatory mechanisms, and streamline enforcement in the mining sector.",
+            "It further focuses on encouraging sustainable mining practices while ensuring a balanced socio-economic development across mineral-rich regions."
+          ],
+          "static_gk": "In India, minerals are regulated under the Mines and Minerals (Development and Regulation) Act, 1957. Under Schedule VII of the Indian Constitution, regulation of mines and mineral development is listed in Entry 54 of the Union List and Entry 23 of the State List."
+        },
+        "hi": {
+          "headline": "केंद्र ने राष्ट्रीय खनिज नीति की समीक्षा के लिए समिति का गठन किया",
+          "bullets": [
+            "केंद्र सरकार ने वर्तमान राष्ट्रीय खनिज नीति की समीक्षा और संशोधन के लिए एक उच्च स्तरीय समिति का गठन किया है।",
+            "इस संशोधित रूपरेखा का प्राथमिक उद्देश्य खनन क्षेत्र में पारदर्शिता को बढ़ाना तथा नियमन और प्रवर्तन को मजबूत करना है।",
+            "यह नीति खनिज समृद्ध क्षेत्रों में संतुलित सामाजिक-आर्थिक विकास और सतत खनन प्रथाओं को बढ़ावा देने पर केंद्रित है।"
+          ],
+          "static_gk": "भारत में गैर-ईंधन खनिजों को खान और खनिज (विकास और विनियमन) अधिनियम, 1957 के तहत विनियमित किया जाता है। भारतीय संविधान की 7वीं अनुसूची के तहत, खानों और खनिज विकास का नियमन संघ सूची (प्रविष्टि 54) और राज्य सूची (प्रविष्टि 23) के अंतर्गत आता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the statutory and constitutional provisions governing the mining sector in India, consider the following statements:\n1. Regulation of mines and mineral development to the extent declared by Parliament falls under the Union List of the Seventh Schedule.\n2. The Mines and Minerals (Development and Regulation) Act was originally enacted in 1957 to govern the mineral sector.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "Both 1 and 2",
+            "1 only",
+            "2 only",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 0,
+          "explanation": "Entry 54 of the Union List in the Seventh Schedule deals with the regulation of mines and mineral development to the extent declared by Parliament. The MMDR Act, 1957 is the principal legislation governing the mining sector in India."
+        },
+        "hi": {
+          "question": "भारत में खनन क्षेत्र को नियंत्रित करने वाले वैधानिक और संवैधानिक प्रावधानों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. संसद द्वारा कानून द्वारा घोषित सीमा तक खानों और खनिज विकास का नियमन सातवीं अनुसूची की संघ सूची के अंतर्गत आता है।\n2. खान और खनिज (विकास और विनियमन) अधिनियम मूल रूप से 1957 में बनाया गया था।\nउपर्युक्त कथनों में से कौन सा/से सही है/हैं?",
+          "options": [
+            "1 और 2 दोनों",
+            "केवल 1",
+            "केवल 2",
+            "न तो 1 और न ही 2"
+          ],
+          "correct_index": 0,
+          "explanation": "सातवीं अनुसूची की संघ सूची की प्रविष्टि 54 संसद द्वारा घोषित सीमा तक खानों और खनिज विकास के नियमन से संबंधित है। एमएमडीआर अधिनियम, 1957 खनन क्षेत्र को विनियमित करने वाला मुख्य कानून है।"
+        }
+      }
+    },
+    {
+      "serial_no": 207,
+      "id": "n2n-2026-12-31-0207",
+      "published_date": "2026-12-31",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "UPSC",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI Report: Payment Frauds Jump 30% to ₹5,022 Crore in 2026",
+          "bullets": [
+            "According to the Reserve Bank of India report, total payment fraud value rose nearly 30% to ₹5,022 crore in 2026.",
+            "The volume of fraudulent transactions in India's payment systems increased by 40.6% year-on-year.",
+            "Reported fraud incidents rose sharply from 25.03 lakh in 2025 to 35.2 lakh cases in 2026."
+          ],
+          "static_gk": "The Reserve Bank of India (RBI) was established on April 1, 1935, under the Reserve Bank of India Act, 1934. RBI regulates payment systems in India under the Payment and Settlement Systems Act, 2007."
+        },
+        "hi": {
+          "headline": "आरबीआई रिपोर्ट: 2026 में भुगतान धोखाधड़ी 30% बढ़कर ₹5,022 करोड़ हुई",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) की रिपोर्ट के अनुसार, 2026 में कुल भुगतान धोखाधड़ी का मूल्य लगभग 30% बढ़कर ₹5,022 करोड़ हो गया।",
+            "भारत की भुगतान प्रणालियों में रिपोर्ट किए गए धोखाधड़ी वाले लेनदेन की मात्रा में 40.6% की वृद्धि दर्ज की गई।",
+            "धोखाधड़ी के मामलों की संख्या 2025 में 25.03 लाख से बढ़कर 2026 में 35.2 लाख हो गई है।"
+          ],
+          "static_gk": "भारतीय रिज़र्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को भारतीय रिज़र्व बैंक अधिनियम, 1934 के तहत हुई थी। आरबीआई 'भुगतान और निपटान प्रणाली अधिनियम, 2007' के तहत भारत में डिजिटल भुगतान प्रणालियों को विनियमित करता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "BANKING_CUET",
+        "en": {
+          "question": "According to the RBI data, by what percentage did the volume of fraudulent transactions in India's payment systems jump from 2025 to 2026?",
+          "options": [
+            "40.6%",
+            "30.0%",
+            "25.0%",
+            "50.2%"
+          ],
+          "correct_index": 0,
+          "explanation": "As per the RBI report, the volume of fraudulent transactions jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026, while the value increased by nearly 30%."
+        },
+        "hi": {
+          "question": "आरबीआई के आंकड़ों के अनुसार, 2025 से 2026 तक भारत की भुगतान प्रणालियों में धोखाधड़ी वाले लेनदेन की मात्रा (volume) में कितने प्रतिशत की वृद्धि हुई?",
+          "options": [
+            "40.6%",
+            "30.0%",
+            "25.0%",
+            "50.2%"
+          ],
+          "correct_index": 0,
+          "explanation": "आरबीआई की रिपोर्ट के अनुसार, धोखाधड़ी वाले लेनदेन की मात्रा 2025 में 25.03 लाख से 40.6% बढ़कर 2026 में 35.2 लाख हो गई, जबकि इसका मूल्य लगभग 30% बढ़ा।"
+        }
+      }
+    },
+    {
+      "serial_no": 208,
+      "id": "n2n-2026-12-31-0208",
+      "published_date": "2026-12-31",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "RAILWAYS"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "Indian Express India",
+        "url": "https://indianexpress.com/article/india/railways-amendment-bill-2026-lok-sabha-passed-ashwini-vaishnaw-11026276/"
+      },
+      "content": {
+        "en": {
+          "headline": "Parliament Passes Railways (Amendment) Bill, Rejects Privatisation Concerns",
+          "bullets": [
+            "Parliament has successfully passed the Railways (Amendment) Bill after detailed legislative proceedings.",
+            "Union Railway Minister Ashwini Vaishnaw directly addressed parliamentarians' concerns regarding the future of national rail infrastructure.",
+            "Rejection of privatisation allegations was emphasized, reaffirming public sector commitment alongside modernization efforts for Indian Railways."
+          ],
+          "static_gk": "Indian Railways primarily operates under the statutory provisions of the Railways Act, 1989. Under the Seventh Schedule of the Constitution of India, 'Railways' falls exclusively under the Union List (List I)."
+        },
+        "hi": {
+          "headline": "संसद ने रेलवे (संशोधन) विधेयक पारित किया, निजीकरण की चिंताओं को खारिज किया",
+          "bullets": [
+            "संसद ने विधायी प्रक्रियाओं के बाद रेलवे (संशोधन) विधेयक को सफलतापूर्वक पारित कर दिया है।",
+            "केंद्रीय रेल मंत्री अश्विनी वैष्णव ने राष्ट्रीय रेल अवसंरचना के भविष्य से जुड़ी आशंकाओं को संबोधित किया।",
+            "मंत्री ने निजीकरण के दावों को खारिज करते हुए भारतीय रेलवे पर सरकारी नियंत्रण और आधुनिकीकरण की प्रतिबद्धता दोहराई।"
+          ],
+          "static_gk": "भारतीय रेलवे मुख्य रूप से रेलवे अधिनियम, 1989 के वैधानिक प्रावधानों के तहत कार्य करती है। भारतीय संविधान की सातवीं अनुसूची के तहत 'रेलवे' संघ सूची (सूची I) का विषय है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Under the Seventh Schedule of the Constitution of India, under which List is the subject of 'Railways' placed?",
+          "options": [
+            "Union List",
+            "State List",
+            "Concurrent List",
+            "Residuary List"
+          ],
+          "correct_index": 0,
+          "explanation": "'Railways' is listed under Entry 22 of the Union List (List I) in the Seventh Schedule, giving Parliament exclusive authority to legislate on it."
+        },
+        "hi": {
+          "question": "भारतीय संविधान की सातवीं अनुसूची के तहत 'रेलवे' विषय को किस सूची में रखा गया है?",
+          "options": [
+            "संघ सूची",
+            "राज्य सूची",
+            "समवर्ती सूची",
+            "अवशिष्ट सूची"
+          ],
+          "correct_index": 0,
+          "explanation": "भारतीय संविधान की सातवीं अनुसूची में 'रेलवे' को संघ सूची (सूची I) की प्रविष्टि 22 के तहत शामिल किया गया है, जिस पर कानून बनाने का अनन्य अधिकार संसद के पास है।"
+        }
+      }
+    },
+    {
+      "serial_no": 209,
+      "id": "n2n-2026-12-31-0209",
+      "published_date": "2026-12-31",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "International Relations",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "No Penalty for Failing to Meet US Trade Purchase Targets",
+          "bullets": [
+            "The Commerce Ministry clarified that India faces no penalties if it fails to purchase $500 billion worth of goods under the trade deal with the United States.",
+            "This provision contrasts with investment commitments in India's trade deals with Canada, EFTA nations, and New Zealand.",
+            "In those specific agreements, India retains the right to suspend tariff concessions if the stipulated partner commitments are not fulfilled."
+          ],
+          "static_gk": "International trade agreements and bilateral treaties are governed under Entry 41 of the Union List (Seventh Schedule) of the Indian Constitution, placing the executive power of making treaties exclusively with the Union Government under Article 73."
+        },
+        "hi": {
+          "headline": "अमेरिका के साथ व्यापार समझौते में खरीद लक्ष्य पूरा न होने पर कोई जुर्माना नहीं",
+          "bullets": [
+            "वाणिज्य मंत्रालय ने स्पष्ट किया कि अमेरिका के साथ व्यापार समझौते के तहत 500 अरब डॉलर के सामान की खरीद न होने पर भारत पर कोई जुर्माना नहीं लगेगा।",
+            "यह प्रावधान कनाडा, ईफ्टा (EFTA) देशों और न्यूजीलैंड के साथ भारत के व्यापार समझौतों में किए गए निवेश प्रतिबद्धताओं से अलग है।",
+            "उन समझौतों के तहत, यदि प्रतिबद्धताएं पूरी नहीं होती हैं, तो भारत को टैरिफ रियायतें निलंबित करने का अधिकार प्राप्त है।"
+          ],
+          "static_gk": "अंतर्राष्ट्रीय व्यापार समझौते और द्विपक्षीय संधियां भारतीय संविधान की सातवीं अनुसूची के संघ सूची की प्रविष्टि 41 के अंतर्गत आती हैं, और अनुच्छेद 73 के तहत संधि करने की कार्यपालिका शक्ति केंद्र सरकार के पास निहित है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "Regarding the recent clarification by the Commerce Ministry on the U.S. trade deal, which of the following statements is correct?",
+          "options": [
+            "India will face strict financial penalties if it fails to purchase $500 billion worth of goods from the U.S.",
+            "There is no penalty for India if it fails to purchase the targeted $500 billion worth of goods under the U.S. deal.",
+            "India's trade deals with EFTA nations do not contain any provisions for suspending tariff concessions.",
+            "The power to conclude international trade treaties is vested solely in State governments under Article 252."
+          ],
+          "correct_index": 1,
+          "explanation": "The Commerce Ministry clarified that unlike other deals, there is no penalty or suspension of tariff concessions linked to the $500 billion purchase target with the U.S."
+        },
+        "hi": {
+          "question": "अमेरिकी व्यापार समझौते पर वाणिज्य मंत्रालय के हालिया स्पष्टीकरण के संबंध में निम्नलिखित में से कौन सा कथन सही है?",
+          "options": [
+            "यदि भारत अमेरिका से 500 अरब डॉलर का सामान खरीदने में विफल रहता है तो उसे भारी वित्तीय दंड भुगतना पड़ेगा।",
+            "अमेरिकी समझौते के तहत 500 अरब डॉलर के लक्ष्य की खरीद न होने पर भारत के लिए कोई जुर्माना नहीं है।",
+            "ईफ्टा (EFTA) देशों के साथ भारत के व्यापार समझौतों में टैरिफ रियायतों को निलंबित करने का कोई प्रावधान नहीं है।",
+            "अनुच्छेद 252 के तहत अंतर्राष्ट्रीय व्यापार संधियाँ करने की शक्ति केवल राज्य सरकारों में निहित है।"
+          ],
+          "correct_index": 1,
+          "explanation": "वाणिज्य मंत्रालय ने स्पष्ट किया कि अन्य समझौतों के विपरीत, अमेरिका के साथ 500 अरब डॉलर के खरीद लक्ष्य से जुड़ा कोई जुर्माना या टैरिफ रियायत स्थगन प्रावधान नहीं है।"
+        }
+      }
+    },
     {
       "serial_no": 204,
       "id": "n2n-2026-12-30-0204",

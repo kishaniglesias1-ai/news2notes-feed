@@ -1,236 +1,220 @@
 {
-  "run_at": "2026-12-30T07:24:06+05:30",
-  "candidates": 93,
-  "picked": 8,
-  "published": 1,
-  "gemini_calls": 34,
+  "run_at": "2026-12-31T07:33:30+05:30",
+  "candidates": 146,
+  "picked": 10,
+  "published": 5,
+  "gemini_calls": 42,
   "top_scored": [
     {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket",
-      "why": "DRDO successfully flight-tests advanced Pinaka rocket."
-    },
-    {
-      "score": 9.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "Atal Pension Yojana Crosses Historic Milestone with Gross Enrolments Surpassing 10 Crore",
-      "why": "Atal Pension Yojana crosses 10 crore enrolments."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Parliament Passes National Anti-Doping (Amendment) Bill, 2026; Modi Government Reaffirms Commitment to Clean Sports: Dr. Mansukh Mandaviya",
-      "why": "Parliament passes National Anti-Doping Amendment Bill."
-    },
-    {
-      "score": 9.0,
+      "score": 10.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Govt appoints Sunil Kumar Singh as CBDT chief",
-      "why": "Appointment of Sunil Kumar Singh as new CBDT chief."
+      "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+      "why": "Delimitation Commission constituted with retired SC judge as chairperson."
+    },
+    {
+      "score": 10.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member",
+      "why": "High constitutional importance: Delimitation Commission panel headed by former SC judge"
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "DRDO successfully tests advanced Pinaka long-range guided rocket at maximum range",
-      "why": "DRDO successfully tests advanced Pinaka long-range guided rocket."
-    },
-    {
-      "score": 9.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
-      "why": "Retrospective overview of major Supreme Court rulings and legal precedents."
-    },
-    {
-      "score": 8.0,
-      "level": "BASIC",
-      "source": "PIB India",
-      "title": "ICG Ships ‘PARAKRAM’ & ‘PRASHAST’ Launched at MDL, Mumbai, Strengthening Indigenous Maritime Capabilities",
-      "why": "Indigenous Coast Guard ships launched at MDL."
-    },
-    {
-      "score": 8.0,
-      "level": "BASIC",
-      "source": "PIB India",
-      "title": "IAF LAUNCHES HADR OPERATIONS ACROSS AVALANCHE-AFFECTED AREAS OF KASHMIR AND LADAKH",
-      "why": "IAF launches HADR relief operations in J&K."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
       "source": "RBI Press Releases",
-      "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
-      "why": "RBI issues consolidated digital banking channel directions."
+      "title": "RBI releases the Financial Stability Report, December 2026",
+      "why": "RBI's bi-annual flagship Financial Stability Report published."
     },
     {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "RBI Press Releases",
-      "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
-      "why": "RBI amendment directions for commercial banks' financial services."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
-      "why": "New legislation passed by Lok Sabha to overhaul railways."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11",
-      "why": "State visit of Grand Duke and Duchess of Luxembourg to India."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in Parliament",
-      "why": "Railway Amendment Bill passed and official update on El Nino."
-    },
-    {
-      "score": 8.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Rajya Sabha clears Bill on protecting GI products against imitation",
-      "why": "Rajya Sabha clears Bill protecting Geographical Indication products."
-    },
-    {
-      "score": 8.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Private defence is a right, revenge is not, Supreme Court on ‘encounter’ deaths",
-      "why": "Supreme Court observations on private defence versus encounter deaths."
-    },
-    {
-      "score": 8.0,
+      "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu Business/Economy",
-      "title": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
-      "why": "Parliamentary panel report on cryptocurrency regulation and taxation."
+      "title": "Centre sets up panel to review National Mineral Policy",
+      "why": "Government panel constituted to review National Mineral Policy"
+    },
+    {
+      "score": 9.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu Business/Economy",
+      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+      "why": "RBI report highlighting significant increase in digital payment frauds"
+    },
+    {
+      "score": 9.0,
+      "level": "BASIC",
+      "source": "Indian Express India",
+      "title": "Pavan Kapoor succeeds Vikram Misri as Foreign Secretary",
+      "why": "Key administrative appointment of Pavan Kapoor as Foreign Secretary"
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Parliament passes Railways (Amendment) Bill, Minister Ashwini Vaishnaw rejects privatisation concern",
+      "why": "Parliament passes Railways Amendment Bill rejecting privatisation concerns."
+    },
+    {
+      "score": 9.0,
+      "level": "ADVANCED",
+      "source": "Indian Express India",
+      "title": "Rajya Sabha clears GI Bill; producers get direct rights, permanent tags",
+      "why": "Rajya Sabha clears Geographical Indications Bill strengthening producer rights."
     },
     {
       "score": 8.0,
       "level": "INTERMEDIATE",
-      "source": "The Hindu Business/Economy",
-      "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
-      "why": "RBI data on household deposits and banking sector resilience."
+      "source": "PIB India",
+      "title": "Over Rs 18,694 Crore Released under Pre-Matric and Post-Matric Scholarship Schemes for SC Students and Others during the Last Three Financial Years",
+      "why": "Significant funding data released for SC student scholarships."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "General Election to Legislative Assemblies 2027: ECI Reviews Poll Preparedness for the Forthcoming Assembly Elections in Punjab",
-      "why": "ECI reviews poll preparedness for Punjab Assembly elections."
+      "title": "DoT Drives Major Reforms to Boost India’s Telecom Ecosystem",
+      "why": "Major policy reforms by DoT to enhance telecom ecosystem."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "NBA Disburses Rs. 6 Crore under Access and Benefit-Sharing Mechanism; Cumulative Disbursement Reaches Rs. 250.08 Crore",
+      "why": "NBA disbursement milestone under Access and Benefit-Sharing mechanism."
+    },
+    {
+      "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "'Atal Innovation Mission’ launched by PM Shri Narendra Modi has lent a new direction to the country’s school education system; ‘Atal Tinkering Labs’ have inspired innovation urge among children: Dr Jitendra Singh",
-      "why": "Update on Atal Tinkering Labs and Innovation Mission."
+      "title": "Government of India and ADB sign $139.55 million loan to improve urban service delivery in Puducherry",
+      "why": "GoI and ADB sign $139.55 million urban loan agreement."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
       "level": "INTERMEDIATE",
-      "source": "RBI Press Releases",
-      "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
-      "why": "RBI invites comments on NBFC branch authorization directions."
+      "source": "PIB India",
+      "title": "Union Minister Dr. Virendra Kumar to Distribute PPE Kits, Ayushman Cards and Occupational Safety Training Certificates under NAMASTE Scheme, in Ludhiana Punjab On January 1st, 2027",
+      "why": "Implementation drive under central NAMASTE scheme for sanitation workers."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Parliament Question: Disbursement of Educational Loan under PM Vidyalaxmi Scheme",
+      "why": "Parliamentary status report on PM Vidyalaxmi educational loans."
+    },
+    {
+      "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "India remains committed to Kim Davy's extradition: MEA",
-      "why": "MEA update on extradition of Purulia arms drop accused."
+      "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+      "why": "Key structural terms of proposed India-US trade deal clarified."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Amit Shah chairs security review meeting on Manipur",
-      "why": "High-level security review meeting chaired by Home Minister."
+      "title": "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
+      "why": "Inter-state river water dispute agreement and tribunal matters."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "ECI directs agencies to keep strict vigilance against flow of money, drugs, other inducements during Punjab polls",
-      "why": "ECI review of poll preparedness and vigilance measures."
+      "title": "Royal Bengal Tiger spotted in Jangalmahal region, movement captured by camera trap",
+      "why": "Sighting of Royal Bengal Tiger in Jangalmahal wildlife region."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Settlement between accused, survivor in POCSO case no ground to quash criminal proceedings: Kerala High Court",
-      "why": "High Court ruling on criminal proceedings in POCSO cases."
+      "title": "Trinamool demands manual ballot for Zero Hour notices, calls Winter Session ‘farce’",
+      "why": "Parliamentary procedure and scrutiny mechanisms in Rajya Sabha."
     },
     {
-      "score": 7.0,
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+      "why": "Fiscal federalism and SDRF fund allocation disputes between Centre and State."
+    },
+    {
+      "score": 8.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Keralam govt. approves new Compressed Biogas policy",
-      "why": "State government approves new Compressed Biogas policy for waste management."
+      "title": "Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna",
+      "why": "Major inter-state thermal power plant partnership project."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "TIFR researchers’ study opens door to affordable treatment for rare immune disorder",
+      "why": "Medical research breakthrough by TIFR on rare disorder"
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Parliament adjourns after one of its shortest winter sessions",
+      "why": "Key legislative outcomes of Parliament winter session"
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Karnataka told to ensure flows to T.N. as per Tribunal award and SC order till January 19",
+      "why": "Inter-state river water sharing dispute and SC directives"
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "J&K High Court allows L-G, Centre as parties in petitions challenging nominations of members to Assembly",
+      "why": "High Court ruling on UT Assembly nomination powers"
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "NCERT’s new Class 10 Social Science book talks about Dharma, Operation Sindoor, Naxal-free India",
+      "why": "NCERT curriculum updates following NCF-SE 2023 alignment"
     }
   ],
   "rejected": [
     {
-      "title": "DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket",
+      "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
       "reason": "fact check",
       "problems": [
-        "Bullets and headline introduce specific details (aim to validate enhanced parameters, multi-barrel rocket launcher, etc.) not found in the source text, which only states that DRDO successfully flight-tested the advanced version."
+        "Bullet 2 mentions 'Chief Election Commissioner Gyanesh Kumar', but this name/information is not present in the SOURCE."
       ]
     },
     {
-      "title": "Atal Pension Yojana Crosses Historic Milestone with Gross Enrolments Surpassing 10 Crore",
+      "title": "Pavan Kapoor succeeds Vikram Misri as Foreign Secretary",
       "reason": "fact check",
       "problems": [
-        "The source text only mentions that gross enrolments surpassed 10 crore. It does not contain information about the unorganized sector workers, the PFRDA, or the launch date (9th May 2015), making these details unsupported by the provided source."
+        "The organization 'Ministry of External Affairs' in the bullets is not supported by the source."
       ]
     },
     {
-      "title": "Parliament Passes National Anti-Doping (Amendment) Bill, 2026; Modi Government Reaffirms Commitment to Clean Sports: Dr. Mansukh Mandaviya",
+      "title": "Rajya Sabha clears GI Bill; producers get direct rights, permanent tags",
       "reason": "fact check",
       "problems": [
-        "The year '2026' in the headline and bullets is not supported by the SOURCE, which only mentions the bill title and summary without providing specific years or dates not present in the text."
+        "Headline/bullets contain facts not supported by the source, such as details regarding 'updating intellectual property protection for registered goods', 'intermediate organizations or societies', and 'requiring periodic renewals'."
       ]
     },
     {
-      "title": "Govt appoints Sunil Kumar Singh as CBDT chief",
+      "title": "DoT Drives Major Reforms to Boost India’s Telecom Ecosystem",
       "reason": "fact check",
       "problems": [
-        "The source states Sunil Kumar Singh will replace Ravi Agrawal, but does not explicitly state he is appointed as 'chairperson' or 'new CBDT chief', nor does it state he will assume office upon taking over, introducing unverified details beyond the source text."
+        "The source only contains a headline and summary, providing no details to support the specific claims in the bullets regarding the Ministry of Communications, spectrum management, compliance simplification, Make in India, or 5G and 6G advancements."
       ]
     },
     {
-      "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+      "title": "NBA Disburses Rs. 6 Crore under Access and Benefit-Sharing Mechanism; Cumulative Disbursement Reaches Rs. 250.08 Crore",
       "reason": "fact check",
       "problems": [
-        "The headline and bullets contain facts and terms (such as 'constitutional governance', 'citizens' rights', 'legislative and administrative landscape', and specific details about the precedents) that go beyond the provided source text."
-      ]
-    },
-    {
-      "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
-      "reason": "fact check",
-      "problems": [
-        "The headline mentions 'Digital Banking Channels Authorisation' but misses the year or 'Amendment Directions' present in the source.",
-        "The bullets state the directions are for 2026, while the source title and text repeatedly state the main directions are '2025' though the amendment directions are '2026'. However, stating 'Amendment Directions for entity-wise Digital Banking Channels Authorisation, 2026' implies the main directions are 2026 or misattributes the 2025 base year."
-      ]
-    },
-    {
-      "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
-      "reason": "fact check",
-      "problems": [
-        "The headline and bullets mention that the Lok Sabha passed a bill to modernize infrastructure and operations, and mention opposition concerns, which are not present in the SOURCE summary.",
-        "The source summary does not explicitly mention 'Ministry of Railways' in the static GK context, though the MCQ answer itself is factually correct. However, the primary issue is the hallucination of specific details in the headline and bullets that go beyond the source text."
+        "The third bullet point mentions that funds are aimed at promoting conservation, sustainable use, and equitable sharing, which is standard static/conceptual knowledge but contains specific claims not explicitly mentioned in the source text (the source text only contains the headline and summary stating the disbursement amounts)."
       ]
     }
   ]
