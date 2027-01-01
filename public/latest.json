@@ -1,8 +1,270 @@
 {
   "schema_version": "1.1",
-  "month": "2026-12",
+  "month": "2027-01",
   "total_cards": 150,
   "cards": [
+    {
+      "serial_no": 210,
+      "id": "n2n-2027-01-01-0210",
+      "published_date": "2027-01-01",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "RAILWAYS",
+        "SSC"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Railways (Amendment) Act Receives Presidential Assent",
+          "bullets": [
+            "The newly enacted legislation provides a robust legal framework for high-speed railway systems across the country.",
+            "It comprehensively covers vital aspects including construction, operation, maintenance, financing, and safety protocols.",
+            "The Act also establishes legal provisions for dispute resolution mechanisms and strict punishment for damaging railway property."
+          ],
+          "static_gk": "Indian Railways functions under the Ministry of Railways and is governed by the Railways Act, 1989. Legislative measures concerning railways fall under the Union List (Entry 22) of the Seventh Schedule of the Constitution of India."
+        },
+        "hi": {
+          "headline": "रेलवे (संशोधन) अधिनियम को राष्ट्रपति की मंजूरी मिली",
+          "bullets": [
+            "हाल ही में अधिनियमित यह कानून देश भर में हाई-स्पीड रेलवे प्रणालियों के लिए एक मजबूत कानूनी ढांचा प्रदान करता है।",
+            "यह निर्माण, संचालन, रखरखाव, वित्तपोषण और सुरक्षा प्रोटोकॉल सहित महत्वपूर्ण पहलुओं को व्यापक रूप से कवर करता है।",
+            "यह अधिनियम विवाद समाधान तंत्र और रेलवे संपत्ति को नुकसान पहुंचाने पर कड़ी सजा के लिए कानूनी प्रावधान भी स्थापित करता है।"
+          ],
+          "static_gk": "भारतीय रेलवे, रेल मंत्रालय के अंतर्गत कार्य करता है और इसे रेलवे अधिनियम, 1989 द्वारा नियंत्रित किया जाता है। रेलवे से संबंधित विधायी उपाय भारतीय संविधान की सातवीं अनुसूची की संघ सूची (प्रविष्टि 22) के अंतर्गत आते हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to the Railways (Amendment) Act, which of the following areas are addressed by its legal framework? 1. Construction and operation of high-speed rail 2. Financing and maintenance 3. Safety and dispute resolution 4. Strict punishment for damaging railway property Select the correct answer using the code given below:",
+          "options": [
+            "1, 2 and 3 only",
+            "2, 3 and 4 only",
+            "1, 3 and 4 only",
+            "1, 2, 3 and 4"
+          ],
+          "correct_index": 3,
+          "explanation": "The Railways (Amendment) Act provides a comprehensive legal framework covering construction, operation, maintenance, financing, safety, dispute resolution of high-speed railway systems, and punishment for damaging railway property. Thus, all statements are correct."
+        },
+        "hi": {
+          "question": "रेलवे (संशोधन) अधिनियम के संदर्भ में, इसके कानूनी ढांचे द्वारा निम्नलिखित में से किन क्षेत्रों का समाधान किया जाता है? 1. हाई-स्पीड रेल का निर्माण और संचालन 2. वित्तपोषण और रखरखाव 3. सुरक्षा और विवाद समाधान 4. रेलवे संपत्ति को नुकसान पहुंचाने पर कड़ी सजा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+          "options": [
+            "केवल 1, 2 और 3",
+            "केवल 2, 3 और 4",
+            "केवल 1, 3 और 4",
+            "1, 2, 3 और 4"
+          ],
+          "correct_index": 3,
+          "explanation": "रेलवे (संशोधन) अधिनियम हाई-स्पीड रेलवे प्रणालियों के निर्माण, संचालन, रखरखाव, वित्तपोषण, सुरक्षा, विवाद समाधान और रेलवे संपत्ति को नुकसान पहुंचाने पर सजा को कवर करने वाला एक व्यापक कानूनी ढांचा प्रदान करता है। अतः सभी कथन सही हैं।"
+        }
+      }
+    },
+    {
+      "serial_no": 211,
+      "id": "n2n-2027-01-01-0211",
+      "published_date": "2027-01-01",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "SSC",
+        "STATE_PCS",
+        "RAILWAYS",
+        "CUET"
+      ],
+      "subject": "Awards & Sports",
+      "importance": "MEDIUM",
+      "level": "BASIC",
+      "ai_score": 8.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357799"
+      },
+      "content": {
+        "en": {
+          "headline": "President of India Inaugurates 25th Janjati National Sports Competition",
+          "bullets": [
+            "The President of India graced the inaugural function of the 25th Janjati National Sports Competition.",
+            "The grand sporting event was held in Bhubaneswar, located in the state of Odisha.",
+            "This competition aims to promote sports talent and physical fitness among the tribal youth of the nation."
+          ],
+          "static_gk": "Odisha's capital is Bhubaneswar, and its current Governor and Chief Minister serve as the constitutional and executive heads of the state respectively."
+        },
+        "hi": {
+          "headline": "भारत की राष्ट्रपति ने 25वें जनजाति राष्ट्रीय खेल प्रतियोगिता का उद्घाटन किया",
+          "bullets": [
+            "भारत की राष्ट्रपति ने 25वें जनजाति राष्ट्रीय खेल प्रतियोगिता के उद्घाटन समारोह में शिरकत की।",
+            "इस भव्य खेल आयोजन का आयोजन ओडिशा राज्य के भुवनेश्वर में किया गया।",
+            "इस प्रतियोगिता का उद्देश्य देश के जनजातीय युवाओं में खेल प्रतिभा और शारीरिक फिटनेस को बढ़ावा देना है।"
+          ],
+          "static_gk": "भुवनेश्वर ओडिशा की राजधानी है, जिसे 'मंदिरों के शहर' के रूप में भी जाना जाता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "SSC",
+        "en": {
+          "question": "Where was the inaugural function of the 25th Janjati National Sports Competition held?",
+          "options": [
+            "Bhubaneswar, Odisha",
+            "Ranchi, Jharkhand",
+            "Raipur, Chhattisgarh",
+            "Bhopal, Madhya Pradesh"
+          ],
+          "correct_index": 0,
+          "explanation": "The President of India graced the inaugural function of the 25th Janjati National Sports Competition at Bhubaneswar, Odisha."
+        },
+        "hi": {
+          "question": "25वें जनजाति राष्ट्रीय खेल प्रतियोगिता का उद्घाटन समारोह कहाँ आयोजित किया गया था?",
+          "options": [
+            "भुवनेश्वर, ओडिशा",
+            "रांची, झारखंड",
+            "रायपुर, छत्तीसगढ़",
+            "भोपाल, मध्य प्रदेश"
+          ],
+          "correct_index": 0,
+          "explanation": "भारत की राष्ट्रपति ने ओडिशा के भुवनेश्वर में 25वें जनजाति राष्ट्रीय खेल प्रतियोगिता के उद्घाटन समारोह में शिरकत की।"
+        }
+      }
+    },
+    {
+      "serial_no": 212,
+      "id": "n2n-2027-01-01-0212",
+      "published_date": "2027-01-01",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Environment & Ecology",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 7.0,
+      "source": {
+        "name": "PIB India",
+        "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357856"
+      },
+      "content": {
+        "en": {
+          "headline": "Delhi Records Lowest Average AQI of 187 for Year 2026",
+          "bullets": [
+            "Delhi recorded its lowest average Air Quality Index (AQI) of 187 in 2026, marking the best air quality since 2018 excluding the COVID-19 pandemic year 2020.",
+            "The city experienced only 2 days falling under the 'Severe to Severe+' air quality category throughout the entire year of 2026.",
+            "The annual data reflects a significant positive shift in pollution management and environmental conditions in the national capital compared to previous years."
+          ],
+          "static_gk": "The Air Quality Index (AQI) in India is monitored by the Central Pollution Control Board (CPCB), which was established in 1974 under the Water (Prevention and Control of Pollution) Act."
+        },
+        "hi": {
+          "headline": "दिल्ली ने वर्ष 2026 में 187 का सबसे कम औसत AQI दर्ज किया",
+          "bullets": [
+            "दिल्ली ने वर्ष 2026 में 187 का अपना सबसे कम औसत वायु गुणवत्ता सूचकांक (AQI) दर्ज किया, जो कोविड-19 वर्ष 2020 को छोड़कर 2018 के बाद से सबसे अच्छा स्तर है।",
+            "पूरे वर्ष 2026 के दौरान राष्ट्रीय राजधानी में केवल 2 दिन 'गंभीर से अति गंभीर' (Severe to Severe+) श्रेणी के अंतर्गत आए।",
+            "यह वार्षिक डेटा पिछले वर्षों की तुलना में प्रदूषण प्रबंधन और पर्यावरणीय स्थिति में एक महत्वपूर्ण सकारात्मक बदलाव को दर्शाता है।"
+          ],
+          "static_gk": "भारत में वायु गुणवत्ता सूचकांक (AQI) की निगरानी केंद्रीय प्रदूषण नियंत्रण बोर्ड (CPCB) द्वारा की जाती है, जिसकी स्थापना 1974 में जल (प्रदूषण निवारण एवं नियंत्रण) अधिनियम के तहत की गई थी।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "What was Delhi's average Air Quality Index (AQI) recorded in the year 2026, marking its lowest since 2018 (excluding 2020)?",
+          "options": [
+            "165",
+            "187",
+            "205",
+            "220"
+          ],
+          "correct_index": 1,
+          "explanation": "Delhi recorded its lowest average AQI of 187 in 2026 since 2018, excluding the COVID year 2020, with only 2 days falling in the severe category."
+        },
+        "hi": {
+          "question": "वर्ष 2026 में दिल्ली का औसत वायु गुणवत्ता सूचकांक (AQI) कितना दर्ज किया गया, जो 2018 के बाद (2020 को छोड़कर) सबसे कम है?",
+          "options": [
+            "165",
+            "187",
+            "205",
+            "220"
+          ],
+          "correct_index": 1,
+          "explanation": "दिल्ली ने 2026 में 187 का अपना सबसे कम औसत AQI दर्ज किया, जिसमें पूरे वर्ष के दौरान केवल 2 दिन गंभीर श्रेणी में आए।"
+        }
+      }
+    },
+    {
+      "serial_no": 213,
+      "id": "n2n-2027-01-01-0213",
+      "published_date": "2027-01-01",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "BANKING"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 7.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/oil-and-gas-navigated-dire-straits-in-2026-as-import-costs-surge-48/article71873608.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "India Overhauls Oil and Gas Imports Amid 2026 Import Cost Surge",
+          "bullets": [
+            "India pursued major overhauls in its crude oil and natural gas import dynamics during 2026.",
+            "The strategic shift aimed to reduce reliance on importing energy supplies via the Strait of Hormuz.",
+            "The strategic realignment occurred as energy import costs surged by 48% over the course of the year."
+          ],
+          "static_gk": "Energy security is a vital component of India's macroeconomic stability, closely linked to Article 38 and Article 47 of the Directive Principles of State Policy regarding public welfare and economic policy."
+        },
+        "hi": {
+          "headline": "आयात लागत में 48% की वृद्धि के बीच भारत ने तेल और गैस आयात में किए बड़े बदलाव",
+          "bullets": [
+            "भारत ने वर्ष 2026 के दौरान कच्चे तेल और प्राकृतिक गैस के आयात गतिशीलता में बड़े बदलाव किए।",
+            "इस रणनीतिक बदलाव का उद्देश्य होर्मुज जलडमरूमध्य के माध्यम से ऊर्जा आपूर्ति पर निर्भरता को कम करना था।",
+            "यह रणनीतिक समायोजन वर्ष के दौरान ऊर्जा आयात लागत में 48% की भारी वृद्धि के बीच हुआ।"
+          ],
+          "static_gk": "ऊर्जा सुरक्षा भारत की व्यापक आर्थिक स्थिरता का एक महत्वपूर्ण घटक है, जो लोक कल्याण और आर्थिक नीति से संबंधित राज्य नीति के निर्देशक सिद्धांतों (DPSP) के अंतर्गत आती है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to India's energy import dynamics in 2026, which critical maritime chokepoint was a primary target for import diversification to secure crude oil and natural gas?",
+          "options": [
+            "Strait of Malacca",
+            "Strait of Hormuz",
+            "Bab-el-Mandeb",
+            "Bosphorus Strait"
+          ],
+          "correct_index": 1,
+          "explanation": "In 2026, India pursued major overhauls in crude oil and natural gas import dynamics specifically seeking to move away from importing via the Strait of Hormuz amidst surging import costs."
+        },
+        "hi": {
+          "question": "वर्ष 2026 में भारत की ऊर्जा आयात गतिशीलता के संदर्भ में, कच्चे तेल और प्राकृतिक गैस को सुरक्षित करने के लिए आयात में विविधता लाने का मुख्य लक्ष्य कौन सा महत्वपूर्ण समुद्री मार्ग था?",
+          "options": [
+            "मलक्का जलडमरूमध्य",
+            "होर्मुज जलडमरूमध्य",
+            "बाब-एल-मंदेब",
+            "बॉस्फोरस जलडमरूमध्य"
+          ],
+          "correct_index": 1,
+          "explanation": "वर्ष 2026 में, भारत ने बढ़ती आयात लागत के बीच होर्मुज जलडमरूमध्य के माध्यम से आयात से दूर जाने के लिए कच्चे तेल और प्राकृतिक गैस आयात गतिशीलता में बड़े बदलाव किए।"
+        }
+      }
+    },
     {
       "serial_no": 205,
       "id": "n2n-2026-12-31-0205",
@@ -9466,257 +9728,6 @@
           ],
           "correct_index": 1,
           "explanation": "केरल के मुख्यमंत्री ने दिव्यांगजनों की आजीवन देखभाल हेतु 'CM कावल मिशन' की घोषणा की।"
-        }
-      }
-    },
-    {
-      "serial_no": 38,
-      "id": "2026-12-06-ireda-sbi-100m-ecb-gift-city",
-      "published_date": "2026-12-06",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "BANKING",
-        "SSC"
-      ],
-      "subject": "Economy & Banking",
-      "importance": "medium",
-      "source": {
-        "name": "Anuj Jindal Current Affairs",
-        "url": "https://currentaffairs.anujjindal.in/05th-07th-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "IREDA and SBI Sign $100 Million ECB Facility via GIFT City IFSC",
-          "bullets": [
-            "Indian Renewable Energy Development Agency (IREDA) signed a USD 100 million External Commercial Borrowing (ECB) deal with SBI.",
-            "The facility is routed through SBI's IFSC Banking Unit at GIFT City, Gandhinagar.",
-            "Proceeds will finance clean energy projects across India at competitive global rates."
-          ],
-          "static_gk": "IREDA is a Navratna CPSE under the Ministry of New and Renewable Energy (MNRE); GIFT City is regulated by IFSCA."
-        },
-        "hi": {
-          "headline": "IREDA और SBI ने GIFT सिटी IFSC के माध्यम से $100 मिलियन के ECB समझौते पर हस्ताक्षर किए",
-          "bullets": [
-            "भारतीय अक्षय ऊर्जा विकास एजेंसी (IREDA) ने SBI के साथ $100 मिलियन का बाह्य वाणिज्यिक उधारी (ECB) समझौता किया।",
-            "यह सुविधा गांधीनगर स्थित GIFT सिटी में SBI की IFSC बैंकिंग यूनिट के जरिए संचालित होगी।",
-            "यह राशि भारत में स्वच्छ ऊर्जा परियोजनाओं के वित्तपोषण में उपयोग की जाएगी।"
-          ],
-          "static_gk": "IREDA नवीन एवं नवीकरणीय ऊर्जा मंत्रालय (MNRE) के तहत एक नवरत्न CPSE है; GIFT सिटी का नियमन IFSCA करता है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "BANKING",
-        "en": {
-          "question": "IREDA signed a USD 100 million ECB agreement in December 2026 with which bank's GIFT City IFSC Banking Unit?",
-          "options": [
-            "HDFC Bank",
-            "State Bank of India (SBI)",
-            "ICICI Bank",
-            "Bank of Baroda"
-          ],
-          "correct_index": 1,
-          "explanation": "IREDA signed the USD 100 million ECB facility with State Bank of India (SBI) via its GIFT City IFSC Banking Unit."
-        },
-        "hi": {
-          "question": "IREDA ने दिसंबर 2026 में किस बैंक की GIFT सिटी IFSC बैंकिंग यूनिट के साथ $100 मिलियन का ECB समझौता किया?",
-          "options": [
-            "HDFC बैंक",
-            "भारतीय स्टेट बैंक (SBI)",
-            "ICICI बैंक",
-            "बैंक ऑफ बड़ौदा"
-          ],
-          "correct_index": 1,
-          "explanation": "IREDA ने SBI की GIFT सिटी IFSC बैंकिंग यूनिट के साथ $100 मिलियन के ECB समझौते पर हस्ताक्षर किए।"
-        }
-      }
-    },
-    {
-      "serial_no": 39,
-      "id": "2026-12-06-hsbc-india-apple-pay",
-      "published_date": "2026-12-06",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "BANKING",
-        "SSC"
-      ],
-      "subject": "Banking & Fintech",
-      "importance": "medium",
-      "source": {
-        "name": "Anuj Jindal Current Affairs",
-        "url": "https://currentaffairs.anujjindal.in/05th-07th-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "HSBC India Launches Apple Pay for Credit Card Payments",
-          "bullets": [
-            "HSBC India rolled out Apple Pay support for its credit cardholders in India in December 2026.",
-            "Users can make tokenised, contactless NFC payments via iPhone and Apple Watch.",
-            "It aligns with RBI's device tokenisation framework to keep actual card numbers hidden during checkout."
-          ],
-          "static_gk": "RBI mandated Card-on-File (CoF) tokenisation in October 2022 to replace actual 16-digit card numbers with unique encrypted tokens."
-        },
-        "hi": {
-          "headline": "HSBC इंडिया ने क्रेडिट कार्ड भुगतान के लिए एप्पल पे (Apple Pay) लॉन्च किया",
-          "bullets": [
-            "HSBC इंडिया ने दिसंबर 2026 में भारत में अपने क्रेडिट कार्ड धारकों के लिए Apple Pay सेवा शुरू की।",
-            "ग्राहक iPhone और Apple Watch के जरिए सुरक्षित कॉन्टैक्टलेस NFC भुगतान कर सकेंगे।",
-            "यह RBI के कार्ड टोकनाइजेशन ढांचे के अनुरूप वास्तविक कार्ड विवरण को सुरक्षित रखता है।"
-          ],
-          "static_gk": "RBI ने अक्टूबर 2022 में कार्ड-ऑन-फाइल (CoF) टोकनाइजेशन अनिवार्य किया था ताकि 16-अंकीय कार्ड नंबर सुरक्षित रहें।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "BANKING",
-        "en": {
-          "question": "Which bank rolled out Apple Pay credit card payment support in India in December 2026?",
-          "options": [
-            "Standard Chartered",
-            "HSBC India",
-            "Citibank",
-            "DBS Bank"
-          ],
-          "correct_index": 1,
-          "explanation": "HSBC India launched Apple Pay for credit card payments in India in December 2026."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में भारत में किस बैंक ने क्रेडिट कार्ड भुगतान के लिए Apple Pay सेवा शुरू की?",
-          "options": [
-            "स्टैंडर्ड चार्टर्ड",
-            "HSBC इंडिया",
-            "सिटीबैंक",
-            "DBS बैंक"
-          ],
-          "correct_index": 1,
-          "explanation": "HSBC इंडिया ने दिसंबर 2026 में भारत में क्रेडिट कार्ड भुगतान के लिए Apple Pay लॉन्च किया।"
-        }
-      }
-    },
-    {
-      "serial_no": 40,
-      "id": "2026-12-06-exam-prep-karo-portal-moe",
-      "published_date": "2026-12-06",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "SSC",
-        "RAILWAYS",
-        "BANKING",
-        "CUET"
-      ],
-      "subject": "Education & Schemes",
-      "importance": "medium",
-      "source": {
-        "name": "AffairsCloud / MoE",
-        "url": "https://affairscloud.com/current-affairs-6-7-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "Ministry of Education Launches Free 'Exam Prep Karo' Portal",
-          "bullets": [
-            "The Ministry of Education launched the free 'Exam Prep Karo' portal to democratise competitive exam preparation for school students.",
-            "It offers an NCERT-aligned aptitude test for Classes 9 and 10.",
-            "For Classes 11 and 12, it provides a free JEE Main crash course developed with IIT Kanpur."
-          ],
-          "static_gk": "IIT Kanpur also developed the SATHEE (Self Assessment Test and Help for Entrance Exams) platform with the Ministry of Education."
-        },
-        "hi": {
-          "headline": "शिक्षा मंत्रालय ने निःशुल्क 'एग्जाम प्रेप करो' पोर्टल लॉन्च किया",
-          "bullets": [
-            "शिक्षा मंत्रालय ने स्कूली छात्रों के लिए प्रतियोगी परीक्षाओं की निःशुल्क तैयारी हेतु 'एग्जाम प्रेप करो' पोर्टल लॉन्च किया।",
-            "इसमें कक्षा 9 और 10 के छात्रों के लिए NCERT आधारित एप्टीट्यूड टेस्ट उपलब्ध है।",
-            "कक्षा 11 और 12 के लिए IIT कानपुर के सहयोग से विकसित JEE मेन क्रैश कोर्स शामिल है।"
-          ],
-          "static_gk": "IIT कानपुर ने शिक्षा मंत्रालय के साथ मिलकर SATHEE (साथी) प्रवेश परीक्षा तैयारी प्लेटफॉर्म भी विकसित किया है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "Which IIT collaborated with the Ministry of Education to develop the JEE Main crash course on the 'Exam Prep Karo' portal?",
-          "options": [
-            "IIT Delhi",
-            "IIT Bombay",
-            "IIT Kanpur",
-            "IIT Madras"
-          ],
-          "correct_index": 2,
-          "explanation": "The Ministry of Education developed the JEE Main crash course on the Exam Prep Karo portal in collaboration with IIT Kanpur."
-        },
-        "hi": {
-          "question": "'एग्जाम प्रेप करो' पोर्टल पर JEE मेन क्रैश कोर्स विकसित करने के लिए शिक्षा मंत्रालय ने किस IIT के साथ सहयोग किया?",
-          "options": [
-            "IIT दिल्ली",
-            "IIT बॉम्बे",
-            "IIT कानपुर",
-            "IIT मद्रास"
-          ],
-          "correct_index": 2,
-          "explanation": "शिक्षा मंत्रालय ने IIT कानपुर के सहयोग से एग्जाम प्रेप करो पोर्टल पर JEE मेन क्रैश कोर्स विकसित किया है।"
-        }
-      }
-    },
-    {
-      "serial_no": 41,
-      "id": "2026-12-06-barc-7-crop-varieties-notified",
-      "published_date": "2026-12-06",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "SSC",
-        "STATE_PCS"
-      ],
-      "subject": "Agriculture & Science",
-      "importance": "medium",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-6-7-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "Centre Notifies 7 BARC-Developed Varieties of Pulses, Cereals & Oilseeds",
-          "bullets": [
-            "Government of India notified seven new crop varieties of pulses, cereals, and oilseeds developed by Bhabha Atomic Research Centre (BARC).",
-            "BARC uses radiation-induced mutation breeding to create high-yielding, climate-resilient, and disease-resistant varieties.",
-            "It strengthens India's self-reliance in pulses and edible oilseeds."
-          ],
-          "static_gk": "BARC (founded 1954 by Dr. Homi J. Bhabha as AEET) is India's premier nuclear research facility located at Trombay, Mumbai."
-        },
-        "hi": {
-          "headline": "केंद्र ने BARC द्वारा विकसित दालों, अनाजों और तिलहन की 7 नई किस्मों को अधिसूचित किया",
-          "bullets": [
-            "भारत सरकार ने भाभा परमाणु अनुसंधान केंद्र (BARC) द्वारा विकसित दालों, अनाज और तिलहन की 7 नई किस्मों को अधिसूचित किया।",
-            "BARC विकिरण-प्रेरित उत्परिवर्तन प्रजनन (Mutation Breeding) से अधिक उपज और रोग-रोधी किस्में तैयार करता है।",
-            "यह पहल दालों और तिलहन में भारत की आत्मनिर्भरता को मजबूत करती है।"
-          ],
-          "static_gk": "BARC की स्थापना 1954 में डॉ. होमी जे. भाभा द्वारा की गई थी और इसका मुख्यालय ट्रॉम्बे, मुंबई में स्थित है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "SSC",
-        "en": {
-          "question": "How many BARC-developed crop varieties of pulses, cereals, and oilseeds were notified by the Government of India in December 2026?",
-          "options": [
-            "3",
-            "5",
-            "7",
-            "11"
-          ],
-          "correct_index": 2,
-          "explanation": "The Government of India notified 7 BARC-developed varieties of pulses, cereals, and oilseeds in December 2026."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में भारत सरकार ने BARC द्वारा विकसित दालों, अनाजों और तिलहन की कितनी नई किस्मों को अधिसूचित किया?",
-          "options": [
-            "3",
-            "5",
-            "7",
-            "11"
-          ],
-          "correct_index": 2,
-          "explanation": "भारत सरकार ने दिसंबर 2026 में BARC द्वारा विकसित 7 नई फसल किस्मों को अधिसूचित किया।"
         }
       }
     }
