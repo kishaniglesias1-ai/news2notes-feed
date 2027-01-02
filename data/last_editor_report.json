@@ -1,220 +1,213 @@
 {
-  "run_at": "2027-01-01T07:40:38+05:30",
+  "run_at": "2027-01-02T07:14:15+05:30",
   "candidates": 83,
-  "picked": 9,
-  "published": 4,
-  "gemini_calls": 32,
+  "picked": 7,
+  "published": 3,
+  "gemini_calls": 17,
   "top_scored": [
     {
       "score": 9.0,
       "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Railways (Amendment) Act gets presidential assent",
-      "why": "Railways Amendment Act gets presidential assent for high-speed rail framework."
+      "source": "PIB India",
+      "title": "Five Cheetah Cubs Born at Kuno National Park on New Year’s Day; India’s Cheetah Population Rises to 68",
+      "why": "Five cheetah cubs born at Kuno National Park"
     },
     {
       "score": 9.0,
       "level": "ADVANCED",
       "source": "The Hindu National",
-      "title": "Centre appoints Chief Justices to five High Courts",
-      "why": "Important constitutional appointments of Chief Justices across five High Courts."
+      "title": "Amit Shah launches ‘e-Samanvay’ portal to monitor States’ compliance with Centre’s directions",
+      "why": "Launch of e-Samanvay portal to track State compliance with Centre directions."
     },
     {
       "score": 9.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu Business/Economy",
-      "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
-      "why": "Significant new RBI regulations and customer liability framework updates."
+      "title": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
+      "why": "RBI announcement regarding issuance of re-designed currency notes with enhanced security."
+    },
+    {
+      "score": 8.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Telangana High Court sets norms for AI usage in administration",
+      "why": "High Court guidelines on artificial intelligence usage in public administration."
     },
     {
       "score": 8.0,
       "level": "BASIC",
-      "source": "PIB India",
-      "title": "PRESIDENT OF INDIA GRACES THE INAUGURAL FUNCTION OF THE 25TH JANJATI NATIONAL SPORTS COMPETITION AT BHUBANESWAR, ODISHA",
-      "why": "25th Janjati National Sports Competition held in Bhubaneswar, Odisha."
+      "source": "The Hindu National",
+      "title": "24 Amrit Bharat train services will be introduced in next 12 months: Vaishnaw",
+      "why": "Expansion of Amrit Bharat train services announced by Union Railway Minister."
     },
     {
       "score": 8.0,
       "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Maldives has important place in India’s Neighbourhood First policy: MEA",
+      "why": "MEA commentary highlighting Strategic Neighbourhood First policy vis-à-vis Maldives."
+    },
+    {
+      "score": 8.0,
+      "level": "BASIC",
+      "source": "The Hindu National",
+      "title": "Mumbai-Ahmedabad bullet train project first stretch to be opened for public in 2027 second half",
+      "why": "Official timeline update for India's first high-speed rail operational stretch."
+    },
+    {
+      "score": 8.0,
+      "level": "INTERMEDIATE",
       "source": "The Hindu Business/Economy",
-      "title": "Modi’s first term saw lowest average growth since 1999, new government data show",
-      "why": "Official GDP back-series data highlighting historical economic growth trends."
-    },
-    {
-      "score": 7.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "YEAR END REVIEW 2026: MINISTRY OF DEFENCE",
-      "why": "Ministry of Defence year-end review highlighting major achievements and initiatives."
+      "title": "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+      "why": "Monthly macro-economic data showing record ₹2.16 lakh crore GST collection."
     },
     {
       "score": 7.0,
       "level": "ADVANCED",
       "source": "PIB India",
-      "title": "Year-End Review 2026 of the Department of Agriculture and Farmers’ Welfare, Ministry of Agriculture and Farmers’ Welfare",
-      "why": "Agriculture Ministry year-end review summarizing major policies and schemes."
+      "title": "Proposed revision of third-party motor insurance to reward responsible driving and strengthen road safety",
+      "why": "Proposed revision of third-party motor insurance rules"
     },
     {
       "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Karnataka gets new Chief Justice",
+      "why": "Transfer and appointment of High Court Chief Justice"
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+      "why": "Assam explores rare earth mineral deposits across locations"
+    },
+    {
+      "score": 7.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "Gurez avalanche toll touches 72; rescue operations stepped up",
+      "why": "Severe disaster rescue operation in Gurez Valley with IAF deployment."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu National",
+      "title": "Centre proposes discounts on motor insurance premiums for safe driving",
+      "why": "Draft policy proposal introducing driver-behavior linked insurance premiums."
+    },
+    {
+      "score": 7.0,
+      "level": "INTERMEDIATE",
+      "source": "The Hindu Business/Economy",
+      "title": "India's forex kitty jumps $1.56 bn to $702.43 bn",
+      "why": "Weekly RBI foreign exchange reserves update and national high benchmark."
+    },
+    {
+      "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "2026: Delhi Records Lowest Average AQI (187) Since 2018, except for COVID Year 2020; Only 2 days fall under ‘Severe to Severe+’ category",
-      "why": "Delhi recorded lowest average annual AQI since 2018."
+      "title": "DAE curtain raiser for India International Science Festival 2026 highlights contributions of atomic energy to nation-building",
+      "why": "Curtain raiser for India International Science Festival 2026"
     },
     {
-      "score": 7.0,
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Year End Review: Department of Drinking Water and Sanitation, Ministry of Jal Shakti",
+      "why": "Year-end review of Department of Drinking Water and Sanitation"
+    },
+    {
+      "score": 6.0,
+      "level": "INTERMEDIATE",
+      "source": "PIB India",
+      "title": "Union Sports Minister Dr. Mansukh Mandaviya and Meghalaya Chief Minister Conrad K. Sangma Review Preparations for Upcoming National Games",
+      "why": "Preparations reviewed for upcoming National Games in Meghalaya"
+    },
+    {
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "PIB India",
+      "title": "Chairperson Justice Satish Chandra Sharma (Retd.) writes to Speakers of Lok Sabha, State/UT Legislative Assemblies for nomination of Associate Members",
+      "why": "Nomination of associate members for delimitation processes"
+    },
+    {
+      "score": 6.0,
+      "level": "ADVANCED",
+      "source": "The Hindu National",
+      "title": "NIA arrests key accused in Manipur ethnic violence from Odisha’s Angul",
+      "why": "NIA arrest linked to ongoing Manipur internal security situation."
+    },
+    {
+      "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
-      "why": "Indian seafarers missing after attack on oil tanker in Strait of Hormuz."
+      "title": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
+      "why": "State sanction for four new Regional Directorates of Medical Education."
     },
     {
-      "score": 7.0,
+      "score": 6.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
-      "why": "P.C. Mody steps down as Secretary-General of Rajya Sabha."
+      "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
+      "why": "Major disaster update on natural avalanche impact in Gurez Valley."
     },
     {
-      "score": 7.0,
+      "score": 6.0,
       "level": "ADVANCED",
       "source": "The Hindu Business/Economy",
-      "title": "Oil and gas navigated ‘dire Straits’ in 2026 as import costs surge 48%",
-      "why": "Macroeconomic focus on India's energy import dynamics and trade routes."
+      "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+      "why": "Regulatory penalty enforcement policy on city gas distribution targets."
     },
     {
-      "score": 7.0,
-      "level": "ADVANCED",
-      "source": "The Hindu Business/Economy",
-      "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
-      "why": "US Section 232 tariff expansion and its impact on Indian trade."
+      "score": 5.0,
+      "level": "BASIC",
+      "source": "PIB India",
+      "title": "INDIAN AIR FORCE CONTINUES SUSTAINED HADR OPERATIONS IN GUREZ AND KARGIL SECTORS",
+      "why": "IAF HADR operations in Gurez and Kargil sectors"
     },
     {
-      "score": 6.0,
+      "score": 5.0,
       "level": "INTERMEDIATE",
       "source": "PIB India",
-      "title": "Year End Review 2026-Ministry of Skill Development and Entrepreneurship",
-      "why": "Skill Development Ministry year-end review detailing key achievements and schemes."
+      "title": "IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Months",
+      "why": "IEPFA disburses dividends and clears payment backlogs"
     },
     {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "PIB India",
-      "title": "MINISTRY OF MSME YEAR END REVIEW – 2026",
-      "why": "MSME Ministry year-end review covering key sector initiatives and programs."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "Union Health Minister Shri J.P. Nadda Reviews Progress under Vision Document on Narcotics Control 2026–29 During Visit to NDDTC (AIIMS), Ghaziabad",
-      "why": "Review of Vision Document on Narcotics Control 2026-29 implementation."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "PIB India",
-      "title": "NHRC, India takes suo motu cognizance of the reported lodging of as many as 32 farmers under preventive custody for 11 days in Bathinda Jail, Punjab without being produced before the court",
-      "why": "NHRC takes suo motu action on illegal detention of farmers."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "In Visakhapatnam, unchecked effluents and plastic waste threatening the food chain",
-      "why": "Study highlights microplastics and effluents threatening marine food chain in Visakhapatnam."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "The crisis of bonded labour in Telangana: Breaking free, falling through the cracks",
-      "why": "Issues in rehabilitation of rescued bonded laborers in Telangana."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "Odisha’s coal town on shaky ground",
-      "why": "Land subsidence threats in Talcher due to abandoned underground coal mines."
-    },
-    {
-      "score": 6.0,
+      "score": 5.0,
       "level": "INTERMEDIATE",
       "source": "The Hindu National",
-      "title": "Bihar to install one lakh biogas plants",
-      "why": "Bihar initiative to install one lakh biogas plants using JEEVIKA Didis."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt",
-      "why": "Odisha excludes families with child marriage from Subhadra scheme benefits."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV",
-      "why": "I&B Ministry revokes TV channel licence over unauthorised transfer allegations."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "Perumkaliyattam at Payyanur temple in Keralam to draw thousands of devotees, Theyyam enthusiasts",
-      "why": "Grand Theyyam ritual Perumkaliyattam revived after two decades in Kerala."
-    },
-    {
-      "score": 6.0,
-      "level": "INTERMEDIATE",
-      "source": "The Hindu National",
-      "title": "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
-      "why": "West Bengal primary education reform adopting 'one class, one teacher' model."
-    },
-    {
-      "score": 6.0,
-      "level": "ADVANCED",
-      "source": "The Hindu National",
-      "title": "‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today",
-      "why": "Karnataka rural employment campaign to mitigate farm labor distress."
+      "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+      "why": "Use of AI to track corrupt officials' benami assets"
     }
   ],
   "rejected": [
     {
-      "title": "Centre appoints Chief Justices to five High Courts",
+      "title": "Five Cheetah Cubs Born at Kuno National Park on New Year’s Day; India’s Cheetah Population Rises to 68",
       "reason": "fact check",
       "problems": [
-        "The bullet point mentioning 'These appointments are aimed at reducing judicial backlog and ensuring administrative continuity in constitutional courts.' contains information not present in the source."
+        "Bullet 1 mentions the year '2027', which is not supported by the source."
       ]
     },
     {
-      "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+      "title": "Telangana High Court sets norms for AI usage in administration",
       "reason": "fact check",
       "problems": [
-        "The source states the new rules are effective from 'January 1' (without specifying the year 2027), but the card explicitly introduces the year '2027' in the bullets and MCQ, which is not supported by the SOURCE."
+        "Bullet 3 mentions 'judicial authorities', which is not supported by the source (the source only refers to authorities in administrative context)."
       ]
     },
     {
-      "title": "Modi’s first term saw lowest average growth since 1999, new government data show",
+      "title": "24 Amrit Bharat train services will be introduced in next 12 months: Vaishnaw",
       "reason": "fact check",
       "problems": [
-        "The source text only mentions Modi's first term having the lowest average growth since 1999 and the second term seeing the second-slowest growth. It does not contain the information in the static GK or the MCQ regarding the National Statistical Office (NSO) and MoSPI, making them unsupported by the provided source."
+        "The static GK incorrectly states that Indian Railways is divided into 19 zones; it currently has 18 administrative zones."
       ]
     },
     {
-      "title": "YEAR END REVIEW 2026: MINISTRY OF DEFENCE",
+      "title": "Proposed revision of third-party motor insurance to reward responsible driving and strengthen road safety",
       "reason": "fact check",
       "problems": [
-        "The headline and bullets mention specific details (Year 2026, major initiatives, indigenous defense production milestones, modernization efforts, administrative reforms) which are not present in the provided SOURCE title and summary."
-      ]
-    },
-    {
-      "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
-      "reason": "fact check",
-      "problems": [
-        "The card mentions that the Indian consulate is coordinating search-and-rescue operations and in contact with the ship management company, but the source text only states that search-and-rescue operations were underway and it was in contact with authorities and the ship management company (omitting the specific detail that the consulate itself is coordinating the operations directly, and adding 'active' coordination not present in source)."
+        "Bullet 1 introduces 'India' and 'the government', which are not supported by the SOURCE."
       ]
     }
   ]

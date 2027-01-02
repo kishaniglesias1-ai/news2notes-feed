@@ -4,6 +4,204 @@
   "total_cards": 150,
   "cards": [
     {
+      "serial_no": 214,
+      "id": "n2n-2027-01-02-0214",
+      "published_date": "2027-01-02",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "STATE_PCS",
+        "SSC",
+        "BANKING"
+      ],
+      "subject": "Polity & Governance",
+      "importance": "HIGH",
+      "level": "ADVANCED",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/amit-shah-launches-e-samanvay-portal-to-monitor-states-compliance-with-centres-directions/article71881282.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Home Minister Launches 'e-Samanvay' Portal to Track State Compliance",
+          "bullets": [
+            "Union Home Minister Amit Shah has launched the digital platform 'e-Samanvay' to strengthen inter-state coordination.",
+            "The portal will enable regular monitoring and systemic review of directions issued by the Centre to State governments.",
+            "It specifically tracks implementation and compliance regarding directions issued during meetings between the Union Home Minister and States."
+          ],
+          "static_gk": "Zonal Councils were established under the States Reorganisation Act, 1956, with the Union Home Minister serving as the ex-officio chairman. Article 256 of the Constitution mandates that state executive power must ensure compliance with Union laws."
+        },
+        "hi": {
+          "headline": "गृह मंत्री ने राज्यों के अनुपालन की निगरानी के लिए 'ई-समन्वय' पोर्टल लॉन्च किया",
+          "bullets": [
+            "केंद्रीय गृह मंत्री अमित शाह ने केंद्र-राज्य प्रशासनिक समन्वय को सुदृढ़ करने के लिए 'ई-समन्वय' पोर्टल लॉन्च किया।",
+            "यह मंच केंद्र सरकार द्वारा राज्य सरकारों को जारी किए गए निर्देशों की नियमित निगरानी और समीक्षा की सुविधा प्रदान करेगा।",
+            "यह मुख्य रूप से केंद्रीय गृह मंत्री और राज्य सरकारों के बीच बैठकों में जारी निर्देशों के अनुपालन को ट्रैक करेगा।"
+          ],
+          "static_gk": "राज्य पुनर्गठन अधिनियम, 1956 के तहत अंतर-राज्यीय सहयोग को बढ़ावा देने के लिए क्षेत्रीय परिषदों की स्थापना की गई थी, जिनके पदेन अध्यक्ष केंद्रीय गृह मंत्री होते हैं। भारतीय संविधान का अनुच्छेद 256 राज्यों को केंद्रीय कानूनों का अनुपालन सुनिश्चित करने का निर्देश देता है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "UPSC",
+        "en": {
+          "question": "With reference to Centre-State administrative relations in India, consider the following statements:\n1. The Union Home Minister serves as the ex-officio Chairman of all Zonal Councils established under the States Reorganisation Act, 1956.\n2. Article 256 of the Constitution obligates State executive power to ensure compliance with Parliamentary laws.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct_index": 2,
+          "explanation": "Both statements are correct. Zonal Councils are statutory bodies under the States Reorganisation Act, 1956, headed by the Union Home Minister. Article 256 obligates States to exercise their executive power to comply with Parliamentary legislation."
+        },
+        "hi": {
+          "question": "भारत में केंद्र-राज्य प्रशासनिक संबंधों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. केंद्रीय गृह मंत्री राज्य पुनर्गठन अधिनियम, 1956 के तहत स्थापित सभी क्षेत्रीय परिषदों के पदेन अध्यक्ष होते हैं।\n2. संविधान का अनुच्छेद 256 राज्य की कार्यपालिका शक्ति को संसदीय कानूनों का अनुपालन सुनिश्चित करने के लिए बाध्य करता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1, न ही 2"
+          ],
+          "correct_index": 2,
+          "explanation": "दोनों कथन सही हैं। क्षेत्रीय परिषदें राज्य पुनर्गठन अधिनियम, 1956 के तहत वैधानिक निकाय हैं, जिनकी अध्यक्षता केंद्रीय गृह मंत्री करते हैं। अनुच्छेद 256 के तहत राज्यों के लिए संसदीय कानूनों का अनुपालन करना अनिवार्य है।"
+        }
+      }
+    },
+    {
+      "serial_no": 215,
+      "id": "n2n-2027-01-02-0215",
+      "published_date": "2027-01-02",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "BANKING",
+        "SSC",
+        "RAILWAYS",
+        "CUET"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "MEDIUM",
+      "level": "INTERMEDIATE",
+      "ai_score": 9.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "RBI to Issue New ₹10 and ₹20 Currency Notes With Enhanced Security",
+          "bullets": [
+            "The Reserve Bank of India (RBI) announced plans to introduce new ₹10 and ₹20 denomination banknotes.",
+            "These upcoming currency notes will incorporate enhanced security features to strengthen safety standards against forgery.",
+            "Alongside improved security, the new banknotes will be made slightly thicker to enhance their physical durability."
+          ],
+          "static_gk": "Under Section 22 of the Reserve Bank of India Act, 1934, the RBI has the sole right to issue currency notes in India. Established on April 1, 1935, the central bank's headquarters is located in Mumbai."
+        },
+        "hi": {
+          "headline": "आरबीआई बेहतर सुरक्षा सुविधाओं के साथ नए ₹10 और ₹20 के नोट जारी करेगा",
+          "bullets": [
+            "भारतीय रिज़र्व बैंक (RBI) ₹10 और ₹20 मूल्यवर्ग के नए बैंक नोट जारी करने की योजना बना रहा है।",
+            "इन नए बैंक नोटों में जालसाजी रोकने और सुरक्षा मजबूत करने के लिए उन्नत सुरक्षा सुविधाएं शामिल होंगी।",
+            "सुरक्षा में सुधार के अलावा, नोटों के टिकाऊपन को बढ़ाने के लिए ये नए बैंक नोट थोड़े मोटे होंगे।"
+          ],
+          "static_gk": "भारतीय रिज़र्व बैंक अधिनियम, 1934 की धारा 22 के तहत आरबीआई के पास भारत में बैंक नोट जारी करने का एकाधिकार है। 1 अप्रैल 1935 को स्थापित इस केंद्रीय बैंक का मुख्यालय मुंबई में स्थित है।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking",
+        "en": {
+          "question": "Under Section 22 of the Reserve Bank of India Act, 1934, which institution has the sole right to issue currency notes in India?",
+          "options": [
+            "Reserve Bank of India",
+            "Ministry of Finance",
+            "Security Printing and Minting Corporation of India",
+            "State Bank of India"
+          ],
+          "correct_index": 0,
+          "explanation": "Under Section 22 of the RBI Act, 1934, the Reserve Bank of India holds the exclusive authority to issue currency notes in India, except for one-rupee notes and coins which are issued by the Ministry of Finance."
+        },
+        "hi": {
+          "question": "भारतीय रिज़र्व बैंक अधिनियम, 1934 की धारा 22 के तहत भारत में नोट जारी करने का एकाधिकार किस संस्थान के पास है?",
+          "options": [
+            "भारतीय रिज़र्व बैंक",
+            "वित्त मंत्रालय",
+            "सिक्योरिटी प्रिंटिंग एंड मिंटिंग कॉर्पोरेशन ऑफ इंडिया",
+            "भारतीय स्टेट बैंक"
+          ],
+          "correct_index": 0,
+          "explanation": "आरबीआई अधिनियम, 1934 की धारा 22 के तहत भारतीय रिज़र्व बैंक के पास भारत में नोट जारी करने का एकमात्र अधिकार है, जबकि ₹1 के नोट और सिक्के वित्त मंत्रालय द्वारा जारी किए जाते हैं।"
+        }
+      }
+    },
+    {
+      "serial_no": 216,
+      "id": "n2n-2027-01-02-0216",
+      "published_date": "2027-01-02",
+      "revision_bucket": "DAILY",
+      "exams": [
+        "UPSC",
+        "BANKING",
+        "STATE_PCS",
+        "SSC"
+      ],
+      "subject": "Economy & Banking",
+      "importance": "HIGH",
+      "level": "INTERMEDIATE",
+      "ai_score": 8.0,
+      "source": {
+        "name": "The Hindu Business/Economy",
+        "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece"
+      },
+      "content": {
+        "en": {
+          "headline": "Gross GST Collections Rose 24% to ₹2.16 Lakh Crore in December",
+          "bullets": [
+            "India's gross Goods and Services Tax revenue grew 24% year-on-year to reach ₹2.16 lakh crore in December.",
+            "Tax collections from imports outpaced domestic revenue growth during this period.",
+            "Tax experts noted that domestic revenue performance continues to reflect underlying national economic strength."
+          ],
+          "static_gk": "GST was introduced in India through the 101st Constitutional Amendment Act, 2016, and implemented on July 1, 2017. Article 279A governs the GST Council, which is chaired by the Union Finance Minister."
+        },
+        "hi": {
+          "headline": "दिसंबर में सकल जीएसटी संग्रह 24% बढ़कर ₹2.16 लाख करोड़ हुआ",
+          "bullets": [
+            "भारत का सकल वस्तु एवं सेवा कर (जीएसटी) राजस्व दिसंबर में साल-दर-साल 24% बढ़कर ₹2.16 लाख करोड़ तक पहुंच गया।",
+            "इस अवधि के दौरान आयात से प्राप्त कर राजस्व की वृद्धि दर घरेलू कर संग्रह से अधिक रही।",
+            "कर विशेषज्ञों के अनुसार, घरेलू राजस्व संग्रह का प्रदर्शन देश की आर्थिक मजबूती को प्रदर्शित करता है।"
+          ],
+          "static_gk": "भारत में वस्तु एवं सेवा कर (जीएसटी) 101वें संविधान संशोधन अधिनियम, 2016 के तहत 1 जुलाई 2017 को लागू किया गया था। संविधान के अनुच्छेद 279A के तहत जीएसटी परिषद का प्रावधान है, जिसकी अध्यक्षता केंद्रीय वित्त मंत्री करते हैं।"
+        }
+      },
+      "mcq": {
+        "difficulty": "MEDIUM",
+        "target_exam": "Banking & CUET",
+        "en": {
+          "question": "Which Constitutional Amendment Act introduced the Goods and Services Tax (GST) system in India?",
+          "options": [
+            "101st Constitutional Amendment Act, 2016",
+            "100th Constitutional Amendment Act, 2015",
+            "102nd Constitutional Amendment Act, 2018",
+            "103rd Constitutional Amendment Act, 2019"
+          ],
+          "correct_index": 0,
+          "explanation": "GST was introduced in India via the 101st Constitutional Amendment Act, 2016, and came into force on July 1, 2017."
+        },
+        "hi": {
+          "question": "भारत में वस्तु एवं सेवा कर (GST) प्रणाली किस संविधान संशोधन अधिनियम द्वारा लागू की गई थी?",
+          "options": [
+            "101वां संविधान संशोधन अधिनियम, 2016",
+            "100वां संविधान संशोधन अधिनियम, 2015",
+            "102वां संविधान संशोधन अधिनियम, 2018",
+            "103वां संविधान संशोधन अधिनियम, 2019"
+          ],
+          "correct_index": 0,
+          "explanation": "भारत में 101वें संविधान संशोधन अधिनियम, 2016 के तहत जीएसटी पेश किया गया था, जो 1 जुलाई 2017 से लागू हुआ।"
+        }
+      }
+    },
+    {
       "serial_no": 210,
       "id": "n2n-2027-01-01-0210",
       "published_date": "2027-01-01",
@@ -9539,195 +9737,6 @@
           ],
           "correct_index": 2,
           "explanation": "पंचायत उन्नति सूचकांक (PAI) 9 SDG-आधारित विषयों पर ग्राम पंचायतों का मूल्यांकन करता है और उन्हें 5 ग्रेड में बांटता है।"
-        }
-      }
-    },
-    {
-      "serial_no": 35,
-      "id": "2026-12-06-oecd-india-fy27-gdp",
-      "published_date": "2026-12-06",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "BANKING",
-        "UPSC",
-        "SSC"
-      ],
-      "subject": "Economy",
-      "importance": "medium",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-6-7-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "OECD Raises India's FY27 GDP Growth Projection to 7.5%",
-          "bullets": [
-            "The Organisation for Economic Co-operation and Development (OECD) raised India's FY27 GDP growth forecast from 7.1% to 7.5%.",
-            "OECD also projected global economic growth at 3.2% in CY26 (up from 2.9%) and 3.3% in CY27.",
-            "India remains the fastest-growing major economy in the OECD Economic Outlook."
-          ],
-          "static_gk": "OECD was founded in 1961 and is headquartered in Paris, France; India is a Key Partner (not a full member) of the 38-nation bloc."
-        },
-        "hi": {
-          "headline": "OECD ने FY27 के लिए भारत की GDP वृद्धि का अनुमान 7.1% से बढ़ाकर 7.5% किया",
-          "bullets": [
-            "आर्थिक सहयोग एवं विकास संगठन (OECD) ने FY27 के लिए भारत की GDP वृद्धि का अनुमान 7.1% से बढ़ाकर 7.5% किया।",
-            "OECD ने वैश्विक वृद्धि दर CY26 में 3.2% और CY27 में 3.3% रहने का अनुमान जताया।",
-            "भारत प्रमुख अर्थव्यवस्थाओं में सबसे तेजी से बढ़ने वाली अर्थव्यवस्था बना हुआ है।"
-          ],
-          "static_gk": "OECD की स्थापना 1961 में हुई थी और इसका मुख्यालय पेरिस (फ्रांस) में है; भारत इसका प्रमुख भागीदार (Key Partner) है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "BANKING",
-        "en": {
-          "question": "Where is the headquarters of the OECD, which raised India's FY27 GDP forecast to 7.5% in December 2026?",
-          "options": [
-            "Geneva",
-            "Paris",
-            "Washington, D.C.",
-            "Brussels"
-          ],
-          "correct_index": 1,
-          "explanation": "The Organisation for Economic Co-operation and Development (OECD) is headquartered in Paris, France."
-        },
-        "hi": {
-          "question": "OECD का मुख्यालय कहाँ स्थित है, जिसने दिसंबर 2026 में भारत का FY27 GDP अनुमान 7.5% किया?",
-          "options": [
-            "जिनेवा",
-            "पेरिस",
-            "वाशिंगटन डी.सी.",
-            "ब्रुसेल्स"
-          ],
-          "correct_index": 1,
-          "explanation": "आर्थिक सहयोग एवं विकास संगठन (OECD) का मुख्यालय पेरिस, फ्रांस में स्थित है।"
-        }
-      }
-    },
-    {
-      "serial_no": 36,
-      "id": "2026-12-06-manipur-cm-msmt-manipuri-pony",
-      "published_date": "2026-12-06",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "UPSC",
-        "STATE_PCS",
-        "SSC"
-      ],
-      "subject": "Environment & State Schemes",
-      "importance": "medium",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-6-7-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "Manipur Launches CM-MSMT Scheme to Conserve Endangered Manipuri Pony",
-          "bullets": [
-            "Manipur CM Yumnam Khemchand Singh launched the CM-MSMT (Manipuri Sagol Mapusing-gi Tengbang) Scheme at Mantripukhri, Imphal.",
-            "Implemented by the Veterinary & Animal Husbandry Dept, it provides financial aid and grazing support to conserve the endangered indigenous Manipuri Pony.",
-            "The Manipuri Pony is historically celebrated as the original mount of modern polo ('Sagol Kangjei')."
-          ],
-          "static_gk": "Manipur is also home to Keibul Lamjao National Park (world's only floating national park) on Loktak Lake, habitat of the endangered Sangai deer."
-        },
-        "hi": {
-          "headline": "मणिपुर ने लुप्तप्राय मणिपुरी पोनी के संरक्षण हेतु CM-MSMT योजना शुरू की",
-          "bullets": [
-            "मणिपुर के मुख्यमंत्री युमनाम खेमचंद सिंह ने इम्फाल में CM-MSMT (मणिपुरी सगोल मापुसिंग-गी तेंगबांग) योजना लॉन्च की।",
-            "पशुपालन विभाग की यह योजना लुप्तप्राय स्वदेशी मणिपुरी पोनी (घोड़े की नस्ल) के संरक्षण हेतु सहायता प्रदान करती है।",
-            "मणिपुरी पोनी आधुनिक पोलो खेल ('सगोल कांगजेई') की उत्पत्ति से जुड़ा हुआ है।"
-          ],
-          "static_gk": "मणिपुर की लोकटक झील पर स्थित केबुल लामजाओ नेशनल पार्क दुनिया का एकमात्र तैरता हुआ राष्ट्रीय उद्यान है।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "UPSC",
-        "en": {
-          "question": "Manipur's newly launched CM-MSMT scheme aims to conserve which endangered indigenous animal?",
-          "options": [
-            "Sangai Deer",
-            "Manipuri Pony",
-            "Mithun",
-            "Hoolock Gibbon"
-          ],
-          "correct_index": 1,
-          "explanation": "The Chief Minister-gi Manipuri Sagol Mapusing-gi Tengbang (CM-MSMT) scheme aims to conserve the endangered indigenous Manipuri Pony."
-        },
-        "hi": {
-          "question": "मणिपुर की नव-लॉन्च CM-MSMT योजना किस लुप्तप्राय स्वदेशी जीव के संरक्षण से संबंधित है?",
-          "options": [
-            "संगाई हिरण",
-            "मणिपुरी पोनी",
-            "मिथुन",
-            "हूलॉक गिब्बन"
-          ],
-          "correct_index": 1,
-          "explanation": "CM-MSMT योजना लुप्तप्राय स्वदेशी मणिपुरी पोनी के संरक्षण हेतु शुरू की गई है।"
-        }
-      }
-    },
-    {
-      "serial_no": 37,
-      "id": "2026-12-06-kerala-cm-kaaval-mission-pwd",
-      "published_date": "2026-12-06",
-      "revision_bucket": "2026-12",
-      "exams": [
-        "STATE_PCS",
-        "SSC",
-        "UPSC"
-      ],
-      "subject": "State Schemes",
-      "importance": "medium",
-      "source": {
-        "name": "AffairsCloud",
-        "url": "https://affairscloud.com/current-affairs-6-7-december-2026/"
-      },
-      "content": {
-        "en": {
-          "headline": "Kerala Announces 'CM Kaaval Mission' for Lifelong Care of Persons with Disabilities",
-          "bullets": [
-            "Kerala Chief Minister V. D. Satheesan announced the 'CM Kaaval Mission' in December 2026.",
-            "The mission guarantees lifelong social care, medical support, and assisted-living security for Persons with Disabilities (PwDs).",
-            "It aligns with Rights of Persons with Disabilities (RPwD) Act, 2016 goals."
-          ],
-          "static_gk": "The RPwD Act, 2016 expanded recognised disability categories in India from 7 to 21 and raised government job reservation for PwDs from 3% to 4%."
-        },
-        "hi": {
-          "headline": "केरल ने दिव्यांगजनों की आजीवन देखभाल हेतु 'CM कावल मिशन' की घोषणा की",
-          "bullets": [
-            "केरल के मुख्यमंत्री वी. डी. सतीशन ने दिसंबर 2026 में 'CM कावल मिशन' (CM Kaaval Mission) की घोषणा की।",
-            "यह मिशन दिव्यांगजनों (PwDs) को आजीवन सामाजिक देखभाल, चिकित्सा सहायता और सुरक्षित निवास प्रदान करेगा।",
-            "यह दिव्यांगजन अधिकार अधिनियम (RPwD), 2016 के उद्देश्यों के अनुरूप है।"
-          ],
-          "static_gk": "दिव्यांगजन अधिकार अधिनियम, 2016 ने दिव्यांगता की श्रेणियों को 7 से बढ़ाकर 21 किया और सरकारी नौकरियों में आरक्षण 3% से बढ़ाकर 4% किया।"
-        }
-      },
-      "mcq": {
-        "difficulty": "easy",
-        "target_exam": "STATE_PCS",
-        "en": {
-          "question": "Which state announced the 'CM Kaaval Mission' in December 2026 to provide lifelong care for Persons with Disabilities?",
-          "options": [
-            "Tamil Nadu",
-            "Kerala",
-            "Odisha",
-            "Telangana"
-          ],
-          "correct_index": 1,
-          "explanation": "Kerala Chief Minister V. D. Satheesan announced the 'CM Kaaval Mission' to provide lifelong care for Persons with Disabilities."
-        },
-        "hi": {
-          "question": "दिसंबर 2026 में किस राज्य ने दिव्यांगजनों की आजीवन देखभाल के लिए 'CM कावल मिशन' की घोषणा की?",
-          "options": [
-            "तमिलनाडु",
-            "केरल",
-            "ओडिशा",
-            "तेलंगाना"
-          ],
-          "correct_index": 1,
-          "explanation": "केरल के मुख्यमंत्री ने दिव्यांगजनों की आजीवन देखभाल हेतु 'CM कावल मिशन' की घोषणा की।"
         }
       }
     }
